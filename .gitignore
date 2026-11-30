@@ -10,3 +10,5 @@ toc/*.ncx
 b/*.odt
 b/*.xml
 b/output
+__pycache__/
+*.py[cod]
