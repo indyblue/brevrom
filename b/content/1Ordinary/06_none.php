@@ -2,7 +2,7 @@
 	img();
 	bookmark('orNone');
 	hour('N','O');
-	rubp('<snr>41</s> Nona absolute incipitur versu:', '<snr>41</s> None always begins with this verse:');
+	rubp('<snr>41</s> Nona absolute incipitur versu:', '<snr>41</s> None begins directly with this verse:');
 	vr('deus_in_adjutorium.php');
 
 	rubp('<snr>42</s> De hymno','<snr>42</s> The hymn',1);
@@ -20,7 +20,7 @@
 		Friday (<snr>'. bkref('ps6N') .'</s>) 
 		Saturday (<snr>'. bkref('psSN') .'</s>).');
 
-	head('De capitulo et responorio brevi','The little chapter and brief response',2);
+	head('De capitulo et responsorio brevi','The little chapter and brief response',2);
 	rubp('<snr>44</s> Repetita post ultimum psalmum antiphona, subditur capitulum et responsorium breve, prouti Officium occurrens requirit.', '<snr>44</s> After the antiphon is repeated after the last psalm, the little chapter and brief response are said, according to the Office of the day.');
 	
 	head('De oratione','The Collect',2);

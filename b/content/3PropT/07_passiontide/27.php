@@ -18,7 +18,7 @@
 	space();
 	hour('H');
 	rubp('Horæ minores dicuntur hora competenti, candelis extinctis et sine cantu.', 'The little Hours are said at a suitable hour, with candles extinguished and without chant.');
-	rubp('Absolute inchoatur a psalmis, qui erunt de dominica, ad Primam tamen ut in festis, <snr>p. '. bkref('psDP53') .'</s>.', 'They are begun immediately with the psalms, which are of Sunday, but a Prime as on feasts, <snr>p. '. bkref('psDP53') .'</s>.');
+	rubp('Absolute inchoatur a psalmis, qui erunt de dominica, ad Primam tamen ut in festis, <snr>p. '. bkref('psDP53') .'</s>.', 'They are begun immediately with the psalms, which are of Sunday, but at Prime as on feasts, <snr>p. '. bkref('psDP53') .'</s>.');
 	rubp('Psalmis expletis, dicitur, flexis genibus, ant. <snr>Christus factus est</s>, cum reliquis, ut supra ad Laudes.', 'Once the psalms are completed, the ant. <snr>Christ became</s>, and the rest, are said as above at Lauds.');
 	rubp('Ad Primam non legitur Martyrologium, nec dicuntur cetera omnia usque ad finem Horæ.', 'At Prime the Martyrology is not read, nor is said all that which follows it, up to the end of the Hour.');
 
@@ -64,7 +64,7 @@
 	rubp('Repetita antiphona ad <snr>Magníficat</s>, omissis antiphona <snr>Christus factus est</s> et <snr>Pater noster</s>, statim dicitur:', 'After the antiphon at the <snr>Magnificat</s> is repeated, the antiphon <snr>Christ became</s> and the <snr>Our Father</s> are omitted, and immediately is said:');
 	rubrics('head/Prayer.php');
 	prayer('prTemp/passiontide/27.php');
-	rubp('Et sic terminatur Vesperæ.', 'And thus Vespers in ended.');
+	rubp('Et sic terminatur Vesperæ.', 'And thus Vespers is ended.');
 	rubp('Ante Missam Vigiliæ paschalis explicit tempus Passionis, et ab initio ejusdem Missæ incipit tempus paschale.', 'Before the Vigil Mass of Easter the season of Passiontide ends, and at the beginning of the same Mass the season of Easter begins.');
 
 	space();

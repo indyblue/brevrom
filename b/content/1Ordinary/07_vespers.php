@@ -2,7 +2,7 @@
 	img();
 	bookmark('orVespers');
 	hour('V','O');
-	rubp('<snr>47</s> Vesperæ absolute incipiuntur versu:', '<snr>47</s> Vespers always begins with this verse:');
+	rubp('<snr>47</s> Vesperæ absolute incipiuntur versu:', '<snr>47</s> Vespers begins directly with this verse:');
 	vr('deus_in_adjutorium.php');
 
 	head('De antiphonis et psalmis','Antiphons and psalms',2);

@@ -20,7 +20,7 @@ feast_saint(909,0,'Sancti Gorgonii','Saint Gorgonius','M');
 
 feast_saint(910,3,'S. Nicolai de Tolentino','St. Nicholas of Tolentine','C',array('csConfessor2.php','Nicolái','Nicholas'));
 
-feast_saint(911,0,'Ss. Proti et Hyacinthi','Ss. Portus and Hyacinth','M+');
+feast_saint(911,0,'Ss. Proti et Hyacinthi','Ss. Protus and Hyacinth','M+');
 
 feast_saint(912,3,'Sanctissimi Nominis Mariæ','The Most Holy Name of Mary','B');
 

@@ -2,7 +2,7 @@
 	img();
 	bookmark('orSext');
 	hour('S','O');
-	rubp('<snr>35</s> Sexta absolute incipitur versu:', '<snr>35</s> Sext always begins with this verse:');
+	rubp('<snr>35</s> Sexta absolute incipitur versu:', '<snr>35</s> Sext begins directly with this verse:');
 	vr('deus_in_adjutorium.php');
 
 	rubp('<snr>36</s> De hymno','<snr>36</s> The hymn',1);
@@ -20,7 +20,7 @@
 		Friday (<snr>'. bkref('ps6S') .'</s>) 
 		Saturday (<snr>'. bkref('psSS') .'</s>).');
 
-	head('De capitulo et responorio brevi','The little chapter and brief response',2);
+	head('De capitulo et responsorio brevi','The little chapter and brief response',2);
 	rubp('<snr>38</s> Repetita post ultimum psalmum antiphona, subditur capitulum et responsorium breve, prouti Officium occurrens requirit.', '<snr>38</s> After the antiphon is repeated after the last psalm, the little chapter and brief response are said, according to the Office of the day.');
 	
 	head('De oratione','The Collect',2);

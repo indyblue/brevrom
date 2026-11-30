@@ -71,7 +71,7 @@
       <p:Body>11</p>
      </td>
      <table:table-cell table:style-name="TableKalendar.A1" office:value-type="string">
-      <p:Body>St. Hyginus, P., M., II cl.</p>
+      <p:Body>St. Hyginus, P., M., Cm.</p>
      </td>
     </tr>
     <table:table-row table:style-name="TableKalendar.1">
@@ -177,7 +177,7 @@
       <p:Body>25</p>
      </td>
      <table:table-cell table:style-name="TableKalendar.A1" office:value-type="string">
-      <p:Body>The Conversion of St. Paul., III cl. — St. Peter, Ap., Cm.</p>
+      <p:Body>The Conversion of St. Paul, III cl. — St. Peter, Ap., Cm.</p>
      </td>
     </tr>
     <table:table-row table:style-name="TableKalendar.1">
@@ -302,8 +302,8 @@
       <p:Body>9</p>
      </td>
      <table:table-cell table:style-name="TableKalendar.A1" office:value-type="string">
-      <p:Body>St. Ciril of Alexandria, B., Conf., Doct., III cl. </p>
-      <p:BodyEIndent>— St. Apostolina, V., M., Cm.</p>
+      <p:Body>St. Cyril of Alexandria, B., Conf., Doct., III cl. </p>
+      <p:BodyEIndent>— St. Apollonia, V., M., Cm.</p>
      </td>
     </tr>
     <table:table-row table:style-name="TableKalendar.1">
@@ -387,7 +387,7 @@
      </td>
     </tr>
    </table>
-   <p:Rubric>* In leap year St. Mattias is kept on Feb. 25. Feasts occurring from the 24th to the end of the month are postponed a day.</p>
+   <p:Rubric>* In leap year St. Matthias is kept on Feb. 25. Feasts occurring from the 24th to the end of the month are postponed a day.</p>
    <p:Head1NI>March</p>
    <table:table table:name="TableKalendar03" table:style-name="TableKalendar">
     <table:table-column table:style-name="TableKalendar.A"/>
@@ -681,7 +681,7 @@
       <p:Body>3</p>
      </td>
      <table:table-cell table:style-name="TableKalendar.A1" office:value-type="string">
-      <p:Body>SS. Alexander, P., M., Eventius and theodulus, Mm., and </p>
+      <p:Body>SS. Alexander, P., M., Eventius and Theodulus, Mm., and </p>
       <p:BodyEIndent>Juvenal, B., Conf., Cm.</p>
      </td>
     </tr>
@@ -904,7 +904,7 @@
       <p:Body>6</p>
      </td>
      <table:table-cell table:style-name="TableKalendar.A1" office:value-type="string">
-      <p:Body>St. Norbert, B., M., III cl.</p>
+      <p:Body>St. Norbert, B., Conf., III cl.</p>
      </td>
     </tr>
     <table:table-row table:style-name="TableKalendar.1">
@@ -1105,7 +1105,7 @@
       <p:Body>5</p>
      </td>
      <table:table-cell table:style-name="TableKalendar.A1" office:value-type="string">
-      <p:Body>St. Anthony Mary Saccaria, Conf., III cl.</p>
+      <p:Body>St. Anthony Mary Zaccaria, Conf., III cl.</p>
      </td>
     </tr>
     <table:table-row table:style-name="TableKalendar.1">
@@ -1186,7 +1186,7 @@
       <p:Body>18</p>
      </td>
      <table:table-cell table:style-name="TableKalendar.A1" office:value-type="string">
-      <p:Body>St. Camillius of Lellis, Conf., III cl. </p>
+      <p:Body>St. Camillus of Lellis, Conf., III cl. </p>
       <p:BodyEIndent>— St. Symphorosa and Her Seven Sons, Mm., Cm.</p>
      </td>
     </tr>
@@ -1244,7 +1244,7 @@
       <p:Body>25</p>
      </td>
      <table:table-cell table:style-name="TableKalendar.A1" office:value-type="string">
-      <p:Body>St. James, Ap., II cl. — St. Liborius, B., Conf., Cm.</p>
+      <p:Body>St. James, Ap., II cl. — St. Christopher, M., Cm.</p>
      </td>
     </tr>
     <table:table-row table:style-name="TableKalendar.1">
@@ -1614,7 +1614,7 @@
       <p:Body>11</p>
      </td>
      <table:table-cell table:style-name="TableKalendar.A1" office:value-type="string">
-      <p:Body>SS. Portus and Hyacinth, Mm., Cm.</p>
+      <p:Body>SS. Protus and Hyacinth, Mm., Cm.</p>
      </td>
     </tr>
     <table:table-row table:style-name="TableKalendar.1">

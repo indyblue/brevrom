@@ -2,7 +2,7 @@
 	img();
 	bookmark('orLauds');
 	hour('L','O');
-	rubp('<snr>12</s> Laudes absolute incipiuntur versu:', '<snr>12</s> Lauds always begins with this verse:');
+	rubp('<snr>12</s> Laudes absolute incipiuntur versu:', '<snr>12</s> Lauds begins directly with this verse:');
 	vr('deus_in_adjutorium.php');
 
 	head('De antiphonis et psalmis','Antiphons and psalms',2);

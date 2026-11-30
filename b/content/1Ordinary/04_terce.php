@@ -2,7 +2,7 @@
 	img();
 	bookmark('orTerce');
 	hour('T','O');
-	rubp('<snr>29</s> Tertia absolute incipitur versu:', '<snr>29</s> Terce always begins with this verse:');
+	rubp('<snr>29</s> Tertia absolute incipitur versu:', '<snr>29</s> Terce begins directly with this verse:');
 	vr('deus_in_adjutorium.php');
 
 	rubp('<snr>30</s> De hymno','<snr>30</s> The hymn',1);
@@ -21,7 +21,7 @@
 		Friday (<snr>'. bkref('ps6T') .'</s>) 
 		Saturday (<snr>'. bkref('psST') .'</s>).');
 
-	head('De capitulo et responorio brevi','The little chapter and brief response',2);
+	head('De capitulo et responsorio brevi','The little chapter and brief response',2);
 	rubp('<snr>32</s> Repetita post ultimum psalmum antiphona, subditur capitulum et responsorium breve, prouti Officium occurrens requirit.', '<snr>32</s> After the antiphon is repeated after the last psalm, the little chapter and brief response are said, according to the Office of the day.');
 	
 	head('De oratione','The Collect',2);

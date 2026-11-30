@@ -2,7 +2,7 @@
 	img();
 	bookmark('orPrime');
 	hour('P','O');
-	rubp('<snr>19</s> Prima absolute incipitur versu:', '<snr>19</s> Prime always begins with this verse:');
+	rubp('<snr>19</s> Prima absolute incipitur versu:', '<snr>19</s> Prime begins directly with this verse:');
 	vr('deus_in_adjutorium.php');
 
 	rubp('<snr>20</s> De hymno','<snr>20</s> The hymn',1);
@@ -20,7 +20,7 @@
 		Friday (<snr>'. bkref('ps6P') .'</s>) 
 		Saturday (<snr>'. bkref('psSP') .'</s>).');
 
-	head('De capitulo et responorio brevi','The little chapter and brief response',2);
+	head('De capitulo et responsorio brevi','The little chapter and brief response',2);
 	rubp('<snr>22</s> Repetita post ultimum psalmum antiphona, semper dicitur sequens:', '<snr>22</s> After the antiphon is repeated after the last psalm, always say the following:');
 	bookmark('1tim1_17');
 	lc('1tim1_17.php');

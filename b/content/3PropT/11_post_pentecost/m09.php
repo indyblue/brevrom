@@ -32,7 +32,7 @@
 	prayer('prTemp/post_pentecost/m09w34.php');
 	rubp('Et dicitur ad omnes Horas, etiam ad Vesperas.', 'This prayer is said at all Hours, including Vespers.');
 	vrS('Ord/dirigatur_domine_oratio_mea.php',0,'V');
-	rubp('Ad Magnif. ant. <snr>Hoc genus</s>, preces et oratio <snr>Misericóridæ</s>, ut supra ad Laudes.', 'Magnificat ant. <snr>This kind</s>, preces and the prayer <snr>We beseech thee</s>, as above at Lauds.');
+	rubp('Ad Magnif. ant. <snr>Hoc genus</s>, preces et oratio <snr>Misericórdiæ</s>, ut supra ad Laudes.', 'Magnificat ant. <snr>This kind</s>, preces and the prayer <snr>We beseech thee</s>, as above at Lauds.');
 	space();
 
 	feria(6,12);
