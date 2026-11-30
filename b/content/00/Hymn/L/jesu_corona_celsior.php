@@ -6,7 +6,7 @@ Et véritas sublímior,
 Qui confiténti sérvulo
 Reddis perénne prǽmium:
 
-Da supplicánti cœtui,
+Da supplicánti cœ́tui,
 Hujus rogátu, nóxii
 Remissiónem críminis,
 Rumpéndo nexum vínculi.

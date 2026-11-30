@@ -120,10 +120,7 @@ $regex=array(
 	'/<br\/*>/',
 	'/Deus/', '/tibi/', '/tuam/', '/tuum/', 
 	'/meam/', '/meus/', '/meum/', '/mihi/',
-	'/cœtui/', '/cœtibus/', '/fœdera/', '/fœdere/', '/fœderis/', '/fœtidum/',
-	'/pœnitens/',
-	'/\bÁ/', '/\bÉ/', '/\bÍ/', '/\bÓ/', '/\bÚ/', '/\bÝ/', '/\bǼ/',
-	'/ǽ/', '/œ/'
+	'/\bÁ/', '/\bÉ/', '/\bÍ/', '/\bÓ/', '/\bÚ/', '/\bÝ/', '/\bǼ/'
 );
 $repl=array(
 	'<s:L>',
@@ -154,17 +151,9 @@ $repl=array(
 	'<text:line-break/>',
 	'De­us', 'ti­bi', 'tu­am', 'tu­um', 
 	'me­am', 'me­us', 'me­um', 'mi­hi',
-	'cõtui', 'cõtibus', 'fõdera', 'fõdere', 'fõderis', 'fõtidum',
-	'põnitens',
-	'A', 'E', 'I', 'O', 'U', 'Y', 'Æ',
-	'ã', 'ô'
+	'A', 'E', 'I', 'O', 'U', 'Y', 'Æ'
 );
 
-$txtContent = preg_replace($regex,$repl,$txtContent);
-
-// Use Unicode ligatures: the bundled FreeSerif fonts have standard glyphs.
-$regex=array( '/ã/', '/ô/', '/õ/' );
-$repl=array( 'ǽ', 'œ', 'œ' );
 $txtContent = preg_replace($regex,$repl,$txtContent);
 
 $zip->addFromString("content.xml", $txtContent);

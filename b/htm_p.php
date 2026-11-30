@@ -102,8 +102,6 @@ $regex=array(
 	'/<t2>([^<]*)/',
 	'/<t>/',
 	'/<br\/*>/',
-	'/cœtui/', '/cœtibus/', '/fœdera/', '/fœdere/', '/fœderis/', '/fœtidum/',
-	'/pœnitens/',
 	'/(?<!\pL)Á/u', '/(?<!\pL)É/u', '/(?<!\pL)Í/u', 
 	'/(?<!\pL)Ó/u', '/(?<!\pL)Ú/u', '/(?<!\pL)Ý/u', '/(?<!\pL)Ǽ/u'
 	//,'/ff/', '/fi/', '/fl/', '/ffi/', '/ffl/', '/st/', '/ct/'
@@ -133,9 +131,6 @@ $repl=array(
 	'<span style="float:right;">\1</span>',
 	'&nbsp;',
 	'<br/>',
-	'cœ́tui', 'cœ́tibus', 'fœ́dera', 
-	'fœ́dere', 'fœ́deris', "fœ́tidum",
-	'pœ́nitens',
 	'A', 'E', 'I', 'O', 'U', 'Y', 'Æ'
 	//,'ﬀ', 'ﬁ', 'ﬂ', 'ﬃ', 'ﬄ', 'ﬆ', '﬇'
 );
