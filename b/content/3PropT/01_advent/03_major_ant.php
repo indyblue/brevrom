@@ -48,7 +48,7 @@
 	space();
 	bookmark('Advent21b');
 	head('die 21 decembris', 'December 21',2);
-	rubp('si fiat Officium de festo occurenti, pro commemoratione Adventus, ad Laudes ponitur:', 'if the Office is of an occuring feast, at the commemoration of Advent at Lauds use:');
+	rubp('si fiat Officium de festo occurenti, pro commemoratione Adventus, ad Laudes ponitur:', 'if the Office is of an occurring feast, at the commemoration of Advent at Lauds use:');
 	ant('prTemp/advent/21b.php','*');
 	vrS('prTemp/vox_clamantis_in_deserto_parate_viam_domini.php');
 	rubp('Si vero ea die fiat Officium de dominica, antiphona prædicta dicitur ad <snr>Benedíctus</s>, loco antiphonæ <snr>Ave, María</s>.', 'If this day occurs on a Sunday, the above antiphon is said at the <snr>Benedictus</s>, in place of the antiphon <snr>Hail, Mary</s>.');

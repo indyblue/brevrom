@@ -13,7 +13,7 @@ space();
 <p:BodyEIndent>Of my Saviour crucified.</p>
 <p:BodySm/>
 <p:RubricH>First Dolour:</p>
-<p:BodyEDrop>I PITY thee, O afflicted Mother, on account of the first sword of sorrow which pierced thee, when in the temple, all the outrages which men would inflict on thy beloved Jesus, were presented before thee by Saint Simeon, and which thou already knewest by the sacred Scriptures; outrages which were to cause Him to die before thine eyes, on an infamous cross, exhausted of His blood, abandoned by all, and thyself unable to defend or help Him. By that bitter knowledge then, which for so many years afflicted thy heart, I beseech thee, my Queen, to, obtain me the grace, that during my life, and at my death, I may ever keep the Passion of Jesus, and thy sorrows impressed on my heart.</p>
+<p:BodyEDrop>I PITY thee, O afflicted Mother, on account of the first sword of sorrow which pierced thee, when in the temple, all the outrages which men would inflict on thy beloved Jesus, were presented before thee by Saint Simeon, and which thou already knewest by the sacred Scriptures; outrages which were to cause Him to die before thine eyes, on an infamous cross, exhausted of His blood, abandoned by all, and thyself unable to defend or help Him. By that bitter knowledge then, which for so many years afflicted thy heart, I beseech thee, my Queen, to obtain me the grace, that during my life, and at my death, I may ever keep the Passion of Jesus, and thy sorrows impressed on my heart.</p>
 <p:BodySm/>
 <p:BodyEIndent>Pater. Ave. <sr>(x7)</s> Glória. <sr>verse</s> Holy Mother... <sr>as above.</s></p>
 <p:BodyEIndent><sr>(Repeated after every dolour.)</s></p>

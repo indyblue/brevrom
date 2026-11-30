@@ -387,7 +387,7 @@
      </td>
     </tr>
    </table>
-   <p:Rubric>* In leap year St. Mattias is kept on Feb. 25. Feasts occuring from the 24th to the end of the month are postponed a day.</p>
+   <p:Rubric>* In leap year St. Mattias is kept on Feb. 25. Feasts occurring from the 24th to the end of the month are postponed a day.</p>
    <p:Head1NI>March</p>
    <table:table table:name="TableKalendar03" table:style-name="TableKalendar">
     <table:table-column table:style-name="TableKalendar.A"/>

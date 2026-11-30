@@ -4,7 +4,7 @@
 	// img();
 	headSt(1102,1,'in Commem. Omnium Fidelium Defunctorum','the Commem. of all the Faithful Departed');
 	
-	rubp('<snr>¶</s> Commemoratio omnium Fidelium defunctorum excludit tum festa occurrentia, tum festa transferenda cujusvis ritus. Si tamen inciderit in dominicam, iisdem cum juribus, in seq. feria secunda celebratur, translato, vel penitus omisso, juxta rubricas, quolibet alio festa.','<snr>¶</s> This feast excludes all occuring feasts and also all transferred feasts of any rite. If it should fall on a Sunday, it is celebrated with the same privileges on the following Monday; any other feast being transferred or omitted, according to the rubrics.');
+	rubp('<snr>¶</s> Commemoratio omnium Fidelium defunctorum excludit tum festa occurrentia, tum festa transferenda cujusvis ritus. Si tamen inciderit in dominicam, iisdem cum juribus, in seq. feria secunda celebratur, translato, vel penitus omisso, juxta rubricas, quolibet alio festa.','<snr>¶</s> This feast excludes all occurring feasts and also all transferred feasts of any rite. If it should fall on a Sunday, it is celebrated with the same privileges on the following Monday; any other feast being transferred or omitted, according to the rubrics.');
 	rubp('Omnia dicuntur ut in communi Officio Defunctorum, circa finem Breviarii <snr>p. '. bkref('offDef') .'</s>, præter ea quæ hic habentur propria.','All as in the Office of the Dead, near the end of the Breviary, <snr>p. '. bkref('offDef') .'</s>, except those parts given here as proper.');
 	hour('L');
 	rubp('Absolute incipitur ab ant. <snr>Exultábunt Dómino, p. '. bkref('offDefL') .'</s>', 'The hour begins immediately with the ant. <snr>The humbled, p. '. bkref('offDefL') .'</s>');

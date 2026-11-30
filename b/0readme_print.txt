@@ -55,10 +55,19 @@ desktop = ctx.ServiceManager.createInstanceWithContext(
 base = "/home/user/www/brevrom/b/output/b"
 doc = desktop.loadComponentFromURL(
     uno.systemPathToFileUrl(base + ".odt"), "_blank", 0, ())
-doc.DocumentIndexes.getByIndex(0).update()
+# Load linked illustrations before updating pagination and references.
+doc.updateLinks()
+doc.refresh()
+for _ in range(3):
+    for i in range(doc.DocumentIndexes.Count):
+        doc.DocumentIndexes.getByIndex(i).update()
+    doc.TextFields.refresh()
 doc.storeToURL(
     uno.systemPathToFileUrl(base + ".pdf"),
-    (PropertyValue("FilterName", 0, "writer_pdf_Export", 0),))
+    (PropertyValue("FilterName", 0, "writer_pdf_Export", 0),
+     PropertyValue("FilterData", 0,
+                   uno.Any("[]com.sun.star.beans.PropertyValue",
+                           (PropertyValue("IsSkipEmptyPages", 0, False, 0),)), 0)))
 doc.close(True)
 desktop.terminate()
 PY

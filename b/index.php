@@ -162,12 +162,10 @@ $repl=array(
 
 $txtContent = preg_replace($regex,$repl,$txtContent);
 
-// This undoes the custom dipthong font modifications.
-/*
+// Use Unicode ligatures: the bundled FreeSerif fonts have standard glyphs.
 $regex=array( '/ã/', '/ô/', '/õ/' );
 $repl=array( 'ǽ', 'œ', 'œ' );
 $txtContent = preg_replace($regex,$repl,$txtContent);
-// */
 
 $zip->addFromString("content.xml", $txtContent);
 
