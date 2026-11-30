@@ -7,16 +7,14 @@
 		rubp(
 		bkref('BVMant1', "I Alma Redemptoris") .', '
 			. bkref('BVMant1n', "I - Nativ.") .', '
-			. bkref('BVMant2', "II Ave Regina") .' '
+			. bkref('BVMant2', "II Ave Regina") .', '
 			. bkref('BVMant3', "III Regina Caeli") .', '
-			. bkref('BVMant4', "IV Salve Regina") 
-			.'</s>', 
+			. bkref('BVMant4', "IV Salve Regina"),
 		bkref('BVMant1', "I Alma Redemptoris") .', '
 			. bkref('BVMant1n', "I - Nativ.") .', '
-			. bkref('BVMant2', "II Ave Regina") .' '
+			. bkref('BVMant2', "II Ave Regina") .', '
 			. bkref('BVMant3', "III Regina Caeli") .', '
-			. bkref('BVMant4', "IV Salve Regina") 
-			.'</s>');
+			. bkref('BVMant4', "IV Salve Regina"));
 
 
 	space();

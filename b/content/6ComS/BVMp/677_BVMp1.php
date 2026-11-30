@@ -430,6 +430,7 @@ if($weekly) rubp('','Full Psalter:
 	space();
 
 	lc('ecclus24_24.php');
+	space();
 	vrS('Ord/ora_pro_nobis_sancta_dei_genitrix.php');
 	space();
 

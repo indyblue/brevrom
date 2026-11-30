@@ -27,3 +27,7 @@ You will also need the images, which are in the repository under `b/Images`. The
 - If manual edits were made, repeat the `Update All` step above to be sure all references are updated.
 - In the menu choose `File -> Export as ... -> Export as PDF`, and follow the prompts.
 - In the export as PDF dialog, select "Export automatically inserted blank pages"
+
+## Kindle EPUB generation
+
+See [EPUB_RUNBOOK.md](EPUB_RUNBOOK.md) for the tested one-command build of `breviary_parvum.epub` and `breviary_br.epub`, validation, prerequisites and the recovered historical workflow.

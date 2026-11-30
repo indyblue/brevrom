@@ -348,10 +348,12 @@ if($weekly) rubp('','Full Psalter:
 
 	bvm_head(13);
 	lc('ecclus24_19.php');
+	space();
 	vrS('prSanct/post_partum_virgo_inviolata_permansisti.php');
 	space();
 	bvm_head(2);
 	lc('is7_14-15.php');
+	space();
 	vrS('Ord/angelus_domini_nuntiavit_mariae.php');
 	space();
 
@@ -513,10 +515,12 @@ if($weekly) rubp('','Full Psalter:
 
 	bvm_head(13);
 	lc('ecclus24_24.php');
+	space();
 	vrS('Ord/ora_pro_nobis_sancta_dei_genitrix.php');
 	space();
 	bvm_head(2);
 	lc('is7_14-15.php');
+	space();
 	vrS('Ord/angelus_domini_nuntiavit_mariae.php');
 	space();
 

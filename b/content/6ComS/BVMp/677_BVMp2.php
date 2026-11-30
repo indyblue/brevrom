@@ -288,6 +288,7 @@ if($weekly) rubp('','Full Psalter:
 	space();
 
 	lc('is7_14-15.php');
+	space();
 	vrS('Ord/angelus_domini_nuntiavit_mariae.php');
 	space();
 
@@ -354,7 +355,7 @@ if($weekly) rubp('','Full Psalter:
 		reading('vr/gloria_patri-s.php',0);
 		space();
 
-		ant('spiritus_sanctus_in_te_descendet.php');
+		ant('spiritus_sanctus_in_te_descendet.php','1');
 	}
 	space();	
 	if($old==1) {
@@ -417,6 +418,7 @@ if($weekly) rubp('','Full Psalter:
 	space();
 
 	lc('is7_14-15.php');
+	space();
 	vrS('Ord/angelus_domini_nuntiavit_mariae.php');
 	space();
 
