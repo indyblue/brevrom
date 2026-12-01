@@ -2,6 +2,6 @@
 Encoding=UTF-8
 Name=Link to 
 Type=Link
-URL=http://localhost/test.php?XDEBUG_SESSION_START=1
+URL=http://localhost/brevrom/tools/scaffolds/test.php?XDEBUG_SESSION_START=1
 Icon=text-html
 Name[en_US]=test (link) - debug start

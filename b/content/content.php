@@ -65,10 +65,10 @@ $_GET['O'] = 0;
 $_GET['comm'] = 0;
 
 // Switch to determine if headings are in English or Latin
-$_GET['L'] = 0;
+$_GET['L'] = (($_GET['x'] ?? '') === '1') ? 1 : 0;
 $_GET['interl-off'] = 0;
 // Forces parallel headings
-$_GET['par'] = 0;
+$_GET['par'] = (($_GET['x'] ?? '') === '1') ? 1 : 0;
 
 // Short/Long form
 //  0 = short form

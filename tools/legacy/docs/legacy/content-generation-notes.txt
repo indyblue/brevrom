@@ -1,0 +1,25 @@
+Archived notebook block from b/content/content.php. Commands refer to the original content working directory.
+
+/*
+!!!!!!BACKUP BEFORE USING!!!!!!!!
+vim/ /*.php *\*.php *\*\*.php *\*\*\*.php *\*\*\*\*.php *\*\*\*\*\*.php
+set backup | set nomore | ar *.php *\*.php *\*\*.php *\*\*\*.php *\*\*\*\*.php *\*\*\*\*\*.php
+ar *.php~ *\*.php~ *\*\*.php~ *\*\*\*.php~
+redir >das.txt | argdo g/rubrics(/p
+redir END
+
+g/E486/-2,d
+g/lines,/d
+%s/<[^>]*>/<>/ig
+
+Per Dóminum. - Through our Lord.
+Per eúmdem Dóminum. - Through the same.
+Per Dóminum...in unitáte ejúsdem Spíritus Sancti. -
+	Through our Lord...in the unity of the same Holy Spirit.
+Qui vivis. - Who livest.
+Qui tecum vivit. - Who liveth.
+
+echo '   <text:section text:style-name="Sect1" text:name="Section1" text:protected="true">';
+echo '   </text:section>';
+
+ */

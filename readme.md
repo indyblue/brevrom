@@ -1,33 +1,39 @@
-# To set up LibreOffice:
+# Breviarium Romanum
 
-## hyphenation dictionary
-```
-b/hyph/dict_la-va-github.oxt
-```
-You should be able to double-click and it will auto install. If this doesn't work, open LibreOffice Writer, and in the menu choose `Tools -> Extensions`, then add.
+Latin and English texts of the Roman day hours, with printable PDFs and reflowable EPUBs for the Roman Breviary and Little Office.
 
-## Fonts
+[Download a release](https://github.com/indyblue/brevrom/releases) · [Choose an edition](docs/GITHUB_RELEASE_RUNBOOK.md#release-lineup)
 
-The primary font used is `FreeSerif`. `Old London` is used for headers and drop caps. `FancyVR` is used for the versicle/responses. All of these fonts are saved in the repository under `b/font`. You will probably want the `TTF` files (True Type Font).
+## Build and publish
 
-They should be installed in your operating system, so that they will be available for LibreOffice to use. (There are plenty of instructional websites or videos online to help with this process)
+Run commands from the repository root.
 
-## opening the `odt` file
+- [Print editions](docs/PRINT_RUNBOOK.md) — generate PDFs, choose POD settings and edit ODTs.
+- [EPUB editions](docs/EPUB_RUNBOOK.md) — generate and validate e-reader books.
+- [GitHub releases](docs/GITHUB_RELEASE_RUNBOOK.md) — choose editions, generate release notes and package downloads.
+- [Container setup](docs/DOCKER.md) — run the local PHP environment.
+- [PHP upgrades](docs/UPGRADE.md) — validate a new runtime and retain a rollback.
 
-These will generally be available in the repository [Releases](https://github.com/indyblue/brevrom/releases). You'll need to download the odt file.
+## Editing an ODT
 
-You will also need the images, which are in the repository under `b/Images`. The odt file needs to be in the same place as the Images directory.
+Open the editable ODT in LibreOffice Writer. Before editing:
 
-## Formatting and exporting as pdf in LibreOffice
+- Install the TTF files from [b/font](b/font): FreeSerif (including bold and italic variants), Old London and FancyVR.
+- Add the [Latin hyphenation dictionary](b/hyph/dict_la-va-github.oxt) through **Tools → Extensions**.
+- For older release ODTs, keep the accompanying `Images` directory beside the document. Newly generated ODTs embed their illustrations.
 
-- Open the document
-- If it tells you it's opened as "read only," click the "edit" button.
-- In the menu choose `Tools -> Update -> Update All`. This will update pagination, the Table of Contents, etc.
-- Make any desired manual edits, such as inserting additional page breaks etc.
-- If manual edits were made, repeat the `Update All` step above to be sure all references are updated.
-- In the menu choose `File -> Export as ... -> Export as PDF`, and follow the prompts.
-- In the export as PDF dialog, select "Export automatically inserted blank pages"
+After edits, update all indexes and page references before exporting to PDF. Include **automatically inserted blank pages** in the export so facing pages and gutters remain correct.
 
-## Kindle EPUB generation
+See the [print runbook](docs/PRINT_RUNBOOK.md#editing-an-odt-manually) for details.
 
-See [EPUB_RUNBOOK.md](EPUB_RUNBOOK.md) for the tested one-command build of `breviary_parvum.epub` and `breviary_br.epub`, validation, prerequisites and the recovered historical workflow.
+## Editing and proofreading
+
+- [Accent fixer](tools/scaffolds/accent.htm) — choose Latin accents interactively and copy the corrected text.
+- [Latin diff](tools/scaffolds/diff.htm) — compare text while ignoring accents, ligature differences and punctuation.
+- [Psalm index](tools/scaffolds/psalms/psalms.htm) and [Psalter index](tools/scaffolds/psalms/psalter.htm) — browse texts and commentary for proofreading.
+- [Hyphenation test](tools/scaffolds/hyphenation/testP.htm) — inspect word breaks in sample text.
+- [Pattern compressor](tools/scaffolds/hyphenation/compressor.html) — prepare hyphenation patterns.
+
+Historical notes, obsolete automation and the relocation inventory are archived under [tools/legacy](tools/legacy).
+
+[License](LICENSE.md)

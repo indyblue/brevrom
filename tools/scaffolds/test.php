@@ -11,7 +11,7 @@ foreach ($arrayOne as $key => $valueOne) {
   echo "key: $key one: $valueOne two: $valueTwo three: $valueThree<br/>";
 }
 
-require 'b/content/fn/head.php';
+require dirname(__DIR__, 2) . '/b/content/fn/head.php';
 head('asdf-la','asdf-en', '2Ps');
 exit;
 $x='2Ps';
@@ -65,7 +65,7 @@ $x = preg_split('/^\s*(asdf)/',$t,2, PREG_SPLIT_DELIM_CAPTURE);
 //$x = mb_split('\|',$t);
 var_export($x);
 exit;
-$file = './test.php';
+$file = __FILE__;
 if(file_exists($file)) {
 	echo "$file<br/>";
 	$m = filemtime($file);

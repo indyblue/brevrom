@@ -87,7 +87,7 @@ If a command fails, inspect the error and conversion log. Previously published E
 
 ## Historical workflow
 
-The recovered notes are `/home/user/0das/1/books/texdown/texdown-node/brevrom/brevrom.txt`. The mirror and manually trimmed menu files live under `/home/user/tmp/kindle-brev/localhost/brevrom/b/`, with a prior repair audit under `repair-20261013/`.
+The recovered notes are archived in [epub-httrack.txt](../tools/legacy/docs/legacy/epub-httrack.txt). The original remains at `/home/user/0das/1/books/texdown/texdown-node/brevrom/brevrom.txt`. The mirror and manually trimmed menu files live under `/home/user/tmp/kindle-brev/localhost/brevrom/b/`, with a prior repair audit under `repair-20261013/`.
 
 The old process mirrored `http://localhost/brevrom/b/htm_k.htm` with HTTrack, copied/trimmed its menu into `htm_k_parv.html` and `htm_k_br.html`, converted each with Calibre, and ran the external first-letter postprocessor. HTTrack supplied static files and local links; the new exporter supplies those directly while retaining the PHP cross-file repair. The historical files have been left intact for comparison and recovery.
 

@@ -1,0 +1,52 @@
+rd=~/tmp/kindle-brev
+id=localhost/brevrom/b
+
+# to create:
+###########################################################
+mkdir -p $rd
+cd $rd
+httrack http://$id/htm_k.htm
+ln -s /home/user/0das/1/books/texdown/texdown-node/first-letter/index.js ./first-letter.js
+
+cd $rd
+cd $rd/$id
+
+
+infile=$rd/$id/htm_k.html
+outfile=$rd/breviary.epub
+
+in1=$rd/$id/htm_k.html
+
+###########################################################
+infile=$rd/$id/htm_k_parv.html
+outfile=$rd/breviary_parvum.epub
+ml=5
+
+infile=$rd/$id//htm_k_br.html
+outfile=$rd/breviary_br.epub
+ml=5
+
+###########################################################
+cp $in1 $infile
+gvim $infile
+
+###########################################################
+
+ebook-convert "$infile" "$outfile" --title "Breviarium Romanum"  --authors "Catholic Church"  \
+--breadth-first --max-levels=$ml \
+--use-auto-toc --disable-dehyphenate --no-default-epub-cover \
+--chapter "//*[@class='Head1' or @class='Head2']" \
+--level1-toc "//*[@class='Head1']" \
+--level2-toc "//*[@class='Head2']" \
+--max-toc-links 5000 --duplicate-links-in-toc  --toc-threshold 500
+
+./first-letter.js --epub --brev -cfl-drop $outfile -f
+
+/home/user/tmp/koreader/0koreader.AppImage /home/user/tmp/kindle-brev/breviary_parvum.epub
+/home/user/tmp/koreader/0koreader.AppImage /home/user/tmp/kindle-brev/breviary_br.epub
+
+d=/home/user/fs-mnt/0docs
+cp /home/user/tmp/kindle-brev/breviary_parvum.epub $d/breviary/breviary_parvum.epub
+
+
+ebook-convert "$outfile" "${outfile%.epub}.azw3"

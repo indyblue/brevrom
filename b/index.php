@@ -60,7 +60,7 @@ if($isx) {
 	);
 
 	$txtContent = preg_replace(array(
-		'/<tr>\s*<td:A[0-9]>(.*?)<\/td>\s*<td:B[0-9]>(.*?)<\/td>\s*<\/tr>/s',
+		'/<tr>\s*<td:A[0-9]+>(.*?)<\/td>\s*<td:B[0-9]+>(.*?)<\/td>\s*<\/tr>/s',
 		'/<table[^:>]*>(?!\s*<tr[^>]*>)/s',
 		'/(?!<\/tr[^>]*>\s*)<\/table[^:>]*>/s',
 	),array(
@@ -156,6 +156,10 @@ $repl=array(
 
 $txtContent = preg_replace($regex,$repl,$txtContent);
 
+// Section names must be unique (the historical two-column markers reused Section1).
+$sectionNumber = 0;
+$txtContent = preg_replace_callback('/text:name="Section1"/',
+    function () use (&$sectionNumber) { return 'text:name="PrintSection' . ++$sectionNumber . '"'; }, $txtContent);
 $zip->addFromString("content.xml", $txtContent);
 
 $fh = fopen("./output/content.xml", 'w');
