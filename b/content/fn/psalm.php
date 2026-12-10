@@ -41,8 +41,13 @@ function psref($num, $parts=0, $dir = false) {
 //   0 - plain
 //   1 - bolded first letter
 //   2 - indent
+//   3 - CSS paragraph indent
 //   10 = plain with V/R recognition
-function psalm($num, $part=0, $cross=0, $dir = false, $index='2Ps', $comm=0, $drop=1, $style2=1) {
+function psalm($num, $part=0, $cross=0, $dir = false, $index='2Ps', $comm=0, $drop=1, $style2=null) {
+	if($style2===null)
+		$style2 = (($_GET['psalm_style'] ?? '')==='indent') ? 3 : 1;
+	$bodyStyle = ($style2==3) ? 'Indent' : '';
+	$separateVerses = !empty($_GET['kindle']) || $style2==3;
 	if(!$dir) $dir = $_GET['root'] . "/00/Psalm/";
 	
 	if($comm==0 && isset($_GET['comm']) && $_GET['comm']>0) $comm=$_GET['comm'];
@@ -129,7 +134,7 @@ function psalm($num, $part=0, $cross=0, $dir = false, $index='2Ps', $comm=0, $dr
 	//   0 - plain
 	//   1 - bolded first letter
 	//   2 - indent
-	if($style2==0)
+	if($style2==0 || $style2==3)
 		$line_style = function($txt){ return $txt;};
 	elseif($style2==1)
 		$line_style = function($txt){ return style_first_letter($txt,"sb");};
@@ -197,7 +202,7 @@ function psalm($num, $part=0, $cross=0, $dir = false, $index='2Ps', $comm=0, $dr
 			} elseif($drop==1) {
 				$verse_count++;
 				$v2 = 0;
-				if(strlen($Lpieces[$i+1])==0) {
+				if($separateVerses || strlen($Lpieces[$i+1])==0) {
 					$l2L = '';
 					$l2E = '';
 				} elseif(strpos($Lpieces[$i+1],'<')===0) {
@@ -224,15 +229,15 @@ function psalm($num, $part=0, $cross=0, $dir = false, $index='2Ps', $comm=0, $dr
 						$l2E .'</p>
   </td></tr>'."\n";
 				$drop=0;
-				$i++;
+				if(!$separateVerses) $i++;
 				$verse_count += $v2;
 			} else {
 				$verse_count++;
 				echo '  <tr><td:A1>
-   <p:BodyL>'. numComm($comm,$verse_count,2) .
+   <p:BodyL'. $bodyStyle .'>'. numComm($comm,$verse_count,2) .
 		$line_style($Lpieces[$i]) .'</p>
   </td><td:B1>
-   <p:BodyE>'. numComm($comm,$verse_count) .
+   <p:BodyE'. $bodyStyle .'>'. numComm($comm,$verse_count) .
 		$line_style($Epieces[$i]) .
 		numComm($comm,$verse_count,$Cpieces) .'</p>
   </td></tr>'."\n";

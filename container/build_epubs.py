@@ -66,51 +66,8 @@ def static_path(path):
     return path[:-4] + '.html' if path.endswith('.php') else path
 
 
-def epub_typography(doc):
-    """Apply the old first-letter.js --brev presentation before Calibre converts."""
-    for span in doc.xpath('//span[@class="Bold"]'):
-        span.drop_tag()
-    for el in doc.xpath('//div[@class="BodyDrop" or @class="BodyLDrop" or @class="BodyEDrop"]'):
-        # The source sometimes puts two opening verses in one drop-cap paragraph.
-        # Keep the language's body style: the next sibling can be a 2pt spacer
-        # or rule (not another verse), especially after the two-verse Psalm 116.
-        body_class = el.get('class').removesuffix('Drop')
-        for br in list(el.findall('br')):
-            new = etree.Element('div', {'class': body_class})
-            new.text = br.tail
-            br.tail = None
-            children = list(el)
-            for child in children[children.index(br) + 1:]:
-                new.append(child)
-            el.remove(br)
-            el.addnext(new)
-        # Preserve inline rubrics while wrapping only the first nonspace letter.
-        for text in el.xpath('.//text()'):
-            match = re.search(r'\S', str(text))
-            if not match:
-                continue
-            parent = text.getparent()
-            prefix, letter, rest = str(text)[:match.start()], str(text)[match.start()], str(text)[match.start()+1:]
-            span = etree.Element('span', {'class': 'fl-drop'})
-            span.text, span.tail = letter, rest
-            if text.is_tail:
-                parent.tail = prefix
-                parent.addnext(span)
-            else:
-                parent.text = prefix
-                parent.insert(0, span)
-            break
-
-
 def stylesheet():
-    css = (SOURCE / 'b/htm_k.css').read_text()
-    css = re.sub(r'/\*.*?\*/', '', css, flags=re.S)
-    css = css.replace(':first-letter', ' .fl-drop')
-    css += '''\n/* Kindle drop caps previously applied by first-letter.js --brev. */
-.fl-drop {font-family: BlackLetter; line-height: 1; padding: 0 0.1em;
- margin-right: 0.1em; font-size: 2.1em; border: 3px double black; float: left;}
-'''
-    return css
+    return re.sub(r'/\*.*?\*/', '', (SOURCE / 'b/htm_k.css').read_text(), flags=re.S)
 
 
 def export_html(port, destination, jobs):
@@ -145,7 +102,6 @@ def export_html(port, destination, jobs):
                     shutil.copy2(asset, target_asset)
                 relative = posixpath.relpath(static_path(target_path), posixpath.dirname(static_path(path)) or '.')
                 el.set(attr, relative + ('#' + fragment if fragment else ''))
-        epub_typography(doc)
         out = destination / static_path(path)
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_bytes(html.tostring(doc, encoding='utf-8', doctype='<!DOCTYPE html>'))
@@ -207,32 +163,6 @@ def export_html(port, destination, jobs):
     return len(seen)
 
 
-def finish_typography(path):
-    """Match the historical post-Calibre drop-cap sizes and English indentation.
-
-    Calibre rescales font sizes during conversion, so the old postprocessor's
-    2.1em declaration must be applied afterward, not only to the input CSS.
-    """
-    replacement = path.with_suffix('.typography.epub')
-    with zipfile.ZipFile(path) as source, zipfile.ZipFile(replacement, 'w') as target:
-        for info in source.infolist():
-            data = source.read(info.filename)
-            if info.filename.endswith('stylesheet.css'):
-                css = data.decode()
-                css, count = re.subn(
-                    r'([^{}]*\.fl-drop[^{}]*\{)[^}]*}',
-                    lambda m: m[1] + '\n line-height: 1; padding: 0 0.1em; margin-right: 0.1em;'
-                    '\n font-size: 2.1em; border: 3px double black; float: left;\n}', css)
-                if not count:
-                    raise RuntimeError('Calibre lost the drop-cap CSS class')
-                css = re.sub(r'(\.body[le]\s.*\n)(\s*)(.*)',
-                             lambda m: m[1] + ('' if 'text-indent' in m[3] else m[2] + 'text-indent: 1em;\n') + m[2] + m[3],
-                             css, count=1)
-                data = css.encode()
-            target.writestr(info, data)
-    os.replace(replacement, path)
-
-
 def check_epub(path):
     """Check package, XML, resources, spine, TOC and internal fragment links."""
     errors = []
@@ -277,9 +207,11 @@ def check_epub(path):
                         errors.append(f'Missing link resource: {name}: {val}')
                     elif url.fragment and target in xml and not xml[target].xpath('//*[@id=$f or @name=$f]', f=unquote(url.fragment)):
                         errors.append(f'Missing link anchor: {name}: {val}')
+        drop_classes = set()
         for name, kind in items.values():
             if kind == 'text/css':
                 css = archive.read(name).decode()
+                drop_classes.update(re.findall(r'\.([\w-]+)::?first-letter\b', css))
                 for _, value in re.findall(r"url\(\s*(['\"]?)(.*?)\1\s*\)", css):
                     url = urlsplit(value)
                     if url.scheme or url.netloc:
@@ -288,10 +220,13 @@ def check_epub(path):
                     if target not in archive.namelist():
                         errors.append(f'Missing CSS asset: {name}: {value}')
         soft_hyphens = sum(archive.read(n).decode().count('\xad') for n in xml if n.endswith(('.html', '.xhtml')))
-        drop_caps = sum(len(doc.xpath('//*[contains(concat(" ", normalize-space(@class), " "), " fl-drop ")]'))
-                        for doc in xml.values())
+        drop_caps = sum(bool(drop_classes.intersection((el.get('class') or '').split()))
+                        for doc in xml.values() for el in doc.iter())
         if not soft_hyphens or not drop_caps:
-            errors.append('Expected authored soft hyphens and explicit drop caps')
+            errors.append('Expected authored soft hyphens and native CSS drop caps')
+        if any(doc.xpath('//*[contains(concat(" ", normalize-space(@class), " "), " fl-drop ")]')
+               for doc in xml.values()):
+            errors.append('Unexpected legacy first-letter spans')
         # Calibre must include all readable content in its reading order.
         for key, (name, kind) in items.items():
             if kind == 'application/xhtml+xml' and key not in spine:
@@ -369,7 +304,6 @@ def main():
                     '--level1-toc', "//*[@class='Head1']", '--level2-toc', "//*[@class='Head2']",
                     '--max-toc-links', '5000', '--duplicate-links-in-toc', '--toc-threshold', '500',
                     stdout=stream, stderr=subprocess.STDOUT, env=environment)
-            finish_typography(work / filename)
             result = check_epub(work / filename)
             result['conversion_and_check_seconds'] = round(time.perf_counter() - conversion_started, 2)
             print(f'Validated {filename}', flush=True)
@@ -379,8 +313,6 @@ def main():
         # Publish only when BOTH complete books have passed validation.
         for filename in PROFILES.values():
             target = output / filename
-            if target.exists():
-                shutil.copy2(target, output / (filename + '.bak'))
             shutil.copy2(work / filename, output / (filename + '.new'))
             os.replace(output / (filename + '.new'), target)
         for result in results:

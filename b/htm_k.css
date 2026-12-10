@@ -70,15 +70,19 @@ body {
 }
 div.BodyDrop:first-letter,
 div.BodyLDrop:first-letter,
-div.BodyEDrop:first-letter { 
-	font-family:BlackLetter;
-	font-size:150%; 
-	vertical-align:bottom;
+div.BodyEDrop:first-letter {
+	font-size:2.1em;
+	line-height:1;
+	padding:0 0.1em;
+	margin-right:0.1em;
+	border:3px double black;
+	float:left;
+	text-indent:0;
 }
 
 
 
-.Body, .BodyL, .BodyE { font-size:100% }
+.Body, .BodyL, .BodyE { font-size:100%; text-indent:0; }
 .BodySm, .BodyLSm, .BodyESm {font-size:94%;}
 .BodyIndent, .BodyLIndent, .BodyEIndent 
 	{text-indent:1em;}

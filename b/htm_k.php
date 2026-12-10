@@ -6,6 +6,7 @@ mb_internal_encoding('UTF-8');
 $no_image=1;
 $kindle=1;
 $_GET['kindle'] = 1;
+$_GET['psalm_style'] = 'indent';
 $_GET['htm'] = 1;
 $_GET['old'] = 1;
 $_GET['abbrev'] = 1;
