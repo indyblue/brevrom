@@ -72,11 +72,11 @@ def epub_typography(doc):
         span.drop_tag()
     for el in doc.xpath('//div[@class="BodyDrop" or @class="BodyLDrop" or @class="BodyEDrop"]'):
         # The source sometimes puts two opening verses in one drop-cap paragraph.
-        # The old postprocessor split these at BR and used the next verse's style.
+        # Keep the language's body style: the next sibling can be a 2pt spacer
+        # or rule (not another verse), especially after the two-verse Psalm 116.
+        body_class = el.get('class').removesuffix('Drop')
         for br in list(el.findall('br')):
-            following = el.getnext()
-            new = etree.Element('div', {'class': following.get('class', 'BodyL')
-                                      if following is not None else 'BodyL'})
+            new = etree.Element('div', {'class': body_class})
             new.text = br.tail
             br.tail = None
             children = list(el)
