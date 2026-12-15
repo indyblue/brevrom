@@ -12,22 +12,43 @@ EPUB, print and regression tooling. Calibre and LibreOffice run on the host.
 The routes are listed at the top of [`container/nginx.conf`](../container/nginx.conf).
 PHP errors and warnings go to the container log (`docker logs brevrom`), never into
 pages or generated books; see [`container/php.ini`](../container/php.ini).
-The page `htm_p.php` also loads `/dist/my-preact.js` and `/etc/dom-tools.js` from the
-neighbouring `root` site, so the mounted directory is the whole `www` folder.
+Only this repository is mounted (read-write, at `/var/www/html/brevrom`). The page
+`htm_p.php` also loads `/dist/my-preact.js` and `/etc/dom-tools.js` from the
+neighbouring `root` site, so just those two folders are mounted read-only beside it.
+Nothing else in `/home/user/www` is visible to the container.
+
+## Build and run
+
+Build the image, then run it as a systemd user service from
+[`container/brevrom-docker.service`](../container/brevrom-docker.service). The
+unit assumes the repository is at `~/www/brevrom` and the root site at `~/www/root`.
 
 ```sh
+cd ~/www/brevrom
 docker build -t localhost/brevrom:latest .
 
-docker run --name brevrom -d --replace \
-  --userns=keep-id:uid=82,gid=82 --user 0:0 \
-  -v /home/user/www:/var/www/html \
-  -p 127.0.0.1:8081:8081 -p 127.0.0.1:9000:9000 \
-  localhost/brevrom:latest
+# Link the unit from the repository, so edits to it apply after a daemon-reload.
+mkdir -p ~/.config/systemd/user
+ln -sf ~/www/brevrom/container/brevrom-docker.service ~/.config/systemd/user/
+systemctl --user daemon-reload
+systemctl --user enable --now brevrom-docker.service
+
+# Optional: start at boot and keep running after logout. Without lingering,
+# user services run only while you are logged in. This applies to all of
+# your user services, not just this one.
+loginctl enable-linger "$USER"
 ```
 
-Tested with rootless Podman (`docker` on this machine). The live service is the
-user unit `~/.config/systemd/user/brevrom-docker.service`, which runs the same
-command in the foreground; it publishes the same two ports.
+Check it with `systemctl --user status brevrom-docker.service` and
+`curl --noproxy '*' http://127.0.0.1:8081/b/w/100_intro.php`. After rebuilding the
+image or editing the unit, run `systemctl --user daemon-reload` (unit edits only) and
+`systemctl --user restart brevrom-docker.service`.
+Avoid `systemctl --user disable` or `reenable` unless you mean it: disabling a
+linked unit also deletes the link, so it has to be linked again before `enable`.
+
+Tested with rootless Podman (`docker` on this machine). The unit runs the container
+in the foreground, so its output goes to the journal
+(`journalctl --user -u brevrom-docker.service`).
 
 A front proxy only needs to forward the brevrom paths, for example in nginx:
 
