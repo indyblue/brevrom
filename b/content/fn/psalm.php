@@ -5,7 +5,15 @@ function canticle($num, $part=0, $cross=0) {
 	psalm($num, $part, $cross, $_GET['root'] . "/00/Canticle/",'2Cant');
 }
 
-function reading($num, $drop=1, $style2=1) {
+function reading($num, $drop=1, $style2=null) {
+	if($style2===null) {
+		$style2 = 1;
+		// Psalm-like readings (including short doxologies) follow the ebook
+		// verse style; other prayers retain their usual initials and V/R styles.
+		if(($_GET['psalm_style'] ?? '')==='indent' &&
+			preg_grep('/ \* /u', file_load($_GET['root'] . '/00/Canticle/' . $num)))
+			$style2 = 3;
+	}
 	psalm($num, 0, 0, $_GET['root'] . "/00/Canticle/",'2Cant',0,$drop,$style2);
 }
 

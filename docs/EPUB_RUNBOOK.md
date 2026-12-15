@@ -45,7 +45,7 @@ python3 container/build_epubs.py --jobs 1 --output b/output/epub-serial
 3. Split `b/htm_k.htm` at its existing `sec1` and `sec3` markers to create the two menus automatically. To change book contents, edit the repository menu rather than a downloaded mirror.
 4. Render the linked Kindle pages and follow their local page dependencies. This is real PHP rendering, including `b/htm_links.php`; it is not a copy of raw PHP source. Both Latin and linked English pages are included.
 5. Rewrite local page URLs to relative HTML paths, copy the required assets, and verify every local file and fragment target before conversion. The current menu reaches 71 rendered pages across the two books.
-6. Use `b/htm_k.css` for native CSS initials; `$_GET['psalm_style'] = 'indent'` in `b/htm_k.php` selects 1em indentation for psalms and canticles.
+6. Use `b/htm_k.css` for native CSS initials; `$_GET['psalm_style'] = 'indent'` in `b/htm_k.php` selects 1em indentation for psalms, canticles and asterisked readings (Te Deum, Athanasian Creed, and the asterisked Gloria Patri and Requiem æternam). Readings without asterisked verse divisions retain their existing style, as do explicit style overrides.
 7. Run Calibre using the existing chapter/TOC selectors and breadth-first traversal. The depth limit is increased from 5 to 100 so cross-file dependencies are not silently omitted. Hyphenation is retained.
 8. Check both EPUBs. Only after both pass are the output files replaced.
 9. Remove the temporary source, containers and Calibre copy. Generated outputs stay under the ignored `b/output` directory.

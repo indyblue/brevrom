@@ -69,16 +69,23 @@ $html1 = '<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
 	<STYLE type="text/css">
 	div.h2 {display:'.($v?'auto':'none').';}
 	</STYLE>
-	<script type="text/javascript" src="jquery-1.7.2.min.js"></script>
 	<script type="text/javascript">
-		$(document).ready(function() {
-			$(document).on("click","a",function(e) {
-				var $this = $(this);
-				var $target = $( this.href.replace(/.*(#.*)/,"$1") );
-				if($target.length && !$target.is(":visible")) {
-					$target.parents().show();
-				}
-			});
+		function isVisible(el) {
+			return el.getClientRects().length > 0;
+		}
+		function show(el) {
+			el.style.display = "";
+			if(!isVisible(el)) el.style.display = "block";
+		}
+		// A link into a collapsed section opens the sections around its target.
+		document.addEventListener("click", function(e) {
+			var a = e.target.closest("a");
+			if(!a || !a.hash) return;
+			var target = document.getElementById(decodeURIComponent(a.hash.slice(1)));
+			if(!target || isVisible(target)) return;
+			for(var el = target.parentElement; el && el !== document.body; el = el.parentElement) {
+				if(getComputedStyle(el).display === "none") show(el);
+			}
 		});
 		function h10(id) {
 			div2 = document.getElementById(id).style;
@@ -103,56 +110,40 @@ $html1 = '<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
 		}
 	</script>
 	<script type="text/javascript">
-		$(document).ready(function docReady() {
-			var $divh2 = $("div.h2");
-			$(window).scroll(function fnScroll() {
-				if(window.scrollY<window.innerHeight/2
-					|| (typeof document.scrollYb == "number"
-					&& Math.abs(document.scrollYb-window.scrollY)<100))
+		// Remember which sections are on screen, per page, for the Resume button.
+		document.addEventListener("DOMContentLoaded", function() {
+			var divh2 = document.querySelectorAll("div.h2");
+			var lastY = null;
+			window.addEventListener("scroll", function() {
+				if(window.scrollY < window.innerHeight/2
+					|| (lastY !== null && Math.abs(lastY - window.scrollY) < 100))
 					return;
-				document.scrollYb = window.scrollY
-				var arr = Array();
-				$divh2.each(function fnEach(i) {
-					var br = this.getBoundingClientRect(); 
-					var wh = window.innerHeight;
-
-					if(br.top<=window.innerHeight 
-						&& br.top+br.height>0
-						&& br.height>10) {
-						var obj = {
-							i:i,
-							y:br.y
-						};
-						arr.push(obj);
-						console.log(i, br.top, br.height, 
-							br.top + br.height);
-					}
+				lastY = window.scrollY;
+				var arr = [];
+				divh2.forEach(function(div, i) {
+					var br = div.getBoundingClientRect();
+					if(br.top <= window.innerHeight && br.bottom > 0 && br.height > 10)
+						arr.push({i: i, y: br.y});
 				});
 				lsWrite(arr);
 			});
 
-			$("#resume").click(function fnResume() {
-				var arr = lsRead();
-				if(arr!=null) for(var x=0;x<arr.length;x++) {
-					var obj = arr[x];
-					var $div = $divh2.eq(obj.i);
-					$div.show();
-					var hProc = 0;
-					var fn = function fnMover() {
-						var br = $div[0].getBoundingClientRect();
-						if(Math.abs(br.y-obj.y)>50) {
-							console.log("trying", br.y, obj.y);
-							window.scrollBy(0,br.y-obj.y);
-						} else {
-							console.log("done", br.y, obj.y);
-							clearInterval(hProc);
-						}
-					};
-					var hProc = setInterval(fn, 100);
-				}
+			document.getElementById("resume").addEventListener("click", function() {
+				(lsRead() || []).forEach(function(obj) {
+					var div = divh2[obj.i];
+					if(!div) return;
+					show(div);
+					var tries = 0;
+					var timer = setInterval(function() {
+						var y = div.getBoundingClientRect().y;
+						// Give up after 5 s, e.g. when the page cannot scroll that far.
+						if(Math.abs(y - obj.y) > 50 && ++tries < 50) window.scrollBy(0, y - obj.y);
+						else clearInterval(timer);
+					}, 100);
+				});
 			});
 
-			$("#clear").click(function fnClear() {
+			document.getElementById("clear").addEventListener("click", function() {
 				window.localStorage.clear();
 			});
 		});

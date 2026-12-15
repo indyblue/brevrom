@@ -24,11 +24,11 @@
 	hour('P');
 	rubp('Absolute incipitur a psalmis sequentibus.','The hour begins immediately with the following psalms.');
 	psalm(87);
-	vrS('requiem_aeternam.php',6);
+	reading('vr/requiem_aeternam.php',0);
 	psalm(27);
-	vrS('requiem_aeternam.php',6);
+	reading('vr/requiem_aeternam.php',0);
 	psalm(31);
-	vrS('requiem_aeternam.php',6);
+	reading('vr/requiem_aeternam.php',0);
 	space();
 	rubp('Expletis psalmis, dicitur flexis genibus:','After the psalms, the following are said kneeling:');
 	vr('pater_silent_vr.php');
