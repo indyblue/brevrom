@@ -32,6 +32,7 @@ body {
   padding-bottom: 30em !important;
   --main-color: #000;
   --rub-color: #b00;
+  --staff-color: var(--rub-color);
   color:var(--main-color);
 }
 
@@ -322,3 +323,15 @@ a.a-B1, a.a-B2 { display:none; }
 	}
 
 #controls { font-size:0.9em; }
+
+/* chants (fn/chant.php, drawn by htm_p.js), once drawn: Latin only shows the chant alone;
+   parallel shows it full width with the English below; English only shows the English text */
+.chant-ok > .chant-text { display: none; }
+body:not(.onecol) .chant-ok > .chant-text, body.en .chant-ok > .chant-text { display: block; }
+body:not(.onecol) .chant-ok td.A1 { display: none; }
+body:not(.onecol) .chant-ok td.B1 { width: auto; padding: 0; border: 0; }
+body.en .chant-render { display: none; }
+.chant-render { margin: 0.5em 0; text-align: left; }
+.chant-render svg { display: block; fill: currentColor; }
+.chant-render svg [fill="#d00"] { fill: var(--rub-color); }
+.chant-render svg path[stroke] { stroke: var(--staff-color); }

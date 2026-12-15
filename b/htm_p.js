@@ -1,11 +1,14 @@
 /* global preact, Event, localStorage, addEvent, location, history */
 const ctlEl = document.querySelector('#controls');
 const h = preact.h;
+const FONT_DFT = 1.7;
 preact.render(h(preact.c.stdMenu,
   {
     // new prefix: 'brev-font-size' was saved on every visit, which would hide the new default
     lsPrefix: 'breviary',
-    fontDft: 1.7,
+    fontDft: FONT_DFT,
+    // chants (drawChants) keep the renderer's reference size at the default text size
+    onResize: gx => preact.c.gabcResize(gx / FONT_DFT),
     ctlChildren: [h(parTxt)],
   },
   h(preact.c.menuNav, {
@@ -142,4 +145,53 @@ function nameLoad() {
     a.href = '#' + a.name;
     el.append(a);
   });
+}
+
+// Chants (fn/chant.php): each .chant-block names a chant in root's chant/data/ (data-gabc: a
+// GregoBase id or a local name) and holds its plain-text version in .chant-text. Root's chant
+// renderer (/dist/chant.js, fonts from /font/) is loaded only on pages that have a chant; once a
+// chant has drawn, its text hides. If anything is missing (brevrom served without root, offline,
+// an unknown chant, a render error), the text stays.
+document.addEventListener('DOMContentLoaded', () => {
+  const blocks = [...document.querySelectorAll('.chant-block')];
+  if (!blocks.length) return;
+  const css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = '/font/font.css';
+  document.head.append(css);
+  const js = document.createElement('script');
+  js.src = '/dist/chant.js';
+  js.onload = () => drawChants(blocks);
+  document.head.append(js);
+});
+
+async function fetchChant(name) {
+  for (const p of [`/chant/data/gregobase/${name}.gabc`, `/chant/data/${name}.gabc`]) {
+    const r = await fetch(p).catch(() => null);
+    if (r && r.ok) return r.text();
+  }
+  throw new Error(`chant ${name} not found`);
+}
+
+async function drawChants(blocks) {
+  const chant = window.chant;
+  try {
+    await chant.loadFonts();
+  } catch (e) {
+    console.warn(e);
+    return;
+  }
+  for (const block of blocks) {
+    try {
+      const src = await fetchChant(block.dataset.gabc);
+      chant.renderChant(src, { width: 600 }); // throws on a chant the renderer can't draw
+      const el = document.createElement('div');
+      el.className = 'chant-render';
+      block.prepend(el);
+      preact.render(h(preact.c.gabc, { gabc: src }), el);
+      block.classList.add('chant-ok');
+    } catch (e) {
+      console.warn('chant:', e);
+    }
+  }
 }

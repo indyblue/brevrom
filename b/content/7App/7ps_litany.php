@@ -44,6 +44,14 @@
 
 	hidden('Litany of the Saints',2);
 	head('Litaniæ Sanctorum cum suis Precibus','Litany of the Saints with its Prayers',$h);
+	head('In Rogationibus','On the Rogation Days',4);
+	chant(30, function() {
+		ant('exsurge_domine_adjuva_nos.php','1');
+		txtp('<sr>Ps. 43, 2.</s> Deus, áuribus nostris audívimus: patres nostri annuntiavérunt nobis. <s:VR>V.</s> Glória Patri.',
+			'<sr>Ps. 43:2.</s> We have heard, O God, with our ears: our fathers have declared to us. <s:VR>V.</s> Glory be.');
+		rubp('Et repetitur <snr>Exsúrge.</s>', 'And <snr>Arise</s> is repeated.');
+	});
+	space();
 	reading('vr/litany_saints.php',1,10);
 	vr('pater_silent_vr.php');
 	space();

@@ -16,6 +16,7 @@ require 'hymn.php';
 require 'lc.php';
 require 'feast_saints.php';
 require 'lectio.php';
+require 'chant.php';
 
 ?>
 
