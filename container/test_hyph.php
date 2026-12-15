@@ -26,13 +26,29 @@ try {
 	$first = $render($input);
 	check(substr_count($first, "De\u{ad}us") === 2, 'Check language and direct parent exclusions');
 
+	// A page hit bypasses both dictionaries. A miss must repair damaged PHP
+	// tables before loading them, even when their original length is unchanged.
+	$tables = glob("$cache/patterns-*.php");
+	check(count($tables) === 2, 'One compiled table per language');
+	$original = [];
+	foreach($tables as $path) {
+		$original[$path] = file_get_contents($path);
+		file_put_contents($path, substr_replace($original[$path], '!', -1));
+	}
+
 	$page = glob("$cache/page-*")[0];
 	touch($page, 100);
 	$second = $render($input);
 	clearstatcache();
 	check($second === $first && filemtime($page) === 100, 'A cache hit should avoid rewriting');
+	foreach($tables as $path) {
+		check(file_get_contents($path) !== $original[$path], 'Page hit should skip dictionary loading');
+	}
 	file_put_contents($page, substr(file_get_contents($page), 0, -10));
 	check($render($input) === $first, 'Truncated cache entry');
+	foreach($tables as $path) {
+		check(file_get_contents($path) === $original[$path], 'Damaged dictionary should be rebuilt');
+	}
 	$upper = $render(str_replace('Deus', 'DEUS', $input));
 	check(substr_count($upper, "DE\u{ad}US") === 2, 'Changed input and casing');
 	check($render($input) === $first && count(glob("$cache/page-*")) === 1, 'Reuse the same page slot');

@@ -25,6 +25,12 @@ container restarts. The EPUB builder mounts the same directory read-write
 beside its read-only snapshot. The cache is ignored by Git and nginx blocks
 dotfiles. If a front proxy serves repository files directly, block dotfiles there too.
 
+On a page miss, PHP loads the required languages as versioned PHP arrays so
+OPcache can share them across requests. Keep this directory private to the
+application user. The checksums detect accidental corruption, and only trusted
+processes should have write access. Old dictionary versions can be discarded
+along with the rest of the cache.
+
 Each page and edition has one entry. PHP still assembles the page on every
 request and checks its HTML against the cache, so changes to included content
 and display options take effect without a manual flush. A change to the

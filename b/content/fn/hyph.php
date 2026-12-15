@@ -3,6 +3,7 @@
 class hyph {
 	private const MAX_PATTERN_LENGTH = 20;
 	private const CACHE = __DIR__ . '/../../../.hyph-cache';
+	private const DICTIONARY_DIR = __DIR__ . '/../../hyph/curr/';
 	private const DICTIONARIES = [
 		'la' => 'hyph.la.liturgical.txt',
 		'en' => 'hyph_en_GB.dic',
@@ -17,7 +18,7 @@ class hyph {
 	private string $boundaryRx;
 	private string $version;
 	private array $sources = [];
-	private array $patterns = [];
+	private array $tables = [];
 	private array $words = [];
 
 	public function __construct() {
@@ -27,7 +28,7 @@ class hyph {
 		// Hash the actual inputs, including same-size edits within one second.
 		$this->version = PHP_VERSION . LIBXML_DOTTED_VERSION . hash_file('xxh128', __FILE__);
 		foreach(self::DICTIONARIES as $lang => $name) {
-			$this->sources[$lang] = file_get_contents(__DIR__ . '/../../hyph/curr/' . $name);
+			$this->sources[$lang] = file_get_contents(self::DICTIONARY_DIR . $name);
 			$this->version .= hash('xxh128', $this->sources[$lang]);
 		}
 	}
@@ -125,18 +126,21 @@ class hyph {
 
 		// Match lowercase patterns, but keep the original case and character offsets.
 		$lower = mb_str_split(mb_strtolower($padded));
-		$patterns = $this->patterns[$lang] ??= $this->dictionary($lang);
+		// Score a complete match before checking whether a longer match is possible.
+		[$points, $prefixes] = $this->tables[$lang] ??= $this->dictionary($lang);
 		$best = [];
 		for($start = 0; $start < $length; $start++) {
 			$part = '';
 			$end = min($length, $start + self::MAX_PATTERN_LENGTH);
 			for($i = $start; $i < $end; $i++) {
 				$part .= $lower[$i];
-				if(!isset($patterns[$part])) break;
-				foreach($patterns[$part] as $offset => $weight) {
-					$at = $start + $offset;
-					if(($best[$at] ?? 0) < $weight) $best[$at] = $weight;
+				if(isset($points[$part])) {
+					foreach($points[$part] as $offset => $weight) {
+						$at = $start + $offset;
+						if(($best[$at] ?? 0) < $weight) $best[$at] = $weight;
+					}
 				}
+				if(!isset($prefixes[$part])) break;
 			}
 		}
 		// The highest weight wins. Odd weights allow a break.
@@ -148,36 +152,49 @@ class hyph {
 		return $output;
 	}
 
-	// Store every prefix, even if it has no weights, so matching can stop at
-	// the first missing prefix. A digit marks the gap after the preceding letter.
+	// A versioned path lets OPcache share the literal tables across requests.
+	// Only page misses load the languages they actually use.
 	private function dictionary(string $lang): array {
-		$file = 'patterns-' . $lang;
-		$key = hash('xxh128', $this->version);
-		$cached = $this->readCache($file, $key);
-		if($cached !== null) return unserialize($cached, ['allowed_classes' => false]);
+		$key = hash('xxh128', $this->version . $lang);
+		$path = self::CACHE . '/patterns-' . $key . '.php';
+		// Verify the complete file before including it, so a damaged entry is rebuilt.
+		$cached = @file_get_contents($path);
+		if($cached !== false && str_contains($cached, "\n")) {
+			[$header, $code] = explode("\n", $cached, 2);
+			if($header === '<?php // ' . hash('xxh128', $key . $code)) {
+				$tables = @include $path;
+				if(is_array($tables)) return $tables;
+			}
+		}
 
 		$source = preg_replace('/^\.|\.$/m', '_', $this->sources[$lang]);
-		$patterns = [];
+		$points = $prefixes = [];
 		foreach(preg_split('/[\r\n]+/', $source, -1, PREG_SPLIT_NO_EMPTY) as $pattern) {
-			$prefix = '';
+			$letters = '';
 			$weights = [];
 			$offset = -1;
 			foreach(mb_str_split($pattern) as $char) {
 				if(ctype_digit($char)) {
+					// Each digit scores the gap after the preceding letter.
 					$weights[$offset] = (int)$char;
 				} else {
-					$prefix .= $char;
-					$patterns[$prefix] ??= [];
+					if($letters !== '') $prefixes[$letters] = true;
+					$letters .= $char;
 					$offset++;
 				}
 			}
-			$patterns[$prefix] = $weights;
+			$points[$letters] = $weights;
 		}
-		$this->writeCache($file, $key, serialize($patterns));
-		return $patterns;
+
+		$tables = [$points, $prefixes];
+		$code = 'return ' . var_export($tables, true) . ';';
+		$header = '<?php // ' . hash('xxh128', $key . $code);
+		$sourceTime = filemtime(self::DICTIONARY_DIR . self::DICTIONARIES[$lang]);
+		$this->publish($path, $header . "\n" . $code, $sourceTime);
+		return $tables;
 	}
 
-	// Cache files contain a fixed-length input hash, output checksum and data.
+	// Page cache files contain a fixed-length input hash, output checksum and data.
 	// Missing, stale or truncated entries are rebuilt on demand.
 	private function readCache(string $file, string $key): ?string {
 		$data = @file_get_contents(self::CACHE . '/' . $file);
@@ -188,13 +205,20 @@ class hyph {
 	}
 
 	private function writeCache(string $file, string $key, string $value): void {
+		$this->publish(self::CACHE . '/' . $file, $key . hash('xxh128', $value) . $value);
+	}
+
+	private function publish(string $path, string $data, ?int $sourceTime = null): void {
 		if(!is_dir(self::CACHE) && !@mkdir(self::CACHE, 0700) && !is_dir(self::CACHE)) return;
 		// Concurrent web and EPUB renders must only see complete entries.
-		$path = self::CACHE . '/' . $file;
 		$tmp = $path . '.' . bin2hex(random_bytes(8));
-		$data = $key . hash('xxh128', $value) . $value;
-		if(@file_put_contents($tmp, $data) !== strlen($data) || !@rename($tmp, $path)) {
+		if(@file_put_contents($tmp, $data) !== strlen($data)) {
 			@unlink($tmp);
+			return;
 		}
+		// Immutable tables inherit the dictionary timestamp so OPcache can cache
+		// them immediately instead of reparsing them during the first batch.
+		if($sourceTime !== null) @touch($tmp, $sourceTime);
+		if(!@rename($tmp, $path)) @unlink($tmp);
 	}
 }
