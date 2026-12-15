@@ -31,8 +31,7 @@ the live `/home/user/www` mount.
    targets checked. ZIP timestamps are excluded by comparing archive members.
 
    A separate raw pass checks for changed warnings. The content pass logs
-   diagnostics instead of embedding Xdebug's variable timing/memory traces in
-   HTML; this is a test-only setting. Inspect existing warnings too. For any
+   diagnostics instead of embedding them in HTML; this is a test-only setting. Inspect existing warnings too. For any
    changes, review captured responses/diffs before proceeding. Add important new
    routes/options to `cases()` as the application grows. If the saved `b.xml`
    differs from the regenerated baseline, investigate stale output/source drift.

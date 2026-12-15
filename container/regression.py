@@ -153,8 +153,9 @@ def capture(args):
         filename = f'{i:04d}.html'
         (args.destination / filename).write_bytes(body)
         (args.destination / f'{i:04d}.stderr').write_bytes(stderr)
+        # PHP's html_errors format is "<b>Warning</b>:  message in <b>file</b> on line <b>N</b>".
         diagnostics = re.findall(r'(?:Fatal error|Uncaught \w+|Warning|Deprecated|Parse error)[^<\n]*',
-                                 body.decode(errors='replace'))
+                                 re.sub(r'</?b>', '', body.decode(errors='replace')))
         manifest['cases'].append({**case, 'file': filename, 'bytes': len(body),
                                   'sha256': digest(body), 'headers': headers,
                                   'diagnostics': diagnostics})
