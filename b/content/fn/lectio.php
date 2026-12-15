@@ -27,7 +27,7 @@ function lectio($la, $en) {
 	for($i=0;$i<2;$i++){
 		foreach(${$ina[$i]} as $j=>$itxt) {
 			if(mb_strlen($itxt)==0) continue;
-			$txt = mb_split('\|',$itxt);
+			$txt = explode('|',$itxt);
 			$cl = "Body{$LE[$i]}Drop";
 			$s = ''; $sc = '';
 			if(count($txt)>1) {

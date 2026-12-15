@@ -236,14 +236,14 @@ function br_divide($pieces,$PT) {
 
 	
 	if($first[0] == $second[0]) {
-		$split = mb_split('\s',$ret[1],2);
+		$split = preg_split('/\s/u',$ret[1],2);
 		if(count($split)>1) {
 			$ret[0] .= ' '. $split[0];
 			$ret[1] = $split[1];
 		}
 	}
 	$i = mb_strlen($ret[0])-1;
-	if(mb_ereg_match('\W',mb_substr($ret[0],$i))) {
+	if(preg_match('/\A\W/u',mb_substr($ret[0],$i))) {
 		$ret[1] = mb_substr($ret[0],$i) .' '. $ret[1];
 		$ret[0] = mb_substr($ret[0],0,$i);
 	} else 

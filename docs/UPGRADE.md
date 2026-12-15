@@ -2,11 +2,12 @@
 
 Use Python 3 and rootless Podman (`docker` on this machine). Keep the current
 container running until validation passes. Do not generate test books against
-the live `/home/user/www` mount.
+the live `/home/user/www/brevrom` mount.
 
 1. Update the pinned PHP version in `Dockerfile` to a supported security release.
-   Check PHP migration notes, extension compatibility, and advisories. Retain
-   `container/security.ini` until its mitigation can safely be removed.
+   Check PHP migration notes, extension compatibility, and advisories. If an
+   advisory needs a temporary php.ini mitigation, add it to `container/php.ini`
+   with a comment naming the release that fixes it.
 
 2. Build a separate candidate and validate it:
 
@@ -59,5 +60,5 @@ the live `/home/user/www` mount.
    ```
 
    Retain validation captures and the rollback image until satisfied. Python
-   bytecode/cache files are ignored; keep the regression script and security
+   bytecode/cache files are ignored; keep the regression script and the PHP
    configuration in version control.

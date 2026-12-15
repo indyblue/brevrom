@@ -51,7 +51,7 @@ function psalm($num, $part=0, $cross=0, $dir = $_GET['root'] . "/00/Psalm/",$ind
 	// this creates a dynamic "callback" function
 	// to remove the ‡ character from lines
 	$callback = function($args){
-		return mb_ereg_replace("‡","",$args);
+		return str_replace("‡","",$args);
 	};
 	// if there are more parts of the psalm that need
 	// to be loaded, this iterates through them. for every

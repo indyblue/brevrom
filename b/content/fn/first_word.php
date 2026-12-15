@@ -5,14 +5,14 @@ function caps_first_word($sline) {
 }
 
 function first_word($sline,$minlen=2,$retarr=0) {
-	$split = mb_split(' ',$sline,3);
+	$split = preg_split('/ /u',$sline,3);
 	$i = mb_strlen($split[0]);
 	if(count($split)==1) array_push($split,"");
 	if(count($split)==2) array_push($split,"");
 	if($i>$minlen) 
 		$split[2] = $split[1] .' '. $split[2];
 	elseif($i=$minlen) {
-		if(mb_ereg_match('\w',mb_substr($split[0],$minlen-1,1))) 
+		if(preg_match('/\A\w/u',mb_substr($split[0],$minlen-1,1))) 
 			$split[2] = $split[1] .' '. $split[2];
 		else
 			$split[0] .= ' '. $split[1];
@@ -33,7 +33,7 @@ function first_word($sline,$minlen=2,$retarr=0) {
 }
 
 function start_phrase($sline,$minlen=10,$retarr=0) {
-	$split = mb_split(' ',$sline);
+	$split = preg_split('/ /u',$sline);
 	$retstr = '';
 	$len = 0;
 	for($i=0;$len<$minlen;$i++) {
