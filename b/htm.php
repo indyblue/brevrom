@@ -1,4 +1,11 @@
 <?php 
+// Only pages inside content/ may be loaded; checked before anything is printed.
+$content_page = realpath(__DIR__.'/content/'.($_GET['url'] ?? ''));
+if($content_page === false || !is_file($content_page)
+	|| !str_starts_with($content_page, __DIR__.'/content/')) {
+	http_response_code(404);
+	exit;
+}
 // error_reporting(E_ALL);
 error_reporting(E_ALL ^ E_NOTICE ^ E_DEPRECATED);
 //ini_set('display_errors', 0);
