@@ -10,6 +10,8 @@ EPUB, print and regression tooling. Calibre and LibreOffice run on the host.
 | `127.0.0.1:9000` | PHP-FPM, used directly by `container/build_epubs.py` and `container/regression.py` |
 
 The routes are listed at the top of [`container/nginx.conf`](../container/nginx.conf).
+PHP errors and warnings go to the container log (`docker logs brevrom`), never into
+pages or generated books; see [`container/php.ini`](../container/php.ini).
 The page `htm_p.php` also loads `/dist/my-preact.js` and `/etc/dom-tools.js` from the
 neighbouring `root` site, so the mounted directory is the whole `www` folder.
 

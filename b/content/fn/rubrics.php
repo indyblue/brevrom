@@ -47,7 +47,7 @@ function rubp($Ltxt, $Etxt, $par=0, $sm=0) {
 }
 
 function txtp($Ltxt, $Etxt, $type='') {
-	if($_GET['par']) $par=1;
+	$par = empty($_GET['par']) ? 0 : 1;
 	if($par==0 && strlen($Ltxt)>0 && strlen($Etxt)>0) {
 		if($_GET['L']==1) {
 			if(strlen($Ltxt . $Etxt)<50 && strlen($Etxt)>0);
@@ -57,9 +57,6 @@ function txtp($Ltxt, $Etxt, $type='') {
 			else $Ltxt = '';
 		}
 	}
-	
-	if($sm) $sm='Sm';
-	else $sm='';
 
 	if(strlen($Ltxt)==0) echo "<p:BodyE$type>$Etxt</p>";
 	elseif(strlen($Etxt)==0) echo "<p:BodyL$type>$Ltxt</p>";

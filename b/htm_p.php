@@ -39,6 +39,7 @@ $_GET['old'] = 1;
 $_GET['long'] = 1;
 $_GET['weekly'] = 0;
 $_GET['matins'] = 1;
+$_GET['matins-l'] ??= 0; // lessons
 	
 $url = $_GET['url'];
 require 'content/'.$url;

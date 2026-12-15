@@ -37,6 +37,7 @@ $_GET['old'] = 1;
 $_GET['long'] = 1;
 $_GET['weekly'] = 0;
 $_GET['matins'] = 1;
+$_GET['matins-l'] ??= 0; // lessons
 	
 $url = $_GET['url'];
 require 'content/'.$url;
@@ -97,16 +98,12 @@ $html1 = '<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
 				}
 			}
 		}
+		// "Toggle all tags": show or hide every collapsible section.
 		function name10() {
-			divs = document.getElementsByName("h2");
-			if(divs[0].style.display!="block") {
-				h0="block";
-			} else {
-				h0="none";
-			}
-			for(var i=0;i<divs.length;i++) {
-				divs[i].style.display = h0;
-			}
+			var divs = document.querySelectorAll("div.h2");
+			if(!divs.length) return;
+			var display = divs[0].style.display != "block" ? "block" : "none";
+			divs.forEach(function(div) { div.style.display = display; });
 		}
 	</script>
 	<script type="text/javascript">
