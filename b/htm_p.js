@@ -3,7 +3,9 @@ const ctlEl = document.querySelector('#controls');
 const h = preact.h;
 preact.render(h(preact.c.stdMenu,
   {
-    lsPrefix: 'brev',
+    // new prefix: 'brev-font-size' was saved on every visit, which would hide the new default
+    lsPrefix: 'breviary',
+    fontDft: 1.7,
     ctlChildren: [h(parTxt)],
   },
   h(preact.c.menuNav, {
