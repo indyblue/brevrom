@@ -1,6 +1,12 @@
 <?php
 mb_internal_encoding("UTF-8");
 
+// A page can request dozens of psalms and verse counts from the same folder.
+function psalm_directory($dir) {
+	static $listings = [];
+	return $listings[$dir] ??= scandir($dir);
+}
+
 function canticle($num, $part=0, $cross=0) {
 	psalm($num, $part, $cross, $_GET['root'] . "/00/Canticle/",'2Cant');
 }
@@ -68,7 +74,7 @@ function psalm($num, $part=0, $cross=0, $dir = false, $index='2Ps', $comm=0, $dr
 	}
 
 	// scan latin directory, filter return for matches
-	$ls = scandir($dir);
+	$ls = psalm_directory($dir);
 	// see if actual file name has been passed, or just psalm number
 	if(strpos($num,'.php')!==false)
 		$fname = $num;
@@ -276,7 +282,7 @@ function psalm($file, $part=0, $cross=0) {
 
 function line_count($num, $part, $dir) {
 	// scan directory, filter return for matches
-	$ls = scandir($dir);
+	$ls = psalm_directory($dir);
 	$fname = sprintf("%03s",$num);
 	$fpart = '-'.dechex($part);
 	$callback = function($args) use($fname){

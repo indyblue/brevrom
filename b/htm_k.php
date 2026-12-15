@@ -118,14 +118,6 @@ $regex=array(
 	'/<t2>([^<]*)/',
 	'/<t>/',
 	'/<br\/*>/',
-//	'/œ́/',
-	'/(?<!\pL)Á/u', '/(?<!\pL)É/u', '/(?<!\pL)Í/u', 
-	'/(?<!\pL)Ó/u', '/(?<!\pL)Ú/u', '/(?<!\pL)Ý/u', '/(?<!\pL)Ǽ/u'
-	,'/(?m)^\s+/', '/(?<![\n\r])</'
-	,'/(?i)[\n\r]+(?!<\/{0,1}(td|table|tr))/'
-	,'/(?mi)^.*<td class="'.(isset($lang) && $lang=='en'?'A':'B').'\d".*$/'
-	,'/(?<![\n\r])</', '/(?i)<\/{0,1}(td|table|tr)[^>]*>/', '/[\n\r]+/'
-	,'/(<div class="Head(?:1|1NI)">)((?:.(?!<\/div>))*.<\/div>)[^<]*<div class="Head5">((?:.(?!<\/div>))*.<\/div>)/i'
 );
 $repl=array(
 	'', //'<img src="/b/\2 width=\1%>',
@@ -152,15 +144,25 @@ $repl=array(
 	'<span style="float:right;">\1</span>',
 	'&nbsp;',
 	'<br/>',
-//	'œ',
-	'A', 'E', 'I', 'O', 'U', 'Y', 'Æ'
-	,'', "\n<", '', '', "\n<", '', ''
-	, '\1'.(isset($lang) && $lang=='en'?'\2':'\3')
 );
 // fb00 = ff, fi, fl, ffi, ffl, x, st, ct
 
 //'/<p:BodyLDrop>([^<]*)<t><br\/>(.*)
 //	<p:BodyEDrop>([^<]*)<t><br\/>(.*)'
+$txtContent = unaccent_initials(preg_replace($regex,$repl,$txtContent));
+
+// Select the requested language and remove the parallel web layout.
+$regex = [
+	'/(?m)^\s+/', '/(?<![\n\r])</',
+	'/(?i)[\n\r]+(?!<\/{0,1}(td|table|tr))/',
+	'/(?mi)^.*<td class="'.(isset($lang) && $lang=='en'?'A':'B').'\d".*$/',
+	'/(?<![\n\r])</', '/(?i)<\/{0,1}(td|table|tr)[^>]*>/', '/[\n\r]+/',
+	'/(<div class="Head(?:1|1NI)">)((?:.(?!<\/div>))*.<\/div>)[^<]*<div class="Head5">((?:.(?!<\/div>))*.<\/div>)/i'
+];
+$repl = [
+	'', "\n<", '', '', "\n<", '', '',
+	'\1'.(isset($lang) && $lang=='en'?'\2':'\3')
+];
 $txtContent = preg_replace($regex,$repl,$txtContent);
 
 //	'/(<div class="Head1">)(?:.(?!<\/div>))*.</div>[^<]*.<div class="Head5">((?:.(?!<\/div>))*.</div>)/i',
@@ -270,7 +272,8 @@ else
 if(!isset($_REQUEST['h']) || $_REQUEST['h']!=0) {
 	require 'content/fn/hyph.php';
 	$hyph = new hyph();
-	$html = $hyph->html($html);
+	$edition = $lang === 'en' ? 'en' : 'la';
+	$html = $hyph->html($html, "kindle/$edition/$content_page");
 }
 // */
 

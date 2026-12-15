@@ -10,3 +10,4 @@ b/*.xml
 b/output
 __pycache__/
 *.py[cod]
+/.hyph-cache/

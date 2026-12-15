@@ -1,230 +1,200 @@
 <?php
-/*
-$test = "TÆDET ánimam meam vitæ meæ, dimíttam advérsum me elóquium meum, loquar in amaritúdine ánimæ meæ. Dicam Deo: Noli me condemnáre: índica mihi cur me ita júdices. Numquid bonum tibi vidétur, si calumniéris me, et ópprimas me, opus mánuum tuárum, et consílium impiórum ádjuves? Numquid óculi cárnei tibi sunt; aut, sicut videt homo, et tu vidébis? Numquid sicut dies hóminis dies tui, et anni tui sicut humána sunt témpora, ut quæras iniquitátem meam, et peccátum meum scrutéris? Et scias quia nihil ímpium fécerim, cum sit nemo qui de manu tua possit erúere. <br><span class='r'>R.</span> Qui Lázarum resuscitásti a monuménto fœ́tidum, * Tu eis, Dómine, dona réquiem, et locum indulgéntiæ. V. Qui ventúrus es judicáre vivos et mórtuos, et sǽculum per ignem. Tu eis, Dómine, dona réquiem, et locum indulgéntiæ.";
-$test = "V. Ora pro nobis, sancta Dei Génitrix.  R. Ut digni efficiámur promissiónibus Christi.";
-$test = "déspicis designare";
-
-//ob_start(); // start buffer
-//require 'temp.htm';
-//$txtContent = ob_get_contents(); // assign buffer contents to variable
-//ob_end_clean(); // end buffer and remove buffer contents
-//echo strlen($txtContent);
-
-echo '<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>';
-echo "<div style='white-space:pre-wrap;'>";
-
-$hyph = new hyph();
-$hyph->hyphen='-';
-$testh = $hyph->text($test, 'la');
-//$testx = $hyph->html($txtContent);
-
-echo $testh;
-echo "</div>";
-
-//print $dom->saveHTML();
-// */
 
 class hyph {
-	public $charmin = 1;
-	public $charmax = 20;
-	public $leftmin = 2;
-	public $rightmin = 2;
+	private const MAX_PATTERN_LENGTH = 20;
+	private const CACHE = __DIR__ . '/../../../.hyph-cache';
+	private const DICTIONARIES = [
+		'la' => 'hyph.la.liturgical.txt',
+		'en' => 'hyph_en_GB.dic',
+	];
+	private const LANGUAGES = [
+		'BodyL' => 'la', 'BodyLDrop' => 'la', 'BodyLIndent' => 'la', 'BodyLSm' => 'la',
+		'BodyE' => 'en', 'BodyEDrop' => 'en', 'BodyEIndent' => 'en', 'BodyESm' => 'en',
+	];
+	private const BOUNDARIES = "<>\t\n\r\0\x0B !\"§$%&/()=?….,;:-–_„”«»‘’'/\\‹›[]{}*+´`^|©℗®™℠¹²³";
+
 	public $hyphen = '&shy;';
-	public $words = array();
-	public $langpatterns;
+	private string $boundaryRx;
+	private string $version;
+	private array $sources = [];
+	private array $patterns = [];
+	private array $words = [];
 
 	public function __construct() {
-		mb_internal_encoding('utf-8');
-		$this->langpatterns = array(
-			'la' => $this->hyphdict('la'),
-			'en' => $this->hyphdict('en')
-		);
+		mb_internal_encoding('UTF-8');
+		$this->boundaryRx = '/([' . preg_quote(self::BOUNDARIES, '/') . ']++)/u';
 
+		// Hash the actual inputs, including same-size edits within one second.
+		$this->version = PHP_VERSION . LIBXML_DOTTED_VERSION . hash_file('xxh128', __FILE__);
+		foreach(self::DICTIONARIES as $lang => $name) {
+			$this->sources[$lang] = file_get_contents(__DIR__ . '/../../hyph/curr/' . $name);
+			$this->version .= hash('xxh128', $this->sources[$lang]);
+		}
 	}
 
-	public $xpClasses = [
-		'la'=> ['BodyL', 'BodyLDrop', 'BodyLIndent', 'BodyLSm'],
-		'en'=> ['BodyE', 'BodyEDrop', 'BodyEIndent', 'BodyESm']
-	];
-	public $xpExClasses = ['VR','NH'];
-	public function html($txt) {
-		$this->hyphen = $this->h2u('&shy;');
-		//$this->hyphen = '-';
+	public function html($html, $page = null) {
+		$this->hyphen = "\u{00AD}";
+		if($page !== null) {
+			// One slot per page and edition. Always check the complete input, including
+			// markup from nested includes and any request-specific display options.
+			$file = 'page-' . hash('xxh128', $page);
+			$key = hash('xxh128', $this->version . $html);
+			$cached = $this->readCache($file, $key);
+			if($cached !== null) return $cached;
+		}
+
 		$dom = new DOMDocument();
-		libxml_use_internal_errors(true);
-		$dom->loadHTML($txt);
-		$dxp = new DOMXPath($dom);
+		$previous = libxml_use_internal_errors(true);
+		try {
+			$dom->loadHTML($html);
+		} finally {
+			libxml_clear_errors();
+			libxml_use_internal_errors($previous);
+		}
+		$this->walk($dom, []);
+		$output = $dom->saveHTML();
+		if($page !== null && $output !== false) $this->writeCache($file, $key, $output);
+		return $output;
+	}
 
-		// for each language
-		foreach($this->xpClasses as $la=>$cl) {
-			$xs = "//*[@class='". implode("']//text() | //*[@class='",$cl) . "']//text()";
+	// A language applies to all descendants. VR and NH exclude only their direct
+	// text children. Nested language classes still run Latin before English.
+	private function walk(DOMNode $node, array $active): void {
+		$class = $node instanceof DOMElement ? $node->getAttribute('class') : '';
+		if(isset(self::LANGUAGES[$class])) $active[self::LANGUAGES[$class]] = true;
+		$skip = $class === 'VR' || $class === 'NH';
+		for($child = $node->firstChild; $child; $child = $child->nextSibling) {
+			if($child instanceof DOMElement) {
+				$this->walk($child, $active);
+			} elseif($active && !$skip && $child instanceof DOMText) {
+				$text = $child->nodeValue;
+				if(isset($active['la'])) $text = $this->text($text, 'la');
+				if(isset($active['en'])) $text = $this->text($text, 'en');
+				$child->nodeValue = $text;
+			}
+		}
+	}
 
-			$clns = $dxp->query($xs);
+	public function text($text, $lang) {
+		if(strpbrk($text, '<>') !== false) return $this->taggedText($text, $lang);
 
-			// for each html element matching the class list for the language
-			foreach($clns as $cln) {
-				if(!in_array($cln->parentNode->getAttribute('class'), $this->xpExClasses)) {
-					$val = $cln->nodeValue;
-					$hyphtxt = $this->text($val, $la);
-					$cln->nodeValue = $hyphtxt;
+		// Captured separators occupy the odd indexes, leaving the words at even indexes.
+		$parts = preg_split($this->boundaryRx, $text, -1, PREG_SPLIT_DELIM_CAPTURE);
+		$words = &$this->words[$lang][$this->hyphen];
+		for($i = 0, $count = count($parts); $i < $count; $i += 2) {
+			$word = $parts[$i];
+			if(strlen($word) < 4) continue;
+			$parts[$i] = $words[$word] ??= $this->word($word, $lang);
+		}
+		return implode('', $parts);
+	}
+
+	// Preserve the legacy handling of literal angle brackets in decoded text.
+	private function taggedText($text, $lang) {
+		$output = $plain = $tag = '';
+		$closing = '';
+		foreach(mb_str_split($text) as $char) {
+			if($tag === '' && $char !== '<') {
+				if($char === '>') {
+					$output .= $this->text($plain, $lang);
+					$plain = '';
+				} else {
+					$plain .= $char;
+				}
+				continue;
+			}
+			$tag .= $char;
+			if($char !== '>') continue;
+			if($closing === '' && preg_match('/^<(code|pre|script|style)[ >]/i', $tag, $match)) {
+				$closing = '</' . strtolower($match[1]) . '>';
+			}
+			if($closing !== '' && strtolower(substr($tag, -strlen($closing))) !== $closing) continue;
+			$output .= $this->text($plain, $lang) . $tag;
+			$plain = $tag = $closing = '';
+		}
+		$output .= $this->text($plain, $lang);
+		return $tag === '' ? $output : substr($output, 0, -1);
+	}
+
+	private function word($word, $lang) {
+		if(str_contains($word, $this->hyphen)) return $word;
+		$padded = '_' . $word . '_';
+		$letters = mb_str_split($padded);
+		$length = count($letters);
+		if($length < 6) return $word; // Leave at least two letters on either side.
+
+		// Match lowercase patterns, but keep the original case and character offsets.
+		$lower = mb_str_split(mb_strtolower($padded));
+		$patterns = $this->patterns[$lang] ??= $this->dictionary($lang);
+		$best = [];
+		for($start = 0; $start < $length; $start++) {
+			$part = '';
+			$end = min($length, $start + self::MAX_PATTERN_LENGTH);
+			for($i = $start; $i < $end; $i++) {
+				$part .= $lower[$i];
+				if(!isset($patterns[$part])) break;
+				foreach($patterns[$part] as $offset => $weight) {
+					$at = $start + $offset;
+					if(($best[$at] ?? 0) < $weight) $best[$at] = $weight;
 				}
 			}
 		}
-
-		return $dom->saveHTML();
-	}
-
-	public function text($txt, $lang) {
-		$pat = $this->langpatterns[$lang];
-		return $this->hyphenation($txt, $pat);
-	}
-
-	// Text hyphenation
-	private function hyphenation($text, $patterns) {
-		$exclude_tags = array("code", "pre", "script", "style"); 
-		$word = ""; $tag = ""; $tag_jump = 0; $output = array();
-		$word_boundaries = "<>\t\n\r\0\x0B !\"§$%&/()=?….,;:-–_„”«»‘’'/\\‹›()[]{}*+´`^|©℗®™℠¹²³";
-		$text = $text . " ";
-		
-		for($i = 0; $i < mb_strlen($text); $i++) {
-			$char = mb_substr($text, $i, 1);
-			if(mb_strpos($word_boundaries, $char) === false && $tag == "") {
-				$word .= $char;
-			} else {
-				if($word != "") { $output[] = $this->word_hyphenation($word, $patterns); $word = ""; }
-				if($tag != "" || $char == "<") $tag .= $char;
-				if($tag != "" && $char == ">") {
-					$tag_name = (mb_strpos($tag, " ")) ? mb_substr($tag, 1, mb_strpos($tag, " ") - 1) : mb_substr($tag, 1, mb_strpos($tag, ">") - 1);
-					if($tag_jump == 0 && in_array(mb_strtolower($tag_name), $exclude_tags)) { 
-						$tag_jump = 1;
-					} else if($tag_jump == 0 || mb_strtolower(mb_substr($tag, -mb_strlen($tag_name) - 3)) == '</' . mb_strtolower($tag_name) . '>') { 
-						$output[] = $tag;
-						$tag = '';
-						$tag_jump = 0;
-					} 
-				}
-				if($tag == "" && $char != "<" && $char != ">") $output[] = $char;
-			}
+		// The highest weight wins. Odd weights allow a break.
+		$output = '';
+		for($i = 1; $i < $length - 1; $i++) {
+			$output .= $letters[$i];
+			if($i >= 2 && $i <= $length - 4 && ($best[$i] ?? 0) % 2) $output .= $this->hyphen;
 		}
-		
-		$text = join($output);
-		return substr($text, 0, strlen($text) - 1);
+		return $output;
 	}
 
+	// Store every prefix, even if it has no weights, so matching can stop at
+	// the first missing prefix. A digit marks the gap after the preceding letter.
+	private function dictionary(string $lang): array {
+		$file = 'patterns-' . $lang;
+		$key = hash('xxh128', $this->version);
+		$cached = $this->readCache($file, $key);
+		if($cached !== null) return unserialize($cached, ['allowed_classes' => false]);
 
-	// Word hyphenation
-	private function word_hyphenation($word, $patterns) {
-		$d = 0;
-		$charmin = $this->charmin;
-		$charmax = $this->charmax;
-		$leftmin = $this->leftmin;
-		$rightmin = $this->rightmin;
-		$hyphen = $this->hyphen;
-		$words = $this->words;
-
-		if($d) echo "$word - ";
-		if(mb_strlen($word) < $charmin) return $word;
-		if(mb_strpos($word, $hyphen) !== false) return $word;
-		if(isset($words[mb_strtolower($word)])) return $words[mb_strtolower($word)];
-		
-		$text_word = '_' . $word . '_';
-		$word_length = mb_strlen($text_word);
-		$single_character = $this->mb_split_chars($text_word);
-		$text_word = mb_strtolower($text_word);
-		$hyphenated_word = array();
-		$hyphenated_pats = array();
-		$numb3rs = array('0' => true, '1' => true, '2' => true, '3' => true, '4' => true, '5' => true, '6' => true, '7' => true, '8' => true, '9' => true);
-		
-		for($position = 0; $position <= ($word_length - $charmin); $position++) {
-			$maxwins = min(($word_length - $position), $charmax);
-
-			for($win = $charmin; $win <= $maxwins; $win++) {
-				if(isset($patterns[mb_substr($text_word, $position, $win)])) {
-					if($d) echo " {$patterns[mb_substr($text_word, $position, $win)]}, ";
-					$pattern = $patterns[mb_substr($text_word, $position, $win)];
-					$digits = 1;
-					$pattern_length = mb_strlen($pattern);
-					
-					for($i = 0; $i < $pattern_length; $i++) {
-						$char = mb_substr($pattern,$i,1);
-						if(isset($numb3rs[$char])) {
-							$zero = ($i == 0) ? $position - 1 : $position + $i - $digits;
-							if(!isset($hyphenated_word[$zero]) || $hyphenated_word[$zero] < $char) {
-								$hyphenated_word[$zero] = $char;
-								$hyphenated_pats[$zero] = "$char, i:$i, p:$position, d:$digits, w:$win, $pattern";
-							}
-							$digits++;				
-						}
-					}
+		$source = preg_replace('/^\.|\.$/m', '_', $this->sources[$lang]);
+		$patterns = [];
+		foreach(preg_split('/[\r\n]+/', $source, -1, PREG_SPLIT_NO_EMPTY) as $pattern) {
+			$prefix = '';
+			$weights = [];
+			$offset = -1;
+			foreach(mb_str_split($pattern) as $char) {
+				if(ctype_digit($char)) {
+					$weights[$offset] = (int)$char;
+				} else {
+					$prefix .= $char;
+					$patterns[$prefix] ??= [];
+					$offset++;
 				}
 			}
+			$patterns[$prefix] = $weights;
 		}
+		$this->writeCache($file, $key, serialize($patterns));
+		return $patterns;
+	}
 
-		$inserted = 0;
-		for($i = $leftmin; $i <= (mb_strlen($word) - $rightmin); $i++) {
-			if(isset($hyphenated_word[$i]) && $hyphenated_word[$i] % 2 != 0) {
-				array_splice($single_character, $i + $inserted + 1, 0, $hyphen);
-				$inserted++;
-			}
+	// Cache files contain a fixed-length input hash, output checksum and data.
+	// Missing, stale or truncated entries are rebuilt on demand.
+	private function readCache(string $file, string $key): ?string {
+		$data = @file_get_contents(self::CACHE . '/' . $file);
+		if($data === false || !str_starts_with($data, $key)) return null;
+		$size = strlen($key);
+		$value = substr($data, 2 * $size);
+		return hash('xxh128', $value) === substr($data, $size, $size) ? $value : null;
+	}
+
+	private function writeCache(string $file, string $key, string $value): void {
+		if(!is_dir(self::CACHE) && !@mkdir(self::CACHE, 0700) && !is_dir(self::CACHE)) return;
+		// Concurrent web and EPUB renders must only see complete entries.
+		$path = self::CACHE . '/' . $file;
+		$tmp = $path . '.' . bin2hex(random_bytes(8));
+		$data = $key . hash('xxh128', $value) . $value;
+		if(@file_put_contents($tmp, $data) !== strlen($data) || !@rename($tmp, $path)) {
+			@unlink($tmp);
 		}
-
-
-		$ret = implode('', array_slice($single_character, 1, -1));
-		/*
-		echo "<pre>$text_word - $ret\n";
-		//print_r($hyphenated_word);
-		print_r($hyphenated_pats);
-		echo "</pre>";
-		// */
-		if($d) echo "-- $ret<br/>";
-		return $ret;
-	}
-
-
-	private function mb_split_chars($string) {
-		$strlen = mb_strlen($string);
-		while($strlen) {
-			$array[] = mb_substr($string, 0, 1, 'utf-8');
-			$string = mb_substr($string, 1, $strlen, 'utf-8');
-			$strlen = mb_strlen($string);
-		}
-		return $array;
-	}
-
-	private function hyphdict($lang) {
-		//$pattern = array();
-		if($lang=='la') {
-			$patterns = $this->lahyph();
-		} else if($lang=='en') {
-			$patterns = $this->enhyph();
-		} else 
-			$patterns = array();
-
-		$new_patterns = array();
-		for($i = 0; $i < count($patterns); $i++) {
-			$value = $patterns[$i];
-			$new_patterns[preg_replace('/[0-9]/', '', $value)] = $value;
-		}
-		return $new_patterns;
-	}
-
-	private function lahyph() {
-		$path = __DIR__ . "/../../hyph/curr/";
-		$txt = file_get_contents($path."hyph.la.liturgical.txt");
-		$txt = preg_replace("/^\\.|\\.$/m", "_", $txt);
-		$ret = preg_split("/[\\r\\n]+/", $txt);
-		return $ret;
-	}
-	private function h2u($code) {
-		return mb_convert_encoding($code, 'UTF-8', 'HTML-ENTITIES');
-	}
-
-	private function enhyph() {
-		$path = __DIR__ . "/../../hyph/curr/";
-		$txt = file_get_contents($path."hyph_en_GB.dic");
-		$txt = preg_replace("/^\\.|\\.$/m", "_", $txt);
-		$ret = preg_split("/[\\r\\n]+/", $txt);
-		return $ret;
 	}
 }
-?>

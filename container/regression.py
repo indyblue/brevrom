@@ -248,7 +248,7 @@ def run_upgrade_check(args):
         for label, image in [('before', before_image), ('after', candidate_image)]:
             snapshot = root / label / 'brevrom'
             shutil.copytree(source, snapshot, symlinks=True,
-                            ignore=shutil.ignore_patterns('.git', '__pycache__', '*.pyc'))
+                            ignore=shutil.ignore_patterns('.git', '.hyph-cache', '__pycache__', '*.pyc'))
             name = f'brevrom-check-{timestamp}-{label}'
             # Let the runtime allocate an unused host port, explicitly on loopback.
             subprocess.run(['docker', 'run', '-d', '--name', name,

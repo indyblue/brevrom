@@ -110,8 +110,6 @@ $regex=array(
 	'/<t2>([^<]*)/',
 	'/<t>/',
 	'/<br\/*>/',
-	'/(?<!\pL)Á/u', '/(?<!\pL)É/u', '/(?<!\pL)Í/u', 
-	'/(?<!\pL)Ó/u', '/(?<!\pL)Ú/u', '/(?<!\pL)Ý/u', '/(?<!\pL)Ǽ/u'
 	//,'/ff/', '/fi/', '/fl/', '/ffi/', '/ffl/', '/st/', '/ct/'
 );
 $repl=array(
@@ -139,14 +137,13 @@ $repl=array(
 	'<span style="float:right;">\1</span>',
 	'&nbsp;',
 	'<br/>',
-	'A', 'E', 'I', 'O', 'U', 'Y', 'Æ'
 	//,'ﬀ', 'ﬁ', 'ﬂ', 'ﬃ', 'ﬄ', 'ﬆ', '﬇'
 );
 // fb00 = ff, fi, fl, ffi, ffl, x, st, ct
 
 //'/<p:BodyLDrop>([^<]*)<t><br\/>(.*)
 //	<p:BodyEDrop>([^<]*)<t><br\/>(.*)'
-$txtContent = preg_replace($regex,$repl,$txtContent);
+$txtContent = unaccent_initials(preg_replace($regex,$repl,$txtContent));
 
 /************** ADD INDEX ********************************/
 $idx = "<div style='text-align:left;' class='Index'>\n";
@@ -240,7 +237,7 @@ $html = $html1 . $idx . $txtContent . $html2;
 //*
 require 'content/fn/hyph.php';
 $hyph = new hyph();
-$html = $hyph->html($html);
+$html = $hyph->html($html, "web/$content_page");
 // */
 
 echo $html;

@@ -1,5 +1,10 @@
 <?php
 
+function unaccent_initials($text) {
+	$initials = ['Á'=>'A', 'É'=>'E', 'Í'=>'I', 'Ó'=>'O', 'Ú'=>'U', 'Ý'=>'Y', 'Ǽ'=>'Æ'];
+	return preg_replace_callback('/(?<!\pL)[ÁÉÍÓÚÝǼ]/u', static fn($m) => $initials[$m[0]], $text);
+}
+
 function caps_first_word($sline) {
 	return first_word($sline);
 }

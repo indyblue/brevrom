@@ -35,11 +35,21 @@ def renderer(container, work):
     info = json.loads(subprocess.check_output(['docker', 'inspect', container]))[0]
     source = work / 'source' / 'brevrom'
     shutil.copytree(SOURCE, source, symlinks=True,
-                    ignore=shutil.ignore_patterns('.git', 'output', '__pycache__'))
+                    ignore=shutil.ignore_patterns('.git', '.hyph-cache', 'output', '__pycache__'))
+    # Share only the hyphenation cache. The snapshot itself stays read-only.
+    cache = SOURCE / '.hyph-cache'
+    try:
+        cache.mkdir(mode=0o700, exist_ok=True)
+    except OSError:
+        # A read-only checkout can still build into a separate output directory.
+        cache = work / '.hyph-cache'
+        cache.mkdir(mode=0o700)
+    (source / cache.name).mkdir()
     name = 'brevrom-epub-' + uuid.uuid4().hex[:10]
     run('docker', 'run', '-d', '--name', name,
         '--userns=keep-id:uid=82,gid=82', '--user', '0:0',
         '-v', f'{source.parent}:/var/www/html:ro',
+        '-v', f'{cache}:/var/www/html/brevrom/.hyph-cache',
         '-p', '127.0.0.1::9000', info['Image'], stdout=subprocess.DEVNULL)
     try:
         info = json.loads(subprocess.check_output(['docker', 'inspect', name]))[0]

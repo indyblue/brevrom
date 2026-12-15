@@ -17,6 +17,25 @@ Only this repository is mounted (read-write, at `/var/www/html/brevrom`). The pa
 neighbouring `root` site, so just those two folders are mounted read-only beside it.
 Nothing else in `/home/user/www` is visible to the container.
 
+## Hyphenation cache
+
+The web and Kindle renderers store compiled patterns and hyphenated pages in
+`.hyph-cache/` at the repository root. The existing mount keeps it across
+container restarts. The EPUB builder mounts the same directory read-write
+beside its read-only snapshot. The cache is ignored by Git and nginx blocks
+dotfiles. If a front proxy serves repository files directly, block dotfiles there too.
+
+Each page and edition has one entry. PHP still assembles the page on every
+request and checks its HTML against the cache, so changes to included content
+and display options take effect without a manual flush. A change to the
+dictionaries, hyphenator, PHP or libxml version invalidates cached results.
+The legacy `htm.php` renderer generates fresh section IDs and only reuses the
+compiled patterns. Word lookups are memoized within a request.
+
+The directory can be removed to reclaim space. PHP renders normally if it
+cannot write the cache. To test invalidation with isolated fixture files, run
+`docker exec brevrom php /var/www/html/brevrom/container/test_hyph.php`.
+
 ## Build and run
 
 Build the image, then run it as a systemd user service from
