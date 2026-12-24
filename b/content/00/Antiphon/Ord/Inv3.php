@@ -1,1 +1,0 @@
-Jubilémus Deo, * Salutári nostro.

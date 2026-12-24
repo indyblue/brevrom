@@ -1,2 +1,0 @@
-Benedícite.
-Deus.

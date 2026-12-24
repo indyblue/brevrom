@@ -1,1 +1,0 @@
-Veníte, * Exsultémus Dómino.

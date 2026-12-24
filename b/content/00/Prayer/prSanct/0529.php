@@ -1,1 +1,0 @@
-Deus, virginitátis amátor, qui beátam Maríam Magdalénam Vírginem, tuo amóre succénsam, cæléstibus donis decorásti: da; ut, quam festíva celebritáte venerámur, puritáte et caritáte imitémur. Per Dóminum.

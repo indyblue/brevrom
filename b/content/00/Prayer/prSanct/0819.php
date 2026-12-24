@@ -1,1 +1,0 @@
-Deus, qui beátum Joánnem, Confessórem tuum, ad cultum Sacrórum Córdium Jesu et Maríæ rite promovéndum, mirabíliter inflammásti, et per eum novas in Ecclésia tua famílias congregáre voluísti: præsta, quǽsumus; ut cujus pia mérita venerámur, virtútum quoque instruámur exémplis. Per eúmdem Dóminum.

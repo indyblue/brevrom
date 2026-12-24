@@ -1,1 +1,0 @@
-Deus qui nos patrem et matrem honoráre præcipísti: miserére cleménter <sr>(</s>animábus patris et matris meæ, eorúmque<sr>, vel</s> ánimæ patris mei, ejúsque<sr>, vel</s> ánimæ matris mei, ejúsque<sr>)</s> peccáta dimítte; meque <sr>(pl.</s> eos<sr>, vel m.</s> eum<sr>, vel f.</s> eam<sr>)</s> in ætérnæ claritátis gáudio fac vidére. Per Dóminum.

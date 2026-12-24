@@ -1,0 +1,405 @@
+@font-face {
+  font-family: FreeSerif;
+  src: url(fonts/freeserif.woff);
+}
+@font-face {
+  font-family: FreeSerif;
+  font-style: italic;
+  src: url(fonts/freeserifItalic.woff);
+}
+@font-face {
+  font-family: FreeSerif;
+  font-style: italic;
+  font-weight: bold;
+  src: url(fonts/freeserifBoldItalic.woff);
+}
+@font-face {
+  font-family: FreeSerif;
+  font-weight: bold;
+  src: url(fonts/freeserifBold.woff);
+}
+@font-face {
+  font-family: FancyVR;
+  src: url(fonts/FancyVR.woff);
+}
+@font-face {
+  font-family: BlackLetter;
+  src: url(fonts/oldlondon.woff);
+}
+body {
+  --main-color: #000;
+  --rub-color: #b00;
+  --staff-color: var(--rub-color);
+  color: var(--main-color);
+}
+body {
+  font-size: 1.37em;
+}
+.p {
+  font-size: 100%;
+}
+.small,
+.note {
+  font-size: 94%;
+}
+.verse {
+  text-indent: 1em;
+}
+.division {
+  font-size: 160%;
+}
+.chapter,
+.unlisted {
+  font-size: 140%;
+}
+.section {
+  font-size: 110%;
+}
+.psalm,
+.canticle {
+  font-size: 100%;
+}
+.heading {
+  font-size: 110%;
+}
+.subtitle {
+  font-size: 100%;
+}
+.alternate {
+  font-size: 94%;
+}
+.small-direction {
+  font-size: 93%;
+}
+body.night {
+  background-color: black;
+  --main-color: #ffc;
+  --rub-color: #f66;
+}
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #555 black;
+}
+body.night::-webkit-scrollbar {
+  background-color: black;
+}
+body.night::-webkit-scrollbar-thumb {
+  background-color: #555;
+  border-radius: 5px 0 0 5px;
+}
+body.night #body-center {
+  background-color: black;
+  padding: 0;
+  margin: 0;
+}
+body.night a {
+  color: #77f;
+}
+body.night a:visited {
+  color: #f7f;
+}
+body.night span.roman {
+  color: var(--main-color);
+}
+body {
+  font-family: FreeSerif, serif;
+  padding: 0 0 30em;
+  text-align: center;
+  -webkit-font-variant-ligatures: common-ligatures;
+  font-variant-ligatures: common-ligatures;
+  background-color: #036;
+}
+#body-center {
+  display: inline-block;
+  margin: 0 2% 0 2%;
+  padding: 0 0.5em 0 0.5em;
+  max-width: 30em;
+  background-color: #ffd;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+table,
+td,
+tr {
+  border-width: 0px;
+  border-style: solid;
+  margin: 0px;
+  padding: 0px;
+  border-color: red;
+  vertical-align: top;
+}
+td.left {
+  padding: 0 6px 0 0;
+  width: 48%;
+}
+td.right {
+  padding: 0 0 0 6px;
+  width: 52%;
+  border-width: 0 0 0 1px;
+}
+div {
+  margin: 0px;
+  padding: 0px;
+  text-align: justify;
+  vertical-align: top;
+}
+div.poetry {
+  text-align: left;
+  margin-left: 1em;
+  text-indent: -1em;
+}
+.incipit::first-letter {
+  color: var(--rub-color);
+  font-weight: bold;
+}
+@-moz-document url-prefix() {
+  .night div.drop::first-letter {
+    padding: 0.15em 0.1em;
+  }
+}
+.night div.drop::first-letter {
+  background-color: #444;
+}
+div.drop::first-letter {
+  float: left;
+  width: 1em;
+  color: var(--rub-color);
+  font-size: 2.1em;
+  border: 3px double;
+  background-color: #ddb;
+  line-height: 1;
+  padding: 0em 0.1em;
+  margin-right: 2px;
+}
+div.rubric,
+div.direction,
+div.small-direction {
+  font-style: italic;
+  color: var(--rub-color);
+}
+div.anchor {
+  visibility: hidden;
+  height: 0px;
+}
+div.division,
+div.chapter,
+div.unlisted,
+div.section {
+  text-align: center;
+  font-variant: small-caps;
+}
+div.psalm,
+div.canticle,
+div.subtitle,
+div.alternate {
+  text-align: center;
+  font-style: italic;
+  color: var(--rub-color);
+}
+div.heading {
+  text-align: center;
+  font-style: italic;
+}
+div.subheading {
+  text-align: center;
+}
+div.rule {
+  font-size: 2pt;
+  border-width: 0px 0px 1px 0px;
+  color: var(--rub-color);
+  border-style: solid;
+}
+span.accent {
+  color: var(--rub-color);
+  font-size: 110%;
+  font-weight: bold;
+}
+span.initial {
+  color: var(--rub-color);
+  font-weight: bold;
+}
+span.red {
+  color: var(--rub-color);
+  font-size: 60%;
+}
+span.rubric {
+  font-style: italic;
+  color: var(--rub-color);
+}
+span.direction {
+  font-style: italic;
+  color: var(--rub-color);
+  font-size: 58%;
+  vertical-align: top;
+}
+span.roman {
+  font-style: normal;
+  color: var(--main-color);
+}
+span.italic {
+  font-style: italic;
+}
+span.bold {
+  font-weight: bold;
+  color: var(--rub-color);
+}
+span.emphasis {
+  font-weight: bold;
+  color: var(--rub-color);
+}
+span.capital {
+  font-weight: bold;
+  color: var(--rub-color);
+  text-transform: uppercase;
+}
+span.symbol {
+  font-family: FancyVR, serif;
+  color: var(--rub-color);
+  font-style: normal;
+}
+a.a-toc {
+  display: block;
+}
+a.a-right {
+  display: none;
+}
+body.onecol td.left,
+body.onecol.en a.a-right {
+  display: block;
+  width: auto;
+}
+body.onecol td.right,
+body.onecol.en td.left,
+body.onecol.en a.a-left {
+  display: none;
+}
+body.onecol tr.visible td.right,
+body.onecol.en tr.visible td.left {
+  display: block;
+  width: auto;
+  padding: 3px;
+  margin-left: 1em;
+  border: 1px solid red;
+  border-radius: 5px 0 0 5px;
+  background-color: #dc8;
+}
+body.night.onecol tr.visible td.right,
+body.night.onecol.en tr.visible td.left {
+  border-color: #700;
+  background-color: #120;
+}
+body.onecol.en tr {
+  display: flex;
+  flex-direction: column;
+  flex-flow: column-reverse wrap;
+}
+body.onecol.en td.right,
+body.en td.right {
+  display: block;
+  width: auto;
+  border: 0px;
+}
+body.onecol.en tr.visible td.right {
+  margin-left: auto;
+  border: 0px;
+  background-color: transparent;
+  border-radius: 0;
+}
+#controls {
+  font-size: 0.9em;
+}
+.chant-ok > .chant-text {
+  display: none;
+}
+body:not(.onecol) .chant-ok > .chant-text,
+body.en .chant-ok > .chant-text {
+  display: block;
+}
+body:not(.onecol) .chant-ok td.left {
+  display: none;
+}
+body:not(.onecol) .chant-ok td.right {
+  width: auto;
+  padding: 0;
+  border: 0;
+}
+body.en .chant-render {
+  display: none;
+}
+.chant-render {
+  margin: 0.5em 0;
+  text-align: left;
+}
+.chant-render svg {
+  display: block;
+  fill: currentColor;
+}
+.chant-render svg [fill="#d00"] {
+  fill: var(--rub-color);
+}
+.chant-render svg path[stroke] {
+  stroke: var(--staff-color);
+}
+#body-center {
+  width: 96%;
+  box-sizing: border-box;
+}
+#body-center table {
+  table-layout: fixed;
+}
+#body-center td {
+  overflow-wrap: anywhere;
+}
+#body-center .index {
+  line-height: 1.4;
+  margin: 0.6em 0 1.3em;
+}
+#body-center .abbrev {
+  padding-inline: 0.13em;
+}
+#body-center .section {
+  margin-top: 0.35em;
+}
+#body-center .tab {
+  display: inline-block;
+  width: 1em;
+}
+#body-center .verse {
+  text-indent: 0.8em;
+}
+#body-center .verse::first-letter {
+  color: var(--rub-color);
+  font-weight: bold;
+}
+#body-center table:has(.chapter) {
+  margin-top: 0.55em;
+}
+#body-center .anchor {
+  scroll-margin-top: 1.2em;
+}
+#body-center .rule {
+  margin-block: 0.2em;
+}
+@media (max-width: 42em) {
+  #body-center {
+    margin: 0;
+    width: 100%;
+    padding: 0 0.25em;
+  }
+  body:not(.onecol) #body-center td {
+    font-size: 0.88em;
+  }
+}
+#body-center :is(.center, .PublicationDate) {
+  text-align: center;
+}
+img {
+  float: left;
+  margin: 0 0.5em 0 0;
+  width: 10em;
+}
+.index {
+  text-align: left;
+}

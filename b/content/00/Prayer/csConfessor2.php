@@ -1,1 +1,0 @@
-Adésto, Dómine, supplicatiónibus nostris, quas in beáti <sr>N.</s> Confessóris tui solemnitáte deférimus: ut, qui nostræ justítiæ fidúciam non habémus, ejus, qui tibi plácuit précibus adjuvémur. Per Dóminum.

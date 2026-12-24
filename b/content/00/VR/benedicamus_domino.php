@@ -1,2 +1,0 @@
-Benedicámus Dómino.
-Deo grátias.

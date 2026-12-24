@@ -1,1 +1,0 @@
-Deus, qui sanctum Joánnem, Confessórem atque Doctórem, perféctæ sui abnegatiónis et Crucis amatórem exímium effecísti: concéde; ut, ejus imitatióni júgiter inhæréntes, glóriam assequámur ætérnam. Per Dóminum.

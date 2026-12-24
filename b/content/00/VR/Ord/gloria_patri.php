@@ -1,2 +1,0 @@
-Glória Patri.
-Sicut erat.

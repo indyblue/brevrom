@@ -1,1 +1,0 @@
-Deus, indulgentiárum Dómine: da ánimæ <sr>(m.</s> fámuli tui <sr>N.</s> cujus<sr>, vel f.</s> fámulæ tuæ <sr>N.</s> cujus<sr>, vel pl.</s> animábus famulórum famularúmque tuárum quorum<sr>)</s> anniversárium depositiónis diem commemorámus, refrigérii sedem, quiétis beatitúdinem, et lúminis claritátem. Per Dóminum.

@@ -1,1 +1,0 @@
-Deus, qui inter cétera poténtiæ tuæ mirácula étiam in sexu frágili victóriam martýrii contulísti: concéde propítius; ut qui beátæ <sr>N.</s> Vírginis et Mártyris tuæ natalícia cólimus, per ejus ad te exémpla gradiámur. Per Dóminum.

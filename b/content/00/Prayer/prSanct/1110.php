@@ -1,1 +1,0 @@
-Deus, qui in corde beáti Andréæ Confessóris tui, per árduum quotídie in virtútibus proficiéndi votum, admirábiles ad te ascensiónes disposuísti: concéde nobis, ipsíus méritis et intercessióne, ita ejúsdem grátiæ partícipes fíeri; ut, perfectióra semper exsequéntes, ad glóriæ tuæ fastígium felíciter perducámur. Per Dóminum.

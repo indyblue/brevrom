@@ -1,1 +1,0 @@
-Deus, humílium celsitúdo, qui beátum Francíscum Confessórem Sanctórum tuórum glória sublimásti: tríbue, quǽsumus; ut ejus méritis et imitatióne, promíssa humílibus prǽmia felíciter consequámur. Per Dóminum.

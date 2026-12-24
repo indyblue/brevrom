@@ -1,1 +1,0 @@
-Deus, qui Ecclésiam tuam in apostólicæ petræ soliditáte fundátam, ab infernárum éruis terróre portárum: præsta, quǽsumus; ut, intercedénte beáto <sr>N.</s> Summo Pontífice, in tua veritáte persístens, contínua securitáte muniátur. Per Dóminum.

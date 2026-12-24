@@ -1,0 +1,803 @@
+@route 1Ordinary/index
+@page
+print @image 00_ordinary.png 100
+
+@anchor OrOrdinary
+ordinarium-divini-officii
+
+@page
+1-officium-divinum-nisi-aliter
+
+[digital]
+@anchor OrMatins
+ad-matutinum
+only-select-parts-of-this
+responses#v-domine-labia-mea
+responses#v-deus-in-adjutorium-meum
+chapters#alleluja-vel-laus-tibi-domine
+@anchor Ps94
+headings#psalmus-94
+common#dicitur-conveniens-invitatorium-quod-ante
+psalms/094#opening
+common#repetitur-integrum-invitatorium
+psalms/094#verses
+common#repetitur-altera-pars-invitatorii
+psalms/094#verses-2
+common#repetitur-integrum-invitatorium
+canticles#hodie-si-vocem-ejus-audieritis
+common#repetitur-altera-pars-invitatorii
+canticles#quadraginta-annis-proximus-fui-generationi
+common#repetitur-integrum-invitatorium
+canticles#gloria-patri-et-filio-et
+common#repetitur-altera-pars-invitatorii-deinque
+@break
+@anchor tedeum
+headings#hymnus-ambrosianus
+canticles#sanctus
+canticles#sanctus
+canticles#sanctus-dominus-deus-sabaoth
+@break
+[both]
+print @image separator4.png 33
+@anchor orLauds
+ad-laudes
+responses#v-deus-in-adjutorium-meum
+chapters#alleluja-vel-laus-tibi-domine
+headings#de-antiphonis-et-psalmis
+13-deinde-sub-congruentibus-antiphonis
+the-psalms-and-antiphons-unless
+headings#de-capitulo-hymno-et-versu
+14-repetita-antiphona-post-ultimum
+r-deo-gratias
+de-cantico-benedictus
+@anchor benedictus
+headings#cant-zachariae-luc-1-68
+canticles#benedictus-dominus-deus-israel-quia
+psalms/124#verses
+headings#de-precibus
+16-quando-juxta-rubricas-n
+@anchor preces
+responses#v-kyrie-eleison-r-christe
+pater-noster-quod-dicitur-a
+responses#v-et-ne-nos-inducas
+responses#v-ego-dixi-domine-miserere-2
+v-convertere-domine-usquequo-r
+responses#v-fiat-misericordia-tua-domine
+responses#v-sacerdotes-tui-induantur-justitiam
+v-oremus-pro-beatissimo-papa
+romae-praecedens-versus-cum-suo
+v-domine-salvum-fac-regem
+responses#v-memento-congregationis-tuae-r
+v-fiat-pax-in-virtute
+responses#v-oremus-pro-benefactoribus-nostris
+responses#v-requiescant-in-pace-r
+responses#v-pro-fratribus-nostris-absentibus
+v-pro-afflictis-et-captivis
+responses#v-mitte-eis-domine-auxilium
+v-domine-deus-virtutum-converte
+responses#v-domine-exaudi-orationem-meam
+@rule
+headings#de-oratione
+17-expleto-cantico-et-repetita
+responses#v-dominus-vobiscum-r-et-2
+responses#v-domine-exaudi-orationem-meam
+canticles#oremus
+common#et-dicitur-oratio-conveniens
+common#postea-fiunt-commemorationes-si-occurunt
+de-conclusione-laudum
+responses#v-dominus-vobiscum-vel-domine-2
+responses#v-benedicamus-domino-r-deo
+responses#v-fidelium-animae-per-misericordiam
+et-ita-absolvuntur-laudes
+print @image separator4.png 33
+@anchor orPrime
+ad-primam
+responses#v-deus-in-adjutorium-meum
+chapters#alleluja-vel-laus-tibi-domine
+20-de-hymno
+hymns/j#jam-lucis-orto-sidere
+hymns/l#linguam-refrenans-temperet
+hymns/s#sint-pura-cordis-intima
+hymns/u#ut-cum-dies-abscesserit
+hymns/d#deo-patri-sit-gloria
+print common#auct-ambrosian-old
+headings#de-antiphona-et-psalmis
+21-expleto-hymno-conveniens-dicitur
+the-psalms-and-antiphon-unless
+headings#de-capitulo-et-responsorio-brevi
+22-repetita-post-ultimum-psalmum
+@anchor 1tim1_17
+chapters#capit-i-tim-1-17
+collects/r#regi-saeculorum-immortali-et-invisibili
+23-deinde-subjungitur-responsorium-breve
+parallel headings#extra-tempus-paschali
+responses#r-br-christe-fili-dei
+responses#r-miserere-nobis
+responses#v-gloria-patri-et-filio
+r-christe-fili-dei-vivi
+responses#v-exsurge-christe-adjuva-nos
+
+responses#tempore-adventus-v-qui-venturus
+responses#tempore-nativitatis-v-qui-natus
+responses#tempore-epiphaniaev-qui-apparuisti-hodie
+
+tempore-passionis-in-officio-dominicali
+responses#r-br-christe-fili-dei
+responses#r-miserere-nobis
+v-christe-fili-dei-vivi
+responses#r-miserere-nobis
+responses#v-exsurge-christe-adjuva-nos
+
+parallel headings#tempore-paschali
+r-br-christe-fili-dei
+responses#v-gloria-patri-et-filio
+r-christe-fili-dei-vivi-2
+responses#v-exsurge-christe-adjuva-nos-2
+
+responses#tempore-ascensionis-v-qui-scandis
+responses#infra-octavam-pentecostes-v-qui
+
+hoc-modo-dicuntur-semper-responsoria
+headings#de-oratione
+24-post-responsorium-breve-cum
+responses#v-dominus-vobiscum-r-et-3
+responses#v-domine-exaudi-orationem-meam
+canticles#oremus
+collects/d#domine-deus-omnipotens-qui-ad
+ac-deinde-subjungitur
+responses#v-dominus-vobiscum-vel-domine-2
+responses#v-benedicamus-domino-r-deo
+de-lectione-martyrologii
+responses#v-pretiosa-in-conspectu-domini
+et-absolute-sine-oremus
+collects/s#sancta-maria-et-omnes-sancti
+de-officio-capituli
+responses#v-deus-in-adjutorium-meum-2
+responses#v-gloria-patri-r-sicut
+responses#v-kyrie-eleison-r-christe
+common#pater-noster-secreto-usque-ad
+responses#v-et-ne-nos-inducas
+responses#v-respice-in-servos-tuos
+responses#v-gloria-patri-r-sicut
+canticles#oremus
+collects/d#dirigere-et-sanctificare-regere-et
+headings#de-lectione-brevi
+27-deinde-dicitur-lectio-brevis
+responses#v-jube-domne-vel-domine
+common#in-recitation-alone-or-when
+responses#bened-dies-et-actus-nostros
+common#in-advent-is-33-2
+collects/d#domine-miserere-nostri-te-enim
+common#christmas-season-hebr-1-11
+collects/i#ipsi-peribunt-tu-autem-permanebis-2
+common#epiphany-season-is-60-6
+collects/o#omnes-de-saba-venient-aurum-2
+common#lent-is-55-6
+collects/q#quaerite-dominum-dum-inveniri-potest
+common#passiontide-is-50-6-7
+collects/f#faciem-meam-non-averti-ab
+common#easter-season-col-3-1
+collects/s#si-consurrexistis-cum-christo-quae
+common#ascensiontide-acts-1-11
+collects/v#viri-galilaei-quid-statis-aspicientes-2
+common#octave-of-pentecost-acts-2
+collects/j#judaei-quoque-et-proselyti-cretes
+common#all-other-times-ii-thess
+collects/d#dominus-autem-dirigat-corda-et
+de-conclusione-primae
+responses#v-adjutorium-nostrum-in-nomine
+responses#v-benedicite-r-deus
+common#bened
+collects/d#dominus-nos-benedicat-et-ab
+responses#r-amen
+et-ita-absolvitur-prima
+print @image separator4.png 33
+@anchor orTerce
+ad-tertiam
+responses#v-deus-in-adjutorium-meum
+chapters#alleluja-vel-laus-tibi-domine
+30-de-hymno
+hymns/n#nunc-sancte-nobis-spiritus
+hymns/o#os-lingua-mens-sensus-vigor
+hymns/p#praesta-pater-piissime
+print common#auct-st-ambrose-2
+in-festo-pentecostes-et-per
+headings#de-antiphona-et-psalmis
+31-expleto-hymno-conveniens-dicitur
+the-psalms-and-antiphon-unless-2
+headings#de-capitulo-et-responsorio-brevi
+32-repetita-post-ultimum-psalmum
+headings#de-oratione
+33-expleto-responsorio-brevi-statim
+responses#v-dominus-vobiscum-r-et-3
+responses#v-domine-exaudi-orationem-meam
+canticles#oremus
+common#et-dicitur-oratio-quae-dicta
+de-conclusione-tertiae
+responses#v-dominus-vobiscum-vel-domine-2
+responses#v-benedicamus-domino-r-deo
+responses#v-fidelium-animae-per-misericordiam
+et-ita-absolvuntur-tertia
+print @image separator4.png 33
+@anchor orSext
+ad-sextam
+responses#v-deus-in-adjutorium-meum
+chapters#alleluja-vel-laus-tibi-domine
+36-de-hymno
+hymns/r#rector-potens-verax-deus
+hymns/e#exstingue-flammas-litium
+hymns/p#praesta-pater-piissime-2
+print common#auct-st-ambrose-3
+headings#de-antiphona-et-psalmis
+37-expleto-hymno-conveniens-dicitur
+the-psalms-and-antiphon-unless-3
+headings#de-capitulo-et-responsorio-brevi
+38-repetita-post-ultimum-psalmum
+headings#de-oratione
+39-expleto-responsorio-brevi-statim
+responses#v-dominus-vobiscum-r-et-3
+responses#v-domine-exaudi-orationem-meam
+canticles#oremus
+common#et-dicitur-oratio-quae-dicta
+de-conclusione-sextae
+responses#v-dominus-vobiscum-vel-domine-2
+responses#v-benedicamus-domino-r-deo
+responses#v-fidelium-animae-per-misericordiam
+et-ita-absolvuntur-sexta
+print @image separator4.png 33
+@anchor orNone
+ad-nonam
+responses#v-deus-in-adjutorium-meum
+chapters#alleluja-vel-laus-tibi-domine
+42-de-hymno
+hymns/r#rerum-deus-tenax-vigor
+hymns/l#largire-lumen-vespere
+hymns/p#praesta-pater-piissime-3
+print common#auct-st-ambrose-4
+headings#de-antiphona-et-psalmis
+43-expleto-hymno-conveniens-dicitur
+the-psalms-and-antiphon-unless-4
+headings#de-capitulo-et-responsorio-brevi
+44-repetita-post-ultimum-psalmum
+headings#de-oratione
+45-expleto-responsorio-brevi-statim
+responses#v-dominus-vobiscum-r-et-3
+responses#v-domine-exaudi-orationem-meam
+canticles#oremus
+common#et-dicitur-oratio-quae-dicta
+de-conclusione-nonae
+responses#v-dominus-vobiscum-vel-domine-2
+responses#v-benedicamus-domino-r-deo
+responses#v-fidelium-animae-per-misericordiam
+et-ita-absolvuntur-nona
+print @image separator4.png 33
+@anchor orVespers
+ad-vesperas
+responses#v-deus-in-adjutorium-meum
+chapters#alleluja-vel-laus-tibi-domine
+headings#de-antiphonis-et-psalmis
+48-deinde-sub-congruentibus-antiphonis
+the-psalms-and-antiphons-unless-2
+headings#de-capitulo-hymno-et-versu
+49-repetita-antiphona-post-ultimum
+de-cantico-magnificat
+@anchor magnificat
+headings#cant-b-mariae-virg-luc
+canticles#magnificat-anima-mea-dominum
+psalms/124#verses
+headings#de-precibus
+51-quando-juxta-rubricas-n
+headings#de-oratione
+52-expleto-cantico-et-repetita
+responses#v-dominus-vobiscum-r-et-2
+responses#v-domine-exaudi-orationem-meam
+canticles#oremus
+common#et-dicitur-oratio-conveniens
+common#postea-fiunt-commemorationes-si-occurunt
+commemorationes-privilegiatae-sola-fiunt-in
+de-conclusione-vesperarum
+responses#v-dominus-vobiscum-vel-domine-2
+responses#v-benedicamus-domino-r-deo
+responses#v-fidelium-animae-per-misericordiam
+et-ita-absolvuntur-vesperae
+print @image separator4.png 33
+@anchor orCompline
+ad-completorium
+headings#de-lectione-brevi
+54-lector-absolute-incipit
+responses#v-jube-domne-vel-domine
+common#in-recitation-alone-or-when
+responses#bened-noctem-quietam-et-finem
+chapters#lectio-brevis-i-peter-5
+collects/f#fratres-sobrii-estote-et-vigilate
+de-examine-conscientiae-et-confessione
+responses#v-adjutorium-nostrum-in-nomine
+pater-noster-quod-dicitur-totum
+56-cum-completorium-dicitur-tamquam
+@rule
+@anchor confiteor
+57-post-pater-noster-vel
+
+chorus-respondet
+facta-confessione-a-choro-hebdomadarius
+misereatur-vestri-omnipotens-deus-et
+collects/i#indulgentiam-absolutionem-et-remissionem-peccatorum
+@rule
+58-in-recitatione-a-solo
+confiteor-deo-omnipotenti-beatae-mariae
+collects/i#indulgentiam-absolutionem-et-remissionem-peccatorum
+@rule
+
+59-expleta-confessione-et-absolutione
+responses#v-converte-nos-deus
+signo-crucis-pectus-sibi-signant
+responses#v-deus-in-adjutorium-meum
+chapters#alleluja-vel-laus-tibi-domine
+headings#de-antiphona-et-psalmis
+61-deinde-sub-antiphona-convenienti
+the-psalms-and-antiphon-unless-5
+de-hymno
+@anchor te_lucis_ante_terminum
+hymns/t#te-lucis-ante-terminum
+hymns/p#procul-recedant-somnia
+hymns/p#praesta-pater-piissime-4
+print common#auct-st-ambrose-3
+headings#de-capitulo-et-responsorio-brevi
+63-absoluto-hymno-dicitur-sequens
+chapters#capit-jer-14-9
+collects/t#tu-autem-in-nobis-es
+parallel headings#extra-tempus-paschali
+responses#r-br-in-manus-tuas
+a-sabbato-ante-dominicam-i
+
+a-sabbato-ante-dominicam-in
+parallel headings#tempore-paschali
+responses#r-br-in-manus-tuas-2
+de-cantico-nunc-dimittis
+antiphons#ant-salva-nos-domine-vigilantes
+@anchor simeon
+headings#cant-simeonis-luc-2-29
+canticles#nunc-dimittis-servum-tuum-domine
+psalms/124#verses
+antiphons#ant-salva-nos-domine-vigilantes-2
+headings#de-oratione
+65-repetita-antiphona-post-nunc
+responses#v-dominus-vobiscum-r-et-3
+responses#v-domine-exaudi-orationem-meam
+canticles#oremus
+collects/v#visita-quaesumus-domine-habitationem-istam-2
+de-conclusione-completorii
+responses#v-dominus-vobiscum-vel-domine-2
+responses#v-benedicamus-domino-r-deo
+common#bened
+collects/b#benedicat-et-custodiat-nos-omnipotens
+67-et-non-dicitur-versus
+@anchor BVMant
+headings#antiphonae-finales-b-mariae-virg
+
+@anchor BVMant1
+headings#i
+collects/a#a-sabbato-ante-dominicam-i
+
+common#usque-ad-diem-23-decembris
+responses#v-angelus-domini-nuntiavit-mariae
+canticles#oremus
+collects/g#gratiam-tuam-quaesumus-domine-mentibus
+
+common#a-die-24-decembris
+responses#v-post-partum-virgo-inviolata
+canticles#oremus
+collects/d#deus-qui-salutis-aeternae-beatae-2
+
+@anchor BVMant2
+headings#ii
+collects/a#a-die-2-februarii-usque
+canticles#oremus
+collects/c#concede-misericors-deus-fragilitati-nostrae
+
+@anchor BVMant3
+headings#iii
+common#a-dominica-paschatis-usque-ad
+collects/r#regina-caeli-laetare-alleluja
+canticles#oremus
+collects/d#deus-qui-per-resurrectionem-filii
+
+@anchor BVMant4
+headings#iv
+common#a-sabbato-post-octavam-pentecostes
+collects/s#salve-regina-mater-misericordiae-vita
+responses#v-ora-pro-nobis-sancta
+canticles#oremus
+collects/o#omnipotens-sempiterne-deus-qui-gloriosae
+
+common#absoluta-vero-antiphona-finali-cum
+responses#v-divinum-auxilium-maneat-semper
+et-ita-absolvuntur-cursus-divini
+
+print @image sanctus.png 100
+pars-specialis
+
+@anchor orSeason
+
+@anchor OrAdvent
+tempore-adventus
+common#all-is-said-as-shown
+headings#ad-laudes
+capit-is-2-3
+venite-et-ascendamus-ad-montem
+headings#hymnus
+@anchor en_clara_vox_redarguit
+en-clara-vox-redarguit
+mens-jam-resurgat-torpida
+en-agnus-ad-nos-mittitur
+ut-cum-secundo-fulserit
+virtus-honor-laus-gloria
+print common#auct-ambrosian-old-2
+responses#v-vox-clamantis-in-deserto
+headings#preces
+preces-p-link-dicuntur-in
+headings#ad-primam
+in-omnibus-officiis-tam-de
+common#in-omnibus-officiis-tam-de
+lectio-brevis-is-33-2
+domine-miserere-nostri-te-enim
+headings#ad-tertiam
+capit-jer-23-5
+ecce-dies-veniunt-dicit-dominus
+responses#r-br-veni-ad-liberandum
+headings#ad-sextam
+capit-jer-23-6
+in-diebus-illis-salvabitur-juda
+responses#r-br-ostende-nobis-domine
+headings#ad-nonam
+capit-is-14-1
+prope-est-ut-veniat-tempus
+responses#r-br-super-te-jerusalem
+headings#ad-vesperas
+capit-gen-49-10
+non-auferetur-sceptrum-de-juda
+headings#hymnus
+@anchor creator_alme_siderum
+creator-alme-siderum
+qui-daemonis-ne-fraudibus
+commune-qui-mundi-nefas
+cujus-potestas-gloriae
+te-deprecamur-ultimae
+virtus-honor-laus-gloria-2
+print common#auct-st-ambrose-4
+responses#v-rorate-caeli-desuper-et
+headings#preces
+preces-p-link-dicuntur-in-2
+
+@anchor OrChristmas
+tempore-nativitatis
+headings#ad-laudes
+chapters#capit-titus-2-11-12
+collects/a#apparuit-gratia-dei-salvatoris-nostri
+headings#hymnus
+@anchor a_solis_ortus_cardine
+a-solis-ortus-cardine
+beatus-auctor-saeculi
+castae-parentis-viscera
+domus-pudici-pectoris
+enititur-puerpera
+foeno-jacere-pertulit
+gaudet-chorus-caelestium
+jesu-tibi-sit-gloria
+print common#auct-sedulius
+v-verbum-caro-factum-est
+antiphons#ad-bened-ant-mirabile-mysterium
+headings#oratio
+collects/d#deus-qui-salutis-aeternae-beatae
+
+headings#ad-primam
+common#in-omni-officio-tam-de
+v-qui-natus-es-de
+common#in-omni-officio-tam-de-2
+lectio-brevis-hebr-1-11
+ipsi-peribunt-tu-autem-permanebis
+
+headings#ad-tertiam
+chapters#capit-titus-2-11-12
+collects/a#apparuit-gratia-dei-salvatoris-nostri
+responses#r-br-verbum-caro-factum
+
+headings#ad-sextam
+chapters#capit-hebr-1-10
+collects/e#et-tu-in-principio-domine
+responses#r-br-notum-fecit-dominus
+
+headings#ad-nonam
+chapters#capit-hebr-1-11-12
+collects/i#ipsi-peribunt-tu-autem-permanebis
+responses#r-br-viderunt-omnes-fines
+responses#v-verbum-caro-factum-est
+
+headings#ad-vesperas
+chapters#capit-titus-2-11-12
+collects/a#apparuit-gratia-dei-salvatoris-nostri
+headings#hymnus
+@anchor jesu_redemptor_omnium_quem
+jesu-redemptor-omnium
+tu-lumen-et-splendor-patris
+memento-rerum-conditor
+testatur-hoc-praesens-dies
+hunc-astra-tellus-aequora
+et-nos-beata-quos-sacri
+jesu-tibi-sit-gloria-2
+print common#auct-st-ambrose-5
+responses#v-notum-fecit-dominus-alleluja
+antiphons#ad-magnif-ant-magnum-hereditatis
+common#oratio-ut-supra-ad-laudes
+
+@anchor OrEpiphany
+tempore-epiphaniae
+headings#ad-laudes
+chapters#capit-is-60-1
+collects/s#surge-illuminare-jerusalem-quia-venit
+headings#hymnus
+@anchor o_sola_magnarum_urbium
+o-sola-magnarum-urbium
+quem-stella-quae-solis-rotam
+videre-postquam-illum-magi
+regem-deumque-annuntiant
+jesu-tibi-sit-gloria-3
+print common#auct-prudentius
+responses#v-adorate-deum-alleluja-r
+antiphona-ad-benedictus-ut-in
+headings#ante-dominicam-i-post-epiphaniam
+headings#oratio
+collects/d#deus-qui-hodierna-die-unigenitum
+headings#post-dominicam-i-post-epiphaniam
+headings#oratio
+collects/v#vota-quaesumus-domine-supplicantis-populi
+
+headings#ad-primam
+common#in-omni-officio-tam-de
+v-qui-apparuisti-hodie
+common#in-omni-officio-tam-de-2
+lectio-brevis-is-60-6
+omnes-de-saba-venient-aurum
+
+headings#ad-tertiam
+chapters#capit-is-60-1
+collects/s#surge-illuminare-jerusalem-quia-venit
+responses#r-br-reges-tharsis-et
+
+headings#ad-sextam
+chapters#capit-is-60-4
+collects/l#leva-in-circuitu-oculos-tuos
+
+headings#ad-nonam
+chapters#capit-is-60-6
+collects/o#omnes-de-saba-venient-aurum
+responses#v-adorate-deum-alleluja-r
+
+headings#ad-vesperas
+chapters#capit-is-60-1
+collects/s#surge-illuminare-jerusalem-quia-venit
+headings#hymnus
+@anchor crudelis_herodes_deum
+crudelis-herodes-deum
+ibant-magi-quam-viderant
+lavacra-puri-gurgitis
+novum-genus-potentiae
+jesu-tibi-sit-gloria-4
+print common#auct-sedulius
+responses#v-reges-tharsis-et-insulae
+antiphona-ad-magnificat-ut-in
+common#oratio-ut-supra-ad-laudes
+
+@anchor OrSeptuagesima
+tempore-septuagesimae
+
+@anchor OrLent
+tempore-quadragesimae
+headings#ad-laudes
+capit-is-58-1
+clama-ne-cesses-quasi-tuba
+headings#hymnus
+@anchor o_sol_salutis_intimis
+o-sol-salutis-intimis
+dans-tempus-acceptabile
+quo-fonte-manavit-nefas
+dies-venit-dies-tua
+te-prona-mundi-machina
+print common#auct-unk-10-15th-c
+responses#v-angelis-suis-deus-mandavit
+
+headings#ad-tertiam
+capit-joel-2-12-13
+convertimini-ad-me-in-toto
+responses#r-br-ipse-liberavit-me
+
+headings#ad-sextam
+capit-is-55-7
+derelinquat-impius-viam-suam-et
+responses#r-br-scapulis-suis-obumbrabit
+
+headings#ad-nonam
+capit-is-58-7
+frange-esurienti-panem-tuum-et
+responses#r-br-scuto-circumdabit-te
+responses#v-angelis-suis-deus-mandavit
+
+headings#ad-vesperas
+capit-joel-2-17
+inter-vestibulum-et-altare-plorabunt
+headings#hymnus
+@anchor audi_benigne_conditor
+audi-benigne-conditor
+scrutator-alme-cordium
+multum-quidem-peccavimus
+concede-nostrum-conteri
+praesta-beata-trinitas
+print common#auct-st-gregory-2
+responses#v-angelis-suis-deus-mandavit
+
+@anchor OrPassion
+tempore-passionis
+headings#ad-laudes
+@anchor OrPassionLLC
+capit-jer-11-19
+venite-mittamus-lignum-in-panem
+headings#hymnus
+@anchor lustra_sex_qui_jam_peregit
+lustra-sex-qui-jam-peregit
+felle-potus-ecce-languet
+crux-fidelis-inter-omnes
+flecte-ramos-arbor-alta
+sola-digna-tu-fuisti
+sempiterna-sit-beatae
+print auct-venantius-fortunatus
+responses#v-eripe-me-de-inimicis
+
+headings#ad-tertiam
+capit-jer-17-13
+domine-omnes-qui-te-derelinquunt
+responses#r-br-erue-a-framea
+
+headings#ad-sextam
+capit-jer-17-18
+confundantur-qui-me-persequuntur-et
+responses#r-br-de-ore-leonis
+
+headings#ad-nonam
+capit-jer-18-20
+recordare-quod-steterim-in-conspectu
+responses#r-br-ne-perdas-cum
+responses#v-eripe-me-domine-ab
+
+headings#ad-vesperas
+capit-jer-11-20
+tu-autem-domine-sabaoth-qui
+headings#hymnus
+@anchor vexilla_regis_prodeunt
+vexilla-regis-prodeunt
+quae-vulnerata-lanceae
+impleta-sunt-quae-concinit
+arbor-decora-et-fulgida
+beata-cujus-brachiis
+sequens-stropha-dicitur-flexis-genibus
+te-fons-salutis-trinitas
+print auct-venantius-fortunatus-2
+responses#v-eripe-me-domine-ab
+
+@anchor OrEaster
+tempore-paschatis
+headings#ad-laudes
+chapters#capit-rom-6-9-10
+collects/c#christus-resurgens-ex-mortuis-jam
+headings#hymnus
+@anchor aurora_caelum_purpurat
+aurora-caelum-purpurat
+rex-ille-dum-fortissimus
+cujus-sepulcrum-plurimo
+sat-funeri-sat-lacrimis
+hymns/u#ut-sis-perenne-mentibus
+deo-patri-sit-gloria
+print common#auct-st-ambrose-4
+responses#v-in-resurrectione-tua-christe
+
+headings#ad-tertiam
+chapters#capit-rom-6-9-10
+collects/c#christus-resurgens-ex-mortuis-jam
+responses#r-br-surrexit-dominus-de
+
+headings#ad-sextam
+capit-i-cor-15-20
+christus-resurrexit-a-mortuis-primitiae
+responses#r-br-surrexit-dominus-vere
+
+headings#ad-nonam
+capit-i-peter-3-18
+christus-semel-pro-peccatis-nostris
+responses#r-br-gavisi-sunt-discipuli
+responses#v-mane-nobiscum-domine-alleluja
+
+headings#ad-vesperas
+chapters#capit-rom-6-9-10
+collects/c#christus-resurgens-ex-mortuis-jam
+headings#hymnus
+@anchor ad_regias_agni_dapes
+ad-regias-agni-dapes
+divina-cujus-caritas
+sparsum-cruorem-postibus
+jam-pascha-nostrum-christus-est
+o-vera-caeli-victima
+victor-subactis-inferis
+hymns/u#ut-sis-perenne-mentibus
+deo-patri-sit-gloria-2
+print common#auct-st-ambrose-4
+responses#v-mane-nobiscum-domine-alleluja
+
+@anchor OrAscension
+tempore-ascensionis
+headings#ad-laudes
+chapters#capit-acts-1-1-2
+collects/p#primum-quidem-sermonem-feci-de
+headings#hymnus
+@anchor salutis_humanae_sator
+salutis-humanae-sator
+qua-victus-es-clementia
+perrumpis-infernum-chaos
+te-cogat-indulgentia
+tu-dux-ad-astra-et
+print auct-st-ambrose
+responses#v-dominus-in-caelo-alleluja
+common#in-officio-feriali-dicitur-cotidie
+antiphons#ad-bened-ant-ascendo-ad
+headings#oratio
+collects/c#concede-quaesumus-omnipotens-deus-ut-3
+
+headings#ad-tertiam
+chapters#capit-acts-1-1-2
+collects/p#primum-quidem-sermonem-feci-de
+responses#r-br-ascendit-deus-in
+
+headings#ad-sextam
+chapters#capit-acts-1-4-5
+collects/e#et-convescens-praecepit-eis-ab
+responses#r-br-ascendens-christus-in
+
+headings#ad-nonam
+chapters#capit-acts-1-11
+collects/v#viri-galilaei-quid-statis-aspicientes
+responses#r-br-ascendo-ad-patrem
+responses#v-dominus-in-caelo-alleluja
+
+headings#ad-vesperas
+chapters#capit-acts-1-1-2
+collects/p#primum-quidem-sermonem-feci-de
+headings#hymnus
+common#hymnus-salutis-humanae-sator-p
+responses#v-ascendit-deus-in-jubilatione
+common#in-officio-feriali-dicitur-cotidie
+antiphons#ad-magnif-ant-o-rex
+
+@anchor OrPerAnnum
+per-annum
+common#all-is-said-as-shown
+headings#ad-laudes
+common#all-as-in-the-psalter
+headings#preces
+preces-p-link-dicuntur-in-3
+headings#ad-primam
+common#in-omnibus-officiis-tam-de
+lectio-brevis-ii-thess-3
+dominus-autem-dirigat-corda-et
+headings#ad-tertiam
+chapters#capit-jer-17-14
+collects/s#sana-me-domine-et-sanabor
+headings#ad-sextam
+chapters#capit-rom-13-8
+collects/n#nemini-quidquam-debeatis-nisi-ut
+responses#v-dominus-regit-me-et
+headings#ad-nonam
+chapters#capit-i-peter-1-17
+collects/i#in-timore-incolatus-vestri-tempore
+responses#v-ab-occultis-meis-munda
+headings#ad-vesperas
+common#all-as-in-the-psalter
+preces-p-link-dicuntur-in-4
+print @image amen.png 35

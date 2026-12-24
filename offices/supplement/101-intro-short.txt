@@ -1,0 +1,66 @@
+@route 101_intro_short
+prayer-before-office
+headings#ante-divinum-officium
+common#in-the-beginning-offer-to
+collects/a#aperi-domine-os-meum-ad
+responses#r-amen
+canticles#domine-in-unione-illius-divinae
+
+collects/p#pater-noster-qui-es-in
+@anchor credo
+common#credo-in-deum-patrem-omnipotentem
+
+@anchor sacrosanctae
+prayer-after-office
+headings#post-divinum-officium
+collects/s#sacrosanctae-et-individuae-trinitati-crucifixi
+responses#r-amen
+responses#v-beata-viscera-mariae-virginis
+@anchor o_clementissime
+collects/o#o-clementissime-jesu-gratias-ago
+responses#r-amen
+
+headings#antiphonae-finales-b-mariae-virg
+common#i-alma-redemptoris-i-nativ
+
+@anchor BVMant1
+common#usque-ad-diem-23-decembris
+headings#i
+collects/a#a-sabbato-ante-dominicam-i
+responses#v-angelus-domini-nuntiavit-mariae
+canticles#oremus
+collects/g#gratiam-tuam-quaesumus-domine-mentibus
+responses#v-divinum-auxilium-maneat-semper
+
+@anchor BVMant1n
+common#a-die-24-decembris
+headings#i
+collects/a#a-sabbato-ante-dominicam-i
+responses#v-post-partum-virgo-inviolata
+canticles#oremus
+collects/d#deus-qui-salutis-aeternae-beatae-2
+responses#v-divinum-auxilium-maneat-semper
+
+@anchor BVMant2
+headings#ii
+collects/a#a-die-2-februarii-usque
+canticles#oremus
+collects/c#concede-misericors-deus-fragilitati-nostrae
+responses#v-divinum-auxilium-maneat-semper
+
+@anchor BVMant3
+headings#iii
+common#a-dominica-paschatis-usque-ad
+collects/r#regina-caeli-laetare-alleluja
+canticles#oremus
+collects/d#deus-qui-per-resurrectionem-filii
+responses#v-divinum-auxilium-maneat-semper
+
+@anchor BVMant4
+headings#iv
+common#a-sabbato-post-octavam-pentecostes
+collects/s#salve-regina-mater-misericordiae-vita
+responses#v-ora-pro-nobis-sancta
+canticles#oremus
+collects/o#omnipotens-sempiterne-deus-qui-gloriosae
+responses#v-divinum-auxilium-maneat-semper

@@ -1,0 +1,18 @@
+[verses]
+h4(psalm). Psalmus 3
+
+p(drop). Dómine quid multiplicáti sunt qui tríbulant me? \* multi insúrgunt advérsum me.
+
+p(verse). Multi dicunt ánimæ meæ: \* Non est salus ipsi in Deo ejus.
+
+p(verse). Tu autem, Dómine, suscéptor meus es, \* glória mea, et exáltans caput meum.
+
+p(verse). Voce mea ad Dóminum clamávi: \* et exaudívit me de monte sancto suo.
+
+p(verse). Ego dormívi, et soporátus sum: \* et exsurréxi, quia Dóminus suscépit me.
+
+p(verse). Non timébo míllia pópuli circumdántis me: \* exsúrge, Dómine, salvum me fac, Deus meus.
+
+p(verse). Quóniam tu percussísti omnes adversántes mihi sine causa: \* dentes peccatórum contrivísti.
+
+p(verse). Dómini est salus: \* et super pópulum tuum benedíctio tua.

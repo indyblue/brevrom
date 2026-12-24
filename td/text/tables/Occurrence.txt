@@ -1,9 +1,0 @@
-Univ. I class feast |  | 7 | 1 | 1 | 1 | 1 | 6 | 8 | 1 | 7 | 3 | 3 | 3 | 7 | 3 | 7
-Part. I class feast | 3 | 7 | 1 | 1 | 1 | 1 | 8 | 7 | 1 | 7 | 3 | 3 | 3 | 7 | 3 | 7
-Univ. II class feast | 3 | 2 | 4 | 4 | 4 |  | 2 | 2 | 4 | 2 | 3 | 3 | 3 | 2 | 5 | 2
-Part II class feast |  | 2 | 4 | 4 | 9 | 5 | 2 | 2 | 4 | 2 | 3 | 3 | 5 | 2 | 5 | 2
-Univ. III class feast |  | 2 | 5 |  | 5 | 5 | 2 | 2 | 5 | 2 | 5 | 3 | 5 | 2 | 2 | 2
-Part. III class feast |  | 2 | 9 | 4 | 5 | 5 | 2 | 2 | 5 | 2 | 5 | 3 | 5 | 2 | 2 | 2
-Vigil of the II class |  |  | 4 | 4 | 5 | 5 | 2 | 2 |  |  |  |  |  |  | 2 |
-Vigil of the III class |  |  | 5 |  | 5 |  | 2 |  |  |  |  |  |  |  | 2 |
- | and day within octave of II class | and day within octave of I class | and particular III class feast | and universal III class feast | and particular II class feast | and universal II class feast | and particular I class feast | and universal I class feast | and II class vigil | and I class vigil | and III class feria of Lent and Passiontide | and III class feria of Advent | and II class feria | and I class feria | and II class Sunday | and I class Sunday

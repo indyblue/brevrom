@@ -1,1 +1,0 @@
-Dómine, Deus noster, qui beátæ Birgíttæ per Fílium tuum unigénitum secréta cœléstia revelásti: ipsíus pia intercessióne da nobis fámulis tuis; in revelatióne sempitérnæ glóriæ tuæ gaudére lætántes. Per eúmdem Dóminum.

@@ -1,13 +1,4 @@
+/output/
 .vscode
 .*.swp
-x/
-*.sfd~
-b/content/00/Psalm/Jerome/Roman/[01]*
-b/content/00/Psalm/Jerome/Hebrew/[01]*
 *~
-b/*.odt
-b/*.xml
-b/output
-__pycache__/
-*.py[cod]
-/.hyph-cache/

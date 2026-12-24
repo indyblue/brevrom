@@ -1,0 +1,188 @@
+@font-face {
+  font-family: FancyVR;
+  src: url(fonts/FancyVR.ttf);
+}
+@font-face {
+  font-family: BlackLetter;
+  src: url(fonts/oldlondon.ttf);
+}
+
+span.roman {
+  font-style: normal;
+  color: black;
+}
+body {
+  font-family: Bookerly, serif;
+  font-size: 1.8em;
+}
+div.drop:first-letter {
+  font-size: 2.1em;
+  line-height: 1;
+  padding: 0 0.1em;
+  margin-right: 0.1em;
+  border: 3px double black;
+  float: left;
+  text-indent: 0;
+}
+
+.p {
+  font-size: 100%;
+  text-indent: 0;
+}
+.small,
+.note {
+  font-size: 94%;
+}
+.verse {
+  text-indent: 1em;
+}
+.division {
+  font-size: 130%;
+}
+.chapter,
+.unlisted {
+  font-size: 120%;
+}
+.section {
+  font-size: 110%;
+}
+.psalm,
+.canticle {
+  font-size: 100%;
+}
+.heading {
+  font-size: 110%;
+}
+.subtitle {
+  font-size: 100%;
+}
+.alternate {
+  font-size: 94%;
+}
+.small-direction {
+  font-size: 93%;
+}
+
+div {
+  margin: 0px;
+  padding: 0px;
+  text-align: justify;
+  vertical-align: bottom;
+}
+div.poetry {
+  text-align: left;
+  margin-left: 1em;
+  text-indent: -1em;
+}
+div.rubric,
+div.direction,
+div.small-direction {
+  font-style: italic;
+  color: red;
+}
+
+div.anchor {
+  visibility: hidden;
+  height: 0px;
+}
+
+.index {
+  margin: 0 1.5em;
+}
+div.division,
+div.chapter,
+div.unlisted,
+div.section {
+  text-align: center;
+  font-variant: small-caps;
+}
+div.psalm,
+div.canticle,
+div.subtitle,
+div.alternate {
+  text-align: center;
+  font-style: italic;
+  color: red;
+}
+div.heading {
+  text-align: center;
+  font-style: italic;
+}
+div.subheading {
+  text-align: center;
+}
+
+div.rule {
+  font-size: 2pt;
+  border-width: 0px 0px 1px 0px;
+  border-color: red;
+  border-style: solid;
+}
+
+span.initial {
+  color: red;
+  font-weight: bold;
+  vertical-align: bottom;
+  font-size: 106%;
+}
+span.red {
+  color: red;
+  font-size: 60%;
+}
+span.rubric {
+  font-style: italic;
+  color: red;
+}
+span.direction {
+  font-style: italic;
+  color: red;
+  font-size: 58%;
+  vertical-align: top;
+}
+span.italic {
+  font-style: italic;
+}
+span.bold {
+  font-weight: bold;
+}
+span.emphasis {
+  font-weight: bold;
+  color: red;
+}
+span.capital {
+  font-weight: bold;
+  color: red;
+  text-transform: uppercase;
+}
+span.symbol {
+  font-family: FancyVR, serif;
+  color: red;
+  font-style: normal;
+}
+
+
+.a-toc {
+  display: block;
+}
+.part {
+  font-size: 110%;
+  font-variant: small-caps;
+  text-align: center;
+}
+.tab {
+  display: inline-block;
+  width: 1em;
+}
+.center,
+.PublicationDate {
+  text-align: center;
+}
+
+img {
+  float: left;
+  margin: 0 0.5em 0 0;
+  width: 10em;
+}
+.index {
+  text-align: left;
+}

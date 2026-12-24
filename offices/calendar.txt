@@ -1,0 +1,36 @@
+[print]
+@page
+calendar
+@calendar
+table-of-liturgical-days
+sundays
+ferias
+vigils
+octaves
+feasts-of-the-first-class
+common#in-the-calendar-of-the
+nativity-of-our-lord-or
+other-liturgical-days-of-the
+common#in-particular-calendars
+feast-of-the-principal-patron
+feasts-of-the-second-class
+common#in-the-calendar-of-the
+feast-of-the-most-holy
+common#in-particular-calendars
+feast-of-the-secondary-patron
+@page
+table-of-occurrence
+@table occurrence
+
+1-office-of-the-1st
+
+@page
+table-of-concurrence
+@table concurrence
+1-vespers-of-current-office
+
+notes-on-the-tables-of
+2-if-two-feasts-of
+3-if-a-feast-of
+
+when-to-make-the-sign

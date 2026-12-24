@@ -1,0 +1,6632 @@
+@route 5PropS/12_December
+digital @break
+[print]
+@page
+@image Saints/00_proper_of_saints.png 100
+proprium-sanctorum
+@page
+@break
+@image separator4.png 33
+@break
+headings#festa-novembris
+@break
+sancti-saturnini
+saint-saturninus
+headings#mart-commem-nov-29
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+collects/d#deus-qui-nos-beati-saturnini
+@break
+sancti-andreae
+saint-andrew
+headings#ap-ii-class-nov-30
+headings#ad-laudes
+common#ant-1-salve-crux-pretiosa
+common#psalmi-cum-cantico-de-dominica
+common#ant-2-beatus-andreas-orabat
+chapters#capit-rom-10-10-11
+collects/f#fratres-corde-enim-creditur-ad
+common#hymnus-exsultet-orbis-gaudiis-p
+responses#v-annuntiaverunt-opera-dei-r
+antiphons#ad-bened-ant-concede-nobis
+headings#oratio
+collects/m#majestatem-tuam-domine-suppliciter-exoramus
+common#et-fit-com-feriae
+@break
+common#ad-horas-minores-ant-et-2
+headings#ad-tertiam
+chapters#capit-rom-10-10-11
+collects/f#fratres-corde-enim-creditur-ad
+responses#r-br-in-omnem-terram
+@break
+headings#ad-sextam
+chapters#capit-rom-10-12-13
+collects/n#non-enim-est-distinctio-judaei
+responses#r-br-constitues-eos-principes
+@break
+headings#ad-nonam
+chapters#capit-rom-10-16-18
+collects/i#isaias-enim-dicit-domine-quis
+responses#r-br-nimis-honorati-sunt
+responses#v-annuntiaverunt-opera-dei-r
+@break
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-apostolorum
+chapters#capit-rom-10-10-11
+collects/f#fratres-corde-enim-creditur-ad
+common#hymnus-exsultet-orbis-gaudiis-p
+responses#v-annuntiaverunt-opera-dei-r
+antiphons#ad-magnif-ant-cum-pervenisset
+@rule
+common#ad-i-vesperas-sicubi-dicendae
+responses#v-in-omnem-terram-exivit
+antiphons#ad-magnif-ant-unus-ex
+@rule
+headings#oratio
+collects/m#majestatem-tuam-domine-suppliciter-exoramus
+common#et-fit-com-feriae
+common#complet-de-dominica-p-link
+@break
+@image separator4.png 33
+[both]
+
+festa-decembris
+
+digital saint-bibiana
+digital sanctae-bibianae
+print sanctae-bibianae-2
+print saint-bibiana-2
+virg-mart-iii-class-dec
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-date-ei
+headings#oratio
+[both]
+deus-omnium-largitor-bonorum-qui
+common#et-fit-com-feriae-in
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam
+@break
+st-francis-xavier
+s-francisci-xaverii
+[both]
+[print]
+@break
+s-francisci-xaverii-2
+st-francis-xavier-2
+[both]
+conf-iii-class-dec-3
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-indiarum-gentes-beati
+common#et-fit-com-feriae-in
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+st-peter-chrysologus
+s-petri-chrysologi
+[both]
+[print]
+@break
+s-petri-chrysologi-2
+st-peter-chrysologus-2
+[both]
+bp-conf-eccl-doct-iii
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+deus-qui-beatum-petrum-chrysologum
+common#et-fit-com-feriae-in
+et-fit-com-sanctae-barbarae
+antiphons#ant-date-ei-de-fructu
+responses#v-diffusa-est-gratia-in
+canticles#oremus
+deus-qui-inter-cetera-potentiae
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor
+common#oratio-deus-qui-beatum-ut
+
+digital saint-sabbas
+digital sancti-sabbae
+print sancti-sabbae-2
+print saint-sabbas-2
+abbot-commem-dec-5
+antiphons#ant-euge-serve-bone-et-2
+responses#v-justum-deduxit-dominus-per
+canticles#oremus
+intercessio-nos-quaesumus-domine-beati
+
+digital saint-nicholas
+digital sancti-nicolai
+print sancti-nicolai-2
+print saint-nicholas-2
+bp-conf-iii-class-dec
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+deus-qui-beatum-nicolaum-pontificem
+common#et-fit-com-feriae-in
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-amavit-eum
+@break
+saint-ambrose
+sancti-ambrosii
+[both]
+[print]
+@break
+sancti-ambrosii-2
+saint-ambrose-2
+[both]
+bp-conf-eccl-doct-iii-2
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+deus-qui-populo-tuo-aeternae
+common#et-fit-com-feriae-in
+common#vesperae-de-sequenti
+
+digital immaculate-conception-of-the-b
+digital in-conceptione-immaculata-b-mariae
+[print]
+@image Saints/1208_immaculate_conception.png 100
+in-conceptione-immaculata-b-mariae-2
+immaculate-conception-of-the-b-2
+[both]
+i-class-dec-8
+headings#ad-i-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-b
+chapters#capit-prov-8-22-24
+collects/d#dominus-possedit-me-in-initio
+common#hymnus-ave-maris-stella-p
+responses#v-immaculata-conceptio-est-hodie
+ad-magnif-ant-beatam-me
+common#et-fit-com-feriae
+common#complet-de-dominica-p-link
+
+headings#ad-laudes
+ant-1-tota-pulchra-es
+common#psalmi-cum-cantico-de-dominica
+ant-2-vestimentum-tuum-candidum
+common#ant-3-tu-gloria-jerusalem
+ant-4-benedicta-es-tu
+chapters#capit-prov-8-22-24
+collects/d#dominus-possedit-me-in-initio
+common#hymnus-o-gloriosa-virginum-p
+responses#v-immaculata-conceptio-est-hodie
+ad-bened-ant-ait-dominus
+headings#oratio
+collects/d#deus-qui-per-immaculatam-virginis
+common#et-fit-com-feriae
+
+common#ad-horas-minores-psalmi-de-2
+responses#ad-primam-in-resp-br
+headings#ad-tertiam
+chapters#capit-prov-8-22-24
+collects/d#dominus-possedit-me-in-initio
+r-br-deus-omnipotens-praecinxit
+
+headings#ad-sextam
+capit-ezech-44-2-3
+porta-haec-clausa-erit-non
+
+headings#ad-nonam
+capit-apoc-12-1
+signum-magnum-apparuit-in-caelo
+
+headings#ad-ii-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-b
+chapters#capit-prov-8-22-24
+collects/d#dominus-possedit-me-in-initio
+common#hymnus-ave-maris-stella-p
+responses#v-immaculata-conceptio-est-hodie
+ad-magnif-ant-hodie-egressa
+headings#oratio
+collects/d#deus-qui-per-immaculatam-virginis
+common#et-fit-com-feriae
+common#complet-de-dominica-p-link
+
+digital saint-melchiades
+digital sancti-melchiadis
+print sancti-melchiadis-2
+print saint-melchiades-2
+pope-mart-commem-dec-10
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+gregem-tuum-pastor-aeterne-placatus
+
+digital saint-damasus
+digital sancti-damasi-i
+print sancti-damasi-i-2
+print saint-damasus-2
+pope-conf-iii-class-dec
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+gregem-tuum-pastor-aeterne-placatus-2
+common#et-fit-com-feriae-in
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-dum-esset
+@break
+saint-lucy
+sanctae-luciae
+[both]
+[print]
+@image separator4.png 33
+@break
+sanctae-luciae-2
+saint-lucy-2
+[both]
+virg-mart-iii-class-dec-2
+headings#ad-laudes
+ant-1-orante-sancta-lucia
+common#psalmi-cum-cantico-de-dominica
+ant-2-lucia-virgo-quid
+common#capit-fratres-qui-gloriatur-ii
+responses#v-diffusa-est-gratia-in
+ad-bened-ant-columna-es
+headings#oratio
+exaudi-nos-deus-salutaris-noster
+common#et-fit-com-feriae
+
+common#ad-horas-minores-ant-et-3
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-b
+capit-fratres-qui-gloriatur-ii
+responses#v-diffusa-est-gratia-in
+ad-magnif-ant-tanto-pondere
+common#et-fit-com-feriae
+common#complet-de-feria
+
+digital saint-eusebius
+digital sancti-eusebii
+print sancti-eusebii-2
+print saint-eusebius-2
+bp-mart-iii-class-dec
+antiphons#ant-et-psalmi-de-feria-4
+[digital]
+responses#ad-laudes-v-justus-ut
+antiphons#ad-bened-ant-qui-odit
+headings#oratio
+[both]
+deus-qui-nos-beati-eusebii
+common#et-fit-com-feriae-in
+[digital]
+responses#ad-vesperas-v-justus-ut
+antiphons#ad-magnif-ant-qui-vult
+@break
+saint-thomas
+sancti-thomae
+[both]
+[print]
+@break
+sancti-thomae-2
+saint-thomas-2
+[both]
+ap-ii-class-dec-21
+common#omnia-de-commune-apostolorum-p
+responses#ad-laudes-v-annuntiaverunt-opera
+ad-bened-ant-quia-vidisti
+headings#oratio
+da-nobis-quaesumus-domine-beati
+common#et-fit-com-feriae-in
+responses#ad-vesperas-v-annuntiaverunt-ut
+ad-magnif-ant-quia-vidisti
+common#complet-de-dominica-p-link
+
+@route 5PropS/01_January
+digital @break
+print @break
+print @image separator4.png 33
+
+festa-januarii
+
+digital saint-hilary
+digital sancti-hilarii
+print sancti-hilarii-2
+print saint-hilary-2
+bp-conf-eccl-doct-iii-3
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+deus-qui-populo-tuo-aeternae-2
+et-fit-com-sancti-felicis
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+concede-quaesumus-omnipotens-deus-ut
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-2
+common#oratio-deus-ut-supra
+
+digital st-paul-the-first-hermit
+digital s-pauli-primi-eremitae
+print s-pauli-primi-eremitae-2
+print st-paul-the-first-hermit-2
+conf-iii-class-jan-15
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-nos-beati-pauli
+et-fit-com-sancti-mauri
+ant-similabo-eum-viro-sapienti
+canticles#oremus
+intercessio-nos-quaesumus-domine-beati-2
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+common#oratio-deus-ut-supra
+@break
+saint-marcellus
+sancti-marcelli-i
+[both]
+[print]
+@break
+sancti-marcelli-i-2
+saint-marcellus-2
+[both]
+pope-mart-iii-class-jan
+antiphons#ant-et-psalmi-de-feria-4
+[digital]
+responses#ad-laudes-v-justus-ut
+antiphons#ad-bened-ant-qui-odit
+headings#oratio
+[both]
+preces-populi-tui-quaesumus-domine
+[digital]
+responses#ad-vesperas-v-justus-ut
+antiphons#ad-magnif-ant-qui-vult
+@break
+saint-anthony
+sancti-antonii
+[both]
+[print]
+@break
+sancti-antonii-2
+saint-anthony-2
+[both]
+abbot-iii-class-jan-17
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+intercessio-nos-quaesumus-domine-beati-3
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+saint-prisca
+sanctae-priscae
+[both]
+[print]
+@break
+sanctae-priscae-2
+saint-prisca-2
+[both]
+virg-mart-commem-jan-18
+antiphons#ant-date-ei-de-fructu
+responses#v-diffusa-est-gratia-in
+canticles#oremus
+da-quaesumus-omnipotens-deus-ut
+
+digital ss-marius-martha-audifax-and
+digital ss-marii-marthae-audifacis-et
+print ss-marii-marthae-audifacis-et-2
+print ss-marius-martha-audifax-and-2
+mart-commem-jan-19
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+exaudi-domine-populum-tuum-cum
+et-fit-com-sancti-canuti
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+deus-qui-ad-illustrandam-ecclesiam
+
+digital ss-fabian-pope-and-sebastian
+digital ss-fabiani-papae-et-sebastiani
+print ss-fabiani-papae-et-sebastiani-2
+print ss-fabian-pope-and-sebastian-2
+mart-iii-class-jan-20
+antiphons#ant-et-psalmi-de-feria-5
+[digital]
+responses#ad-laudes-v-exsultabunt-sancti
+antiphons#ad-bened-ant-vestri-capilli
+headings#oratio
+[both]
+infirmitatem-nostram-respice-omnipotens-deus
+[digital]
+responses#ad-vesperas-v-exsultabunt-ut
+antiphons#ad-magnif-ant-gaudent-in
+@break
+saint-agnes
+sanctae-agnetis
+[both]
+[print]
+@break
+sanctae-agnetis-2
+saint-agnes-2
+[both]
+headings#virg-mart-iii-class-jan
+headings#ad-laudes
+ant-1-ingressa-agnes-turpitudinis
+common#psalmi-cum-cantico-de-dominica
+ant-2-mecum-enim-habeo
+chapters#capit-ecclus-51-1
+collects/c#confitebor-tibi-domine-rex-et
+common#hymnus-jesu-corona-virginum-p
+responses#v-diffusa-est-gratia-in
+ad-bened-ant-ecce-quod
+headings#oratio
+collects/o#omnipotens-sempiterne-deus-qui-infirma
+
+common#ad-horas-minores-ant-et-2
+headings#ad-tertiam
+chapters#capit-ecclus-51-1
+collects/c#confitebor-tibi-domine-rex-et
+responses#r-br-specie-tua-et
+
+headings#ad-sextam
+chapters#capit-ecclus-51-4-5
+collects/l#liberasti-me-secundum-multitudinem-misericordiae
+responses#r-br-adjuvabit-eam-deus
+responses#v-elegit-eam-deus-et
+
+headings#ad-nonam
+chapters#capit-ecclus-51-8-12
+collects/l#laudabit-usque-ad-mortem-anima
+responses#r-br-elegit-eam-deus
+responses#v-diffusa-est-gratia-in
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-b
+chapters#capit-ecclus-51-1
+collects/c#confitebor-tibi-domine-rex-et
+common#hymnus-jesu-corona-virginum-p
+responses#v-diffusa-est-gratia-in
+ad-magnif-ant-stans-beata
+headings#oratio
+collects/o#omnipotens-sempiterne-deus-qui-infirma
+common#complet-de-feria
+
+digital ss-vincent-and-anastasius
+digital ss-vincentii-et-anastasii
+print ss-vincentii-et-anastasii-2
+print ss-vincent-and-anastasius-2
+mart-iii-class-jan-22
+antiphons#ant-et-psalmi-de-feria-5
+[digital]
+responses#ad-laudes-v-exsultabunt-sancti
+antiphons#ad-bened-ant-vestri-capilli
+headings#oratio
+[both]
+adesto-domine-supplicationibus-nostris-ut
+[digital]
+responses#ad-vesperas-v-exsultabunt-ut
+antiphons#ad-magnif-ant-gaudent-in
+@break
+st-raymond-of-pennafort
+s-raymundi-de-penafort
+[both]
+[print]
+@break
+s-raymundi-de-penafort-2
+st-raymond-of-pennafort-2
+[both]
+conf-iii-class-jan-23
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-beatum-raymundum-poenitentiae
+et-fit-com-sanctae-emerentianae
+antiphons#ant-date-ei-de-fructu
+responses#v-diffusa-est-gratia-in
+canticles#oremus
+indulgentiam-nobis-quaesumus-domine-beata
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+common#oratio-deus-ut-supra
+@break
+saint-timothy
+sancti-timothei
+[both]
+[print]
+@break
+sancti-timothei-2
+saint-timothy-2
+[both]
+bp-mart-iii-class-jan
+antiphons#ant-et-psalmi-de-feria-4
+[digital]
+responses#ad-laudes-v-justus-ut
+antiphons#ad-bened-ant-qui-odit
+headings#oratio
+[both]
+infirmitatem-nostram-respice-omnipotens-deus-2
+[digital]
+responses#ad-vesperas-v-justus-ut
+antiphons#ad-magnif-ant-qui-vult
+@break
+the-conversion-of-st-paul
+in-conversione-s-pauli
+[both]
+[print]
+@break
+in-conversione-s-pauli-2
+the-conversion-of-st-paul-2
+[both]
+ap-iii-class-jan-25
+headings#ad-laudes
+common#ant-1-ego-plantavi-apollo
+common#psalmi-cum-cantico-de-dominica
+common#ant-2-libenter-gloriabor-in
+chapters#capit-acts-9-1-2
+collects/s#saulus-adhuc-spirans-minarum-et
+common#hymnus-exsultet-orbis-gaudiis-p
+responses#v-tu-es-vas-electionis
+antiphons#ad-bened-ant-vos-qui
+headings#oratio
+collects/d#deus-qui-universum-mundum-beati
+common#et-fit-com-s-petri
+collects/d#deus-qui-beato-petro-apostolo
+
+common#ad-horas-minores-ant-et-2
+headings#ad-tertiam
+chapters#capit-acts-9-1-2
+collects/s#saulus-adhuc-spirans-minarum-et
+responses#r-br-in-omnem-terram
+
+headings#ad-sextam
+capit-acts-9-8-9
+surrexit-autem-saulus-de-terra
+responses#r-br-constitues-eos-principes
+
+headings#ad-nonam
+capit-acts-9-22
+saulus-autem-multo-magis-convalescebat
+responses#r-br-nimis-honorati-sunt
+responses#v-annuntiaverunt-opera-dei-r
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-apostolorum
+chapters#capit-acts-9-1-2
+collects/s#saulus-adhuc-spirans-minarum-et
+headings#hymnus
+egregie-doctor-paule-mores-instrue
+sit-trinitati-sempiterna-gloria
+print auct-elpis-wife-of-boethius
+responses#v-tu-es-vas-electionis
+ad-magnif-ant-sancte-paule
+headings#oratio
+collects/d#deus-qui-universum-mundum-beati
+et-fit-com-s-petri
+collects/d#deus-qui-beato-petro-apostolo
+common#complet-de-feria
+
+digital saint-polycarp
+digital sancti-polycarpi
+print sancti-polycarpi-2
+print saint-polycarp-2
+bp-mart-iii-class-jan-2
+antiphons#ant-et-psalmi-de-feria-4
+[digital]
+responses#ad-laudes-v-justus-ut
+antiphons#ad-bened-ant-qui-odit
+headings#oratio
+[both]
+deus-qui-nos-beati-polycarpi
+[digital]
+responses#ad-vesperas-v-justus-ut
+antiphons#ad-magnif-ant-qui-vult
+@break
+st-john-chrysostom
+s-joannis-chrysostomi
+[both]
+[print]
+@break
+s-joannis-chrysostomi-2
+st-john-chrysostom-2
+[both]
+bp-conf-eccl-doct-iii-4
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+ecclesiam-tuam-quaesumus-domine-gratia
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-3
+
+digital st-peter-nolasco
+digital s-petri-nolasci
+print s-petri-nolasci-2
+print st-peter-nolasco-2
+conf-iii-class-jan-28
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-in-tuae-caritatis
+et-fit-com-s-agnetis
+ant-ecce-quod-concupivi-jam
+responses#v-diffusa-est-gratia-in
+canticles#oremus
+deus-qui-nos-annua-beatae
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+oratio-deus-qui-in-ut
+@break
+st-francis-de-sales
+s-francisci-salesii
+[both]
+[print]
+@break
+s-francisci-salesii-2
+st-francis-de-sales-2
+[both]
+bp-conf-eccl-doct-iii-5
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+deus-qui-ad-animarum-salutem
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-4
+
+digital saint-martina
+digital sanctae-martinae
+print sanctae-martinae-2
+print saint-martina-2
+headings#virg-mart-iii-class-jan
+antiphons#ant-et-psalmi-de-feria-6
+headings#ad-laudes
+@anchor 0130L
+chapters#capit-ii-cor-10-17
+collects/f#fratres-qui-gloriatur-in-domino
+headings#hymnus
+tu-natale-solum-protege-tu
+et-regum-socians-agmina-sub
+tu-nostrum-columen-tu-decus
+a-nobis-abigas-lubrica-gaudia
+print common#auct-pope-urban-viii
+responses#v-diffusa-est-gratia-in
+antiphons#ad-bened-ant-simile-est-2
+headings#oratio
+deus-qui-inter-cetera-potentiae-2
+
+common#ad-horas-minores-ut-in
+headings#ad-vesperas
+capit-fratres-qui-gloriatur-ii-2
+responses#v-diffusa-est-gratia-in
+antiphons#ad-magnif-ant-veni-sponsa
+common#complet-de-feria
+
+digital st-john-bosco
+digital s-joannis-bosco
+print s-joannis-bosco-2
+print st-john-bosco-2
+conf-iii-class-jan-31
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-sanctum-joannem-confessorem
+digital responses#ad-vesperas-v-justum-ut
+digital antiphons#ad-magnif-ant-hic-vir
+
+@route 5PropS/02_February
+digital @break
+print @break
+print @image separator4.png 33
+
+festa-februarii
+
+digital saint-ignatius
+digital headings#sancti-ignatii
+print sancti-ignatii
+print saint-ignatius-2
+bp-mart-iii-class-feb
+antiphons#ant-et-psalmi-de-feria-4
+[digital]
+responses#ad-laudes-v-justus-ut
+antiphons#ad-bened-ant-qui-odit
+headings#oratio
+[both]
+infirmitatem-nostram-respice-omnipotens-deus-3
+[digital]
+responses#ad-vesperas-v-justus-ut
+antiphons#ad-magnif-ant-qui-vult
+@break
+purification-of-the-b-v
+in-purificatione-b-mariae-virg
+[both]
+[print]
+@break
+@image Saints/0908_nativity_of_bvm.png 100
+in-purificatione-b-mariae-virg-2
+purification-of-the-b-v-2
+[both]
+ii-class-feb-2
+festum-b-mariae-virg-habetur
+headings#ad-i-vesperas
+common#quando-festum-occurrit-in-dominica
+ant-ut-in-die-1
+common#psalmi-ut-ad-vesperas-b
+chapters#capit-malachi-3-1
+collects/e#ecce-ego-mitto-angelum-meum
+common#hymnus-ave-maris-stella-p
+responses#v-responsum-accepit-simeon-a
+ad-magnif-ant-senex-puerum
+common#complet-de-dominica-p-link
+
+headings#ad-laudes
+ant-1-simeon-justus-et
+common#psalmi-cum-cantico-de-dominica
+ant-2-responsum-accepit-simeon
+chapters#capit-malachi-3-1
+collects/e#ecce-ego-mitto-angelum-meum
+common#hymnus-o-gloriosa-virginum-p
+responses#v-diffusa-est-gratia-in
+ad-bened-ant-cum-inducerent
+headings#oratio
+collects/o#omnipotens-sempiterne-deus-majestatem-tuam
+
+common#ad-horas-minores-ant-et-2
+responses#ad-primam-in-resp-br
+quando-hoc-festum-occurrit-in
+headings#ad-tertiam
+chapters#capit-malachi-3-1
+collects/e#ecce-ego-mitto-angelum-meum
+responses#r-br-specie-tua-et
+
+headings#ad-sextam
+capit-malachi-3-1-2
+ecce-veniet-dicit-dominus-exercituum
+responses#r-br-adjuvabit-eam-deus
+responses#v-elegit-eam-deus-et
+
+headings#ad-nonam
+capit-malachi-3-4
+et-placebit-domino-sacrificium-juda
+responses#r-br-elegit-eam-deus
+responses#v-diffusa-est-gratia-in
+
+headings#ad-ii-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-b
+chapters#capit-malachi-3-1
+collects/e#ecce-ego-mitto-angelum-meum
+common#hymnus-ave-maris-stella-p
+responses#v-responsum-accepit-simeon-a
+ad-magnif-ant-hodie-beata
+headings#oratio
+collects/o#omnipotens-sempiterne-deus-majestatem-tuam
+common#complet-de-dominica-p-link
+
+digital saint-blaise
+digital sancti-blasii
+print sancti-blasii-2
+print saint-blaise-2
+bp-mart-commem-feb-3
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+deus-qui-nos-beati-blasii
+
+digital st-andrew-corsini
+digital s-andreae-corsini
+print s-andreae-corsini-2
+print st-andrew-corsini-2
+bp-conf-iii-class-feb
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+deus-qui-in-ecclesia-tua
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-amavit-eum
+@break
+saint-agatha
+sanctae-agathae
+[both]
+[print]
+@break
+sanctae-agathae-2
+saint-agatha-2
+[both]
+virg-mart-iii-class-feb
+headings#ad-laudes
+ant-1-quis-es-tu
+common#psalmi-cum-cantico-de-dominica
+ant-2-medicinam-carnalem-corpori
+chapters#capit-ecclus-51-1
+collects/c#confitebor-tibi-domine-rex-et
+common#hymnus-jesu-corona-virginum-p
+responses#v-diffusa-est-gratia-in
+ad-bened-ant-paganorum-multitudo
+headings#oratio
+deus-qui-inter-cetera-potentiae-3
+
+ad-horas-minores-ant-et
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-4
+chapters#capit-ecclus-51-1
+collects/c#confitebor-tibi-domine-rex-et
+common#hymnus-jesu-corona-virginum-p
+responses#v-diffusa-est-gratia-in
+ad-magnif-ant-stans-beata-2
+common#complet-de-feria
+
+digital saint-titus
+digital sancti-titi
+print sancti-titi-2
+print saint-titus-2
+bp-conf-iii-class-feb-2
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+deus-qui-beatum-titum-confessorem
+et-fit-com-sanctae-dorotheae
+antiphons#ant-date-ei-de-fructu
+responses#v-diffusa-est-gratia-in
+canticles#oremus
+indulgentiam-nobis-quaesumus-domine-beata-2
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-amavit-eum
+common#oratio-deus-ut-supra
+@break
+saint-romuald
+sancti-romualdi
+[both]
+[print]
+@break
+sancti-romualdi-2
+saint-romuald-2
+[both]
+abbot-iii-class-feb-7
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+intercessio-nos-quaesumus-domine-beati-4
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+st-john-of-matha
+s-joannis-de-matha
+[both]
+[print]
+@break
+s-joannis-de-matha-2
+st-john-of-matha-2
+[both]
+conf-iii-class-feb-8
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-per-sanctum-joannem
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+st-cyril-bp-of-alexandria
+s-cyrilli-ep-alexandrini
+[both]
+[print]
+@break
+s-cyrilli-ep-alexandrini-2
+st-cyril-bp-of-alexandria-2
+[both]
+conf-eccl-doct-iii-class
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+deus-qui-beatum-cyrillum-confessorem
+et-fit-com-sanctae-apolloniae
+antiphons#ant-date-ei-de-fructu
+responses#v-diffusa-est-gratia-in
+canticles#oremus
+deus-qui-inter-cetera-potentiae-4
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-5
+common#oratio-deus-qui-beatum-ut
+
+digital saint-scholastica
+digital sanctae-scholasticae
+print sanctae-scholasticae-2
+print saint-scholastica-2
+virg-iii-class-feb-10
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-date-ei
+headings#oratio
+[both]
+deus-qui-animam-beatae-virginis
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam
+@break
+apparition-of-the-bl-virgin
+in-apparitione-b-mariae-virg
+[both]
+[print]
+@break
+@image Saints/0908_nativity_of_bvm.png 100
+in-apparitione-b-mariae-virg-2
+apparition-of-the-bl-virgin-2
+[both]
+at-lourdes-iii-class-feb
+headings#ad-laudes
+ant-1-candor-est-lucis
+common#psalmi-cum-cantico-de-dominica
+ant-2-mulier-amicta-sole
+common#ant-3-tu-gloria-jerusalem
+ant-4-benedicta-es-tu-2
+chapters#capit-cant-2-13
+collects/s#surge-amica-mea-speciosa-mea
+headings#hymnus
+aurora-soli-praevia
+torrens-nefastis-fluctibus
+dum-torret-arescens-humus
+fatale-virus-evomens
+mater-benigna-respice
+jesu-tibi-sit-gloria
+print common#auct-unk-modern
+responses#v-diffusa-est-gratia-in
+ad-bened-ant-praeclara-salutis
+headings#oratio
+collects/d#deus-qui-per-immaculatam-virginis-2
+
+common#ad-horas-minores-ant-et-2
+responses#ad-primam-in-resp-br
+headings#ad-tertiam
+chapters#capit-cant-2-13
+collects/s#surge-amica-mea-speciosa-mea
+r-br-quae-est-ista
+
+headings#ad-sextam
+capit-prov-8-18
+mecum-sunt-divitiae-et-gloria
+
+headings#ad-nonam
+capit-ecclus-24-25-26
+in-me-gratia-omnis-viae
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-b
+chapters#capit-cant-2-13
+collects/s#surge-amica-mea-speciosa-mea
+headings#hymnus
+omnis-expertem-maculae-mariam
+ipsa-se-praebens-humili-puellae
+o-specus-felix-decorate-divae
+huc-catervatim-pia-turba-nostris
+excipit-mater-lacrimas-precantum
+supplicum-virgo-miserata-casus
+sit-decus-patri-genitaeque-proli
+print common#auct-unk-modern
+responses#v-dignare-me-laudare-te
+ad-magnif-ant-hodie-gloriosa
+headings#oratio
+collects/d#deus-qui-per-immaculatam-virginis-2
+common#complet-de-feria
+
+digital the-seven-holy-founders-of
+digital ss-septem-fundatorum-ordinis-servorum
+print ss-septem-fundatorum-ordinis-servorum-2
+print the-seven-holy-founders-of-2
+conf-iii-class-feb-12
+antiphons#ant-et-psalmi-de-feria-6
+headings#ad-laudes
+chapters#capit-i-peter-4-13
+collects/c#carissimi-communicantes-christi-passionibus-gaudete
+headings#hymnus
+sic-patres-vitam-peragunt-in
+jamque-divina-rapiente-flamma
+hinc-valent-iras-domuisse-caecas
+at-suos-virgo-comitata-servos
+eja-nunc-coetus-gemitum-precantis
+sit-decus-patri-genitaeque-proli-2
+print auct-unk
+v-sit-memoria-illorum-in
+headings#oratio
+domine-jesu-christe-qui-ad
+
+headings#ad-tertiam
+chapters#capit-i-peter-4-13
+collects/c#carissimi-communicantes-christi-passionibus-gaudete
+responses#r-br-amavit-eum-dominus
+responses#v-os-justi-meditabitur-sapientiam
+ad-sextam-amp-nonam-ut
+
+headings#ad-vesperas
+chapters#capit-i-peter-4-13
+collects/c#carissimi-communicantes-christi-passionibus-gaudete
+headings#hymnus
+matris-sub-almae-numine
+quos-terra-fructus-proferet
+virtute-claros-nobili
+cohors-beata-numinis
+ergo-per-almae-vulnera
+tu-nos-beata-trinitas
+print auct-unk-2
+v-hi-viri-misericordiae-sunt
+common#complet-de-feria
+
+digital saint-valentine
+digital sancti-valentini
+print sancti-valentini-2
+print saint-valentine-2
+priest-mart-commem-feb-14
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+praesta-quaesumus-omnipotens-deus-ut
+
+digital ss-faustinus-and-jovita
+digital ss-faustini-et-jovitae
+print ss-faustini-et-jovitae-2
+print ss-faustinus-and-jovita-2
+mart-commem-feb-15
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+deus-qui-nos-annua-sanctorum
+
+digital saint-simeon
+digital sancti-simeonis
+print sancti-simeonis-2
+print saint-simeon-2
+bp-mart-commem-feb-18
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+infirmitatem-nostram-respice-omnipotens-deus-4
+
+digital chair-of-st-peter
+digital cathedrae-s-petri
+print cathedrae-s-petri-2
+print chair-of-st-peter-2
+ap-ii-class-feb-22
+omnia-de-commune-confessoris-pontificis
+headings#ad-laudes
+headings#hymnus
+hymns/b#beate-pastor-petre-clemens-accipe
+hymns/s#sit-trinitati-sempiterna-gloria
+print common#auct-elpis-wife-of-boethius
+responses#v-exaltent-eum-in-ecclesia
+ad-bened-ant-quodcumque-ligaveris
+headings#oratio
+deus-qui-beato-petro-apostolo
+et-fit-com-s-pauli
+deus-qui-multitudinem-gentium-beati
+common#et-tempore-quadragesimali-fit-com
+
+common#ad-horas-minores-ant-et-4
+
+headings#ad-vesperas
+headings#hymnus
+quodcumque-in-orbe-nexibus-revinxeris
+patri-perenne-sit-per-aevum
+print auct-paulinus-of-aquileia
+v-elegit-te-dominus-sacerdotem
+@rule
+common#ad-i-vesperas-sicubi-dicendae
+v-tu-es-petrus-r
+@rule
+common#complet-de-dominica-p-link
+
+digital st-peter-damian
+digital s-petri-damiani
+print s-petri-damiani-2
+print st-peter-damian-2
+bp-conf-eccl-doct-iii-6
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+concede-nos-quaesumus-omnipotens-deus
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-6
+
+digital saint-matthias
+digital sancti-matthiae
+print sancti-matthiae-2
+print saint-matthias-2
+ap-ii-class-feb-24
+common#omnia-de-commune-apostolorum-p
+[digital]
+responses#ad-laudes-v-annuntiaverunt-opera
+antiphons#ad-bened-ant-vos-qui-2
+headings#oratio
+[both]
+deus-qui-beatum-matthiam-apostolorum
+et-tempore-quadragesimali-fit-com
+[digital]
+responses#ad-vesperas-v-annuntiaverunt-ut
+antiphons#ad-magnif-ant-estote-fortes
+common#complet-de-dominica-p-link
+@break
+st-gabriel-of-our-lady
+s-gabrielis-a-virgine-perdolente
+[both]
+[print]
+common#complet-de-dominica-p-link
+@break
+s-gabrielis-a-virgine-perdolente-2
+st-gabriel-of-our-lady-2
+[both]
+conf-iii-class-feb-27
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-beatum-gabrielem-dulcissimae
+digital responses#ad-vesperas-v-justum-ut
+digital antiphons#ad-magnif-ant-hic-vir
+
+@route 5PropS/03_March
+digital @break
+print @break
+print @image separator4.png 33
+
+festa-martii
+
+digital saint-casimir
+digital sancti-casimiri
+print sancti-casimiri-2
+print saint-casimir-2
+conf-iii-class-mar-4
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-inter-regales-delicias
+et-fit-com-s-lucii
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+gregem-tuum-pastor-aeterne-placatus-3
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+common#oratio-deus-ut-supra
+@break
+ss-perpetua-and-felicitas
+ss-perpetuae-et-felicitatis
+[both]
+[print]
+@break
+ss-perpetuae-et-felicitatis-2
+ss-perpetua-and-felicitas-2
+[both]
+mart-iii-class-mar-6
+antiphons#ant-et-psalmi-de-feria
+digital ad-laudes-v-gloria-et
+digital headings#oratio
+da-nobis-quaesumus-domine-deus
+[digital]
+ad-vesperas-v-gloria-ut
+@break
+st-thomas-aquinas
+s-thomae-de-aquino
+[both]
+[print]
+@break
+s-thomae-de-aquino-2
+st-thomas-aquinas-2
+[both]
+conf-eccl-doct-iii-class-2
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-ecclesiam-tuam-beati
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-7
+
+digital st-john-of-god
+digital s-joannis-a-deo
+print s-joannis-a-deo-2
+print st-john-of-god-2
+conf-iii-class-mar-8
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-beatum-joannem-tuo
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+st-frances-of-rome
+s-franciscae-romanae
+[both]
+[print]
+@break
+s-franciscae-romanae-2
+st-frances-of-rome-2
+[both]
+widow-iii-class-mar-9
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-date-ei
+headings#oratio
+[both]
+deus-qui-beatam-franciscam-famulam
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam
+@break
+the-forty-holy-martyrs
+ss-quadraginta-martyrum
+[both]
+[print]
+@break
+ss-quadraginta-martyrum-2
+the-forty-holy-martyrs-2
+[both]
+iii-class-mar-10
+common#tempore-quadrageimali-fit-com-in
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+praesta-quaesumus-omnipotens-deus-ut-2
+
+digital saint-gregory-i
+digital sancti-gregorii-i
+print sancti-gregorii-i-2
+print saint-gregory-i-2
+pope-conf-eccl-doct-iii
+common#tempore-quadrageimali-fit-com-in
+antiphons#ant-euge-serve-bone-et
+responses#v-justum-deduxit-dominus-per
+canticles#oremus
+deus-qui-animae-famuli-tui
+
+digital saint-patrick
+digital sancti-patricii
+print sancti-patricii-2
+print saint-patrick-2
+bp-conf-iii-class-mar
+common#tempore-quadrageimali-fit-com-in
+antiphons#ant-euge-serve-bone-et
+responses#v-justum-deduxit-dominus-per
+canticles#oremus
+deus-qui-ad-praedicandam-gentibus
+
+digital st-cyril-bishop-of-jerusalem
+digital s-cyrilli-ep-hierosolymitani
+print s-cyrilli-ep-hierosolymitani-2
+print st-cyril-bishop-of-jerusalem-2
+conf-eccl-doct-iii-class-3
+common#tempore-quadrageimali-fit-com-in
+antiphons#ant-euge-serve-bone-et
+responses#v-justum-deduxit-dominus-per
+canticles#oremus
+da-nobis-quaesumus-omnipotens-deus
+common#vesperae-de-sequenti
+
+digital st-joseph-spouse-of-the
+digital s-joseph-sponsi-b-mariae
+[print]
+@image Saints/0319_st_joseph.png 100
+s-joseph-sponsi-b-mariae-2
+st-joseph-spouse-of-the-2
+[both]
+conf-universal-patron-of-the
+headings#ad-i-vesperas
+ant-1-jacob-autem-genuit
+common#psalmi-de-dominica-p-link-2
+ant-2-missus-est-angelus
+chapters#capit-prov-28-28-27
+collects/v#vir-fidelis-multum-laudabitur-et
+headings#hymnus
+@anchor te_joseph_celebrent_agmina_caelitum
+te-joseph-celebrent-agmina-caelitum
+almo-cum-tumidam-germine-conjugem
+tu-natum-dominum-stringis-ad
+post-mortem-reliquos-sors-pia
+nobis-summa-trias-parce-precantibus
+print common#auct-unk-16-18th-c
+v-constituit-eum-dominum-domus
+common#et-tempore-quadragesimali-fit-com
+common#complet-de-dominica-p-link
+
+headings#ad-laudes
+ant-1-ibant-parentes-jesu
+common#psalmi-cum-cantico-de-dominica
+ant-2-cum-redirent-remansit
+chapters#capit-prov-28-28-27
+collects/v#vir-fidelis-multum-laudabitur-et
+headings#hymnus
+iste-quem-laeti-colimus-fideles
+o-nimis-felix-nimis-o
+hinc-stygis-victor-laqueo-solutus
+ergo-regnantem-flagitemus-omnes
+sint-tibi-plausus-tibi-sint
+print common#auct-unk-16-18th-c
+v-os-justi-meditabitur-sapientiam
+headings#oratio
+collects/s#sanctissimae-genitricis-tuae-sponsi-quaesumus
+common#et-tempore-quadragesimali-fit-com
+
+common#ad-horas-minores-psalmi-de-2
+headings#ad-tertiam
+chapters#capit-prov-28-28-27
+collects/v#vir-fidelis-multum-laudabitur-et
+parallel headings#extra-tempus-paschali
+r-br-constituit-eum-dominum
+parallel headings#tempore-paschali
+r-br-constituit-eum-dominum-2
+
+headings#ad-sextam
+capit-eccl-45-1-4
+dilectus-deo-et-hominibus-cujus
+parallel headings#extra-tempus-paschali
+r-br-magna-est-gloria
+parallel headings#tempore-paschali
+r-br-magna-est-gloria-2
+
+headings#ad-nonam
+chapters#capit-wis-10-10
+profugum-justum-deduxit-sapientia-per
+parallel headings#extra-tempus-paschali
+r-br-justus-germinabit-sicut
+parallel headings#tempore-paschali
+r-br-justus-germinabit-sicut-2
+
+headings#ad-ii-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-2
+chapters#capit-prov-28-28-27
+collects/v#vir-fidelis-multum-laudabitur-et
+common#hymnus-te-joseph-celebrent-agmina
+v-gloria-et-divitiae-in
+headings#oratio
+collects/s#sanctissimae-genitricis-tuae-sponsi-quaesumus
+common#et-tempore-quadragesimali-fit-com
+common#complet-de-dominica-p-link
+
+digital saint-benedict
+digital sancti-benedicti
+print sancti-benedicti-2
+print saint-benedict-2
+abbot-iii-class-mar-21
+common#tempore-quadrageimali-fit-com-in
+antiphons#ant-euge-serve-bone-et-2
+responses#v-justum-deduxit-dominus-per
+canticles#oremus
+intercessio-nos-quaesumus-domine-beati-5
+
+digital saint-gabriel
+digital sancti-gabrielis
+print sancti-gabrielis-2
+print saint-gabriel-2
+archangel-iii-class-mar-24
+common#tempore-quadrageimali-fit-com-in
+ant-gabriel-angelus-descendit-ad
+responses#v-stetit-angelus-juxta-aram
+canticles#oremus
+deus-qui-inter-ceteros-angelos
+common#vesperae-de-sequenti
+
+digital annunciation-of-the-b-v
+digital in-annunciatione-b-mariae-virg
+[print]
+@image Saints/0325_annunciation.png 100
+in-annunciatione-b-mariae-virg-2
+annunciation-of-the-b-v-2
+[both]
+i-class-mar-25
+headings#ad-i-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-b
+chapters#capit-is-7-14-15
+collects/e#ecce-virgo-concipiet-et-pariet
+common#hymnus-ave-maris-stella-p
+responses#v-ave-maria-gratia-plena
+ad-magnif-ant-spiritus-sanctus
+common#et-tempore-quadragesimali-fit-com
+common#complet-de-dominica-p-link
+
+headings#ad-laudes
+common#ant-1-missus-est-gabriel
+common#psalmi-cum-cantico-de-dominica
+common#ant-2-ave-maria-gratia
+common#ant-3-ne-timeas-maria
+common#ant-4-dabit-ei-dominus
+common#ant-5-ecce-ancilla-domini
+chapters#capit-is-7-14-15
+collects/e#ecce-virgo-concipiet-et-pariet
+common#hymnus-o-gloriosa-virginum-p
+responses#v-ave-maria-gratia-plena
+ad-bened-ant-quomodo-fiet
+headings#oratio
+collects/d#deus-qui-de-beatae-mariae
+common#et-tempore-quadragesimali-fit-com
+
+common#ad-horas-minores-psalmi-de-2
+responses#ad-primam-in-resp-br
+headings#ad-tertiam
+chapters#capit-is-7-14-15
+collects/e#ecce-virgo-concipiet-et-pariet
+parallel headings#extra-tempus-paschali
+responses#r-br-specie-tua-et
+parallel headings#tempore-paschali
+responses#r-br-specie-tua-et-2
+
+headings#ad-sextam
+chapters#capit-luke-1-32-33
+collects/d#dabit-illi-dominus-deus-sedem
+parallel headings#extra-tempus-paschali
+responses#r-br-adjuvabit-eam-deus
+responses#v-elegit-eam-deus-et
+parallel headings#tempore-paschali
+responses#r-br-adjuvabit-eam-deus-2
+
+headings#ad-nonam
+chapters#capit-is-11-1-2
+collects/e#egredietur-virga-de-radice-jesse
+parallel headings#extra-tempus-paschali
+responses#r-br-elegit-eam-deus
+responses#v-diffusa-est-gratia-in
+parallel headings#tempore-paschali
+responses#r-br-elegit-eam-deus-2
+
+headings#ad-ii-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-b
+chapters#capit-is-7-14-15
+collects/e#ecce-virgo-concipiet-et-pariet
+common#hymnus-ave-maris-stella-p
+responses#v-ave-maria-gratia-plena
+ad-magnif-ant-gabriel-angelus
+headings#oratio
+collects/d#deus-qui-de-beatae-mariae
+common#et-tempore-quadragesimali-fit-com
+common#complet-de-dominica-p-link
+
+digital st-john-damascene
+digital s-joannis-damasceni
+print s-joannis-damasceni-2
+print st-john-damascene-2
+conf-eccl-doct-iii-class-4
+common#tempore-quadrageimali-fit-com-in
+antiphons#ant-euge-serve-bone-et-2
+responses#v-justum-deduxit-dominus-per
+canticles#oremus
+omnipotens-sempiterne-deus-qui-ad
+
+digital st-john-capistran
+digital s-joannis-de-capistrano
+print s-joannis-de-capistrano-2
+print st-john-capistran-2
+conf-iii-class-mar-28
+common#tempore-quadrageimali-fit-com-in
+antiphons#ant-euge-serve-bone-et-2
+responses#v-justum-deduxit-dominus-per
+canticles#oremus
+deus-qui-per-beatum-joannem
+
+digital the-seven-dolours-of-the
+digital headings#septem-dolorum-b-mariae-virg
+print septem-dolorum-b-mariae-virg
+print the-seven-dolours-of-the-2
+commem-friday-after-the-1st
+ant-cum-vidisset-jesus-matrem
+responses#v-ora-pro-nobis-virgo
+canticles#oremus
+collects/d#deus-in-cujus-passione-secundum
+
+@route 5PropS/04_April
+digital @break
+print @break
+print @image separator4.png 33
+
+festa-aprilis
+
+digital st-francis-of-paula
+digital s-francisci-de-paula
+print s-francisci-de-paula-2
+print st-francis-of-paula-2
+conf-iii-class-apr-2
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit-2
+antiphons#ad-bened-ant-euge-serve-3
+headings#oratio
+[both]
+deus-humilium-celsitudo-qui-beatum
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir-2
+@break
+saint-isidore
+sancti-isidori
+[both]
+[print]
+@break
+sancti-isidori-2
+saint-isidore-2
+[both]
+bp-conf-eccl-doct-iii-7
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit-2
+antiphons#ad-bened-ant-euge-serve-4
+headings#oratio
+[both]
+deus-qui-populo-tuo-aeternae-3
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-8
+
+digital st-vincent-ferrer
+digital s-vincentii-ferrerii
+print s-vincentii-ferrerii-2
+print st-vincent-ferrer-2
+conf-iii-class-apr-5
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit-2
+antiphons#ad-bened-ant-euge-serve-3
+headings#oratio
+[both]
+deus-qui-ecclesiam-tuam-beati-2
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir-2
+@break
+saint-leo-i
+sancti-leonis-i
+[both]
+[print]
+@break
+sancti-leonis-i-2
+saint-leo-i-2
+[both]
+pope-conf-eccl-doct-iii-2
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit-2
+antiphons#ad-bened-ant-euge-serve-4
+headings#oratio
+[both]
+gregem-tuum-pastor-aeterne-placatus-4
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-9
+
+digital st-hermenegild
+digital s-hermenegildi
+print s-hermenegildi-2
+print st-hermenegild-2
+mart-iii-class-apr-13
+antiphons#ant-et-psalmi-de-feria-6
+headings#ad-laudes
+chapters#capit-wis-5-1
+collects/s#stabunt-justi-in-magna-constantia
+headings#hymnus
+nullis-te-genitor-blanditiis-trahit
+diris-non-acies-te-gladii
+nunc-nos-e-superum-protege
+sit-rerum-domino-jugis-honor
+print common#auct-pope-urban-viii
+
+@rule
+common#pro-commemoratione-extra-tempus-paschale
+ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+@rule
+
+responses#v-pretiosa-in-conspectu-domini-2
+antiphons#ad-bened-ant-filiae-jerusalem
+headings#oratio
+deus-qui-beatum-hermenegildum-martyrem
+
+common#ad-horas-minores-ant-et-5
+headings#ad-vesperas
+chapters#capit-wis-5-1
+collects/s#stabunt-justi-in-magna-constantia
+headings#hymnus
+regali-solio-fortis-iberiae
+ut-perstas-patiens-pollicitum-deo
+ut-motus-cohibes-pabula-qui
+sit-rerum-domino-jugis-honor-2
+print common#auct-pope-urban-viii
+responses#v-pretiosa-in-conspectu-domini-2
+antiphons#ad-magnif-ant-sancti-et
+
+digital saint-justin
+digital sancti-justini
+print sancti-justini-2
+print saint-justin-2
+mart-iii-class-apr-14
+antiphons#ant-et-psalmi-de-feria-4
+[digital]
+@rule
+common#pro-commemoratione-extra-tempus-paschale
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+@rule
+responses#ad-laudes-v-pretiosa-in
+antiphons#ad-bened-ant-filiae-jerusalem
+headings#oratio
+[both]
+deus-qui-per-stultitiam-crucis
+et-fit-com-ss-tiburtii
+t-p-ant-lux-perpetua
+responses#v-sancti-et-justi-in
+antiphons#extra-t-p-ant-vestri
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+praesta-quaesumus-omnipotens-deus-ut-3
+[digital]
+responses#ad-vesperas-v-pretiosa-in
+antiphons#ad-magnif-ant-sancti-et
+common#oratio-deus-ut-supra
+@break
+saint-anicetus
+sancti-aniceti
+[both]
+[print]
+@break
+sancti-aniceti-2
+saint-anicetus-2
+[both]
+pope-mart-commem-apr-17
+antiphons#t-p-ant-filiae-jerusalem
+responses#v-pretiosa-in-conspectu-domini-2
+antiphons#extra-t-p-ant-qui
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+gregem-tuum-pastor-aeterne-placatus-5
+
+digital saint-anselm
+digital sancti-anselmi
+print sancti-anselmi-2
+print saint-anselm-2
+bp-conf-eccl-doct-iii-8
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit-3
+antiphons#ad-bened-ant-euge-serve-5
+headings#oratio
+[both]
+deus-qui-populo-tuo-aeternae-4
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-10
+
+digital ss-soter-and-caius
+digital ss-soteris-et-caii
+print ss-soteris-et-caii-2
+print ss-soter-and-caius-2
+pope-mart-iii-class-apr
+antiphons#ant-et-psalmi-de-feria-7
+[digital]
+responses#ad-laudes-v-pretiosa-in
+antiphons#ad-bened-ant-filiae-jerusalem
+headings#oratio
+[both]
+gregem-tuum-pastor-aeterne-placatus-6
+[digital]
+responses#ad-vesperas-v-pretiosa-ut
+antiphons#ad-magnif-ant-sancti-et
+@break
+saint-george
+sancti-georgii
+[both]
+[print]
+@break
+sancti-georgii-2
+saint-george-2
+[both]
+mart-commem-apr-23
+antiphons#ant-filiae-jerusalem-venite-et
+responses#v-pretiosa-in-conspectu-domini-2
+canticles#oremus
+deus-qui-nos-beati-georgii
+
+digital st-fidelis-of-sigmaringa
+digital s-fidelis-de-sigmaringa
+print s-fidelis-de-sigmaringa-2
+print st-fidelis-of-sigmaringa-2
+mart-iii-class-apr-24
+antiphons#ant-et-psalmi-de-feria-7
+[digital]
+responses#ad-laudes-v-pretiosa-in
+antiphons#ad-bened-ant-filiae-jerusalem
+headings#oratio
+[both]
+deus-qui-beatum-fidelem-seraphico
+[digital]
+responses#ad-vesperas-v-pretiosa-ut
+antiphons#ad-magnif-ant-sancti-et
+@break
+saint-mark
+sancti-marci
+[both]
+[print]
+@break
+sancti-marci-2
+saint-mark-2
+[both]
+evang-ii-class-apr-25
+litaniae-majores-assignatae-sunt-diei
+responses#ad-laudes-v-pretiosa-in
+antiphons#ad-bened-ant-filiae-jerusalem
+headings#oratio
+deus-qui-beatum-marcum-evangelistam
+responses#ad-vesperas-v-pretiosa-in
+antiphons#ad-magnif-ant-sancti-et
+
+digital ss-cletus-and-marcellinus
+digital ss-cleti-et-marcellini
+print ss-cleti-et-marcellini-2
+print ss-cletus-and-marcellinus-2
+pope-mart-iii-class-apr-2
+antiphons#ant-et-psalmi-de-feria-7
+[digital]
+responses#ad-laudes-v-pretiosa-in
+antiphons#ad-bened-ant-filiae-jerusalem
+headings#oratio
+[both]
+gregem-tuum-pastor-aeterne-placatus-7
+[digital]
+responses#ad-vesperas-v-pretiosa-ut
+antiphons#ad-magnif-ant-sancti-et
+@break
+st-peter-canisius
+s-petri-canisii
+[both]
+[print]
+@break
+s-petri-canisii-2
+st-peter-canisius-2
+[both]
+conf-eccl-doct-iii-class-5
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit-3
+antiphons#ad-bened-ant-euge-serve-6
+headings#oratio
+[both]
+deus-qui-ad-tuendam-catholicam
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-11
+
+digital st-paul-of-the-cross
+digital s-pauli-a-cruce
+print s-pauli-a-cruce-2
+print st-paul-of-the-cross-2
+conf-iii-class-apr-28
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit-3
+antiphons#ad-bened-ant-euge-serve-6
+headings#oratio
+[both]
+domine-jesu-christe-qui-ad-2
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir-3
+@break
+saint-peter
+sancti-petri
+[both]
+[print]
+@break
+sancti-petri-2
+saint-peter-2
+[both]
+mart-iii-class-apr-29
+antiphons#ant-et-psalmi-de-feria-7
+[digital]
+responses#ad-laudes-v-pretiosa-in
+antiphons#ad-bened-ant-filiae-jerusalem
+headings#oratio
+[both]
+praesta-quaesumus-omnipotens-deus-ut-4
+[digital]
+responses#ad-vesperas-v-pretiosa-ut
+antiphons#ad-magnif-ant-sancti-et
+@break
+st-catharine-of-siena
+s-catharinae-senensis
+[both]
+[print]
+@break
+s-catharinae-senensis-2
+st-catharine-of-siena-2
+[both]
+virg-iii-class-apr-30
+antiphons#ant-et-psalmi-de-feria
+digital antiphons#ad-laudes-v-diffusa-est
+digital headings#oratio
+da-quaesumus-omnipotens-deus-ut-2
+common#vesperae-de-sequenti
+
+@route 5PropS/05_May
+digital @break
+print @break
+print @image separator4.png 33
+
+festa-maii
+
+digital st-joseph-the-workman
+digital s-joseph-opificis
+[print]
+@image Saints/0501_st_joseph_patron_of_church.png 100
+s-joseph-opificis-2
+st-joseph-the-workman-2
+[both]
+conf-spouse-of-the-b
+headings#ad-i-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-2
+chapters#capit-col-3-14-15
+collects/f#fratres-caritatem-habete-quod-est
+common#hymnus-te-joseph-celebrent-agmina
+v-solemnitas-est-hodie-sancti
+common#complet-de-dominica-p-link
+
+headings#ad-laudes
+ant-1-deus-mundi-opifex
+common#psalmi-cum-cantico-de-dominica
+ant-2-christus-dei-filius
+chapters#capit-col-3-14-15
+collects/f#fratres-caritatem-habete-quod-est
+headings#hymnus
+aurora-solis-nuntia
+salve-caput-domesticum
+altis-locatus-sedibus
+absintque-vis-et-jurgia
+o-trinitatis-unitas
+print auct-unk-modern
+responses#v-ora-pro-nobis-sancte
+ad-bened-ant-descendit-jesus
+headings#oratio
+collects/r#rerum-conditor-deus-qui-legem
+
+common#ad-horas-minores-psalmi-de-2
+headings#ad-tertiam
+chapters#capit-col-3-14-15
+collects/f#fratres-caritatem-habete-quod-est
+r-br-gloria-et-exemplar
+
+headings#ad-sextam
+chapters#capit-col-3-17
+omne-quodcumque-facitis-in-verbo
+
+headings#ad-nonam
+capit-col-3-23-24
+quodcumque-facitis-ex-animo-operamini
+responses#v-ora-pro-nobis-sancte
+
+headings#ad-ii-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-2
+chapters#capit-col-3-14-15
+collects/f#fratres-caritatem-habete-quod-est
+common#hymnus-te-joseph-celebrent-agmina
+responses#v-ora-pro-nobis-sancte
+ad-magnif-ant-et-ipse
+headings#oratio
+collects/r#rerum-conditor-deus-qui-legem
+common#complet-de-dominica-p-link
+
+digital saint-athanasius
+digital sancti-athanasii
+print sancti-athanasii-2
+print saint-athanasius-2
+bp-conf-eccl-doct-iii-9
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit-3
+antiphons#ad-bened-ant-euge-serve-5
+headings#oratio
+[both]
+exaudi-quaesumus-domine-preces-nostras
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-12
+
+digital ss-alexander-i-pope-eventius
+digital ss-alexandri-i-papae-eventii
+print ss-alexandri-i-papae-eventii-2
+print ss-alexander-i-pope-eventius-2
+commem-may-3
+antiphons#ant-filiae-jerusalem-venite-et
+responses#v-pretiosa-in-conspectu-domini-2
+canticles#oremus
+praesta-quaesumus-omnipotens-deus-ut-5
+
+digital saint-monica
+digital sanctae-monicae
+print sanctae-monicae-2
+print saint-monica-2
+widow-iii-class-may-4
+antiphons#ant-et-psalmi-de-feria
+digital antiphons#ad-laudes-v-diffusa-est
+digital headings#oratio
+deus-maerentium-consolator-et-in
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+ad-magnif-ant-manum-suam
+@break
+saint-pius-v
+sancti-pii-v
+[both]
+[print]
+@break
+sancti-pii-v-2
+saint-pius-v-2
+[both]
+pope-conf-iii-class-may
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit-3
+antiphons#ad-bened-ant-euge-serve-5
+headings#oratio
+[both]
+deus-qui-ad-conterendos-ecclesiae
+[digital]
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-dum-esset
+@break
+saint-stanislaus
+sancti-stanislai
+[both]
+[print]
+@break
+sancti-stanislai-2
+saint-stanislaus-2
+[both]
+bp-mart-iii-class-may
+antiphons#ant-et-psalmi-de-feria-7
+[digital]
+responses#ad-laudes-v-pretiosa-in
+antiphons#ad-bened-ant-filiae-jerusalem
+headings#oratio
+[both]
+deus-pro-cujus-honore-gloriosus
+[digital]
+responses#ad-vesperas-v-pretiosa-ut
+antiphons#ad-magnif-ant-sancti-et
+@break
+st-gregory-nazianzen
+s-gregorii-nazianzeni
+[both]
+[print]
+@break
+s-gregorii-nazianzeni-2
+st-gregory-nazianzen-2
+[both]
+bp-conf-eccl-doct-iii-10
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit-3
+antiphons#ad-bened-ant-euge-serve-5
+headings#oratio
+[both]
+deus-qui-populo-tuo-aeternae-5
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-13
+
+digital saint-antoninus
+digital sancti-antonini
+print sancti-antonini-2
+print saint-antoninus-2
+bp-conf-iii-class-may
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit-3
+antiphons#ad-bened-ant-euge-serve-5
+headings#oratio
+[both]
+sancti-antonini-domine-confessoris-tui
+et-fit-com-ss-gordiani
+antiphons#ant-filiae-jerusalem-venite-et
+responses#v-pretiosa-in-conspectu-domini-2
+canticles#oremus
+da-quaesumus-omnipotens-deus-ut-3
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-amavit-eum-2
+oratio-sancti-ut-supra
+@break
+ss-philip-and-james
+ss-philippi-et-jacobi
+[both]
+[print]
+@break
+ss-philippi-et-jacobi-2
+ss-philip-and-james-2
+[both]
+ap-ii-class-may-11
+headings#ad-laudes
+ant-1-domine-ostende-nobis
+common#psalmi-cum-cantico-de-dominica
+ant-2-philippe-qui-videt
+capit-stabunt-justi-in-wis
+responses#v-pretiosa-in-conspectu-domini-2
+ad-bened-ant-ego-sum
+headings#oratio
+deus-qui-nos-annua-apostolorum
+
+common#ad-horas-minores-ant-et-5
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-apostolorum
+capit-stabunt-justi-in-wis-2
+responses#v-pretiosa-in-conspectu-domini-2
+ad-magnif-ant-si-manseritis
+@rule
+common#ad-i-vesperas-sicubi-dicendae
+responses#v-sancti-et-justi-in
+ad-magnif-ant-non-turbetur
+@rule
+common#complet-de-dominica-p-link
+
+digital ss-nereus-achilleus-and-domitilla
+digital ss-nerei-achillei-et-domitillae
+print ss-nerei-achillei-et-domitillae-2
+print ss-nereus-achilleus-and-domitilla-2
+mart-iii-class-may-12
+antiphons#ant-et-psalmi-de-feria-7
+[digital]
+responses#ad-laudes-v-pretiosa-in
+antiphons#ad-bened-ant-filiae-jerusalem
+headings#oratio
+[both]
+semper-nos-domine-martyrum-tuorum
+[digital]
+responses#ad-vesperas-v-pretiosa-ut
+antiphons#ad-magnif-ant-sancti-et
+@break
+st-robert-bellarmine
+s-roberti-bellarmino
+[both]
+[print]
+@break
+s-roberti-bellarmino-2
+st-robert-bellarmine-2
+[both]
+bp-conf-eccl-doct-iii-11
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit-3
+antiphons#ad-bened-ant-euge-serve-5
+headings#oratio
+[both]
+deus-qui-ad-errorum-insidias
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-14
+
+digital headings#saint-boniface
+digital headings#sancti-bonifatii
+print headings#sancti-bonifatii-2
+print headings#saint-boniface-2
+mart-commem-may-14
+antiphons#ant-filiae-jerusalem-venite-et
+responses#v-pretiosa-in-conspectu-domini-2
+canticles#oremus
+da-quaesumus-omnipotens-deus-ut-4
+
+digital st-john-baptist-de-la
+digital s-joannis-baptistae-de-la
+print s-joannis-baptistae-de-la-2
+print st-john-baptist-de-la-2
+conf-iii-class-may-15
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit-3
+antiphons#ad-bened-ant-euge-serve-6
+headings#oratio
+[both]
+deus-qui-ad-christianam-pauperum
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir-3
+@break
+saint-ubaldus
+sancti-ubaldi
+[both]
+[print]
+@break
+sancti-ubaldi-2
+saint-ubaldus-2
+[both]
+bp-conf-iii-class-may-2
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit-3
+antiphons#ad-bened-ant-euge-serve-5
+headings#oratio
+[both]
+auxilium-tuum-nobis-domine-quaesumus
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-amavit-eum-2
+@break
+st-paschal-baylon
+s-paschalis-baylon
+[both]
+[print]
+@break
+s-paschalis-baylon-2
+st-paschal-baylon-2
+[both]
+conf-iii-class-may-17
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit-3
+antiphons#ad-bened-ant-euge-serve-6
+headings#oratio
+[both]
+deus-qui-beatum-paschalem-confessorem
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir-3
+@break
+saint-venantius
+sancti-venantii
+[both]
+[print]
+@break
+sancti-venantii-2
+saint-venantius-2
+[both]
+mart-iii-class-may-18
+antiphons#ant-et-psalmi-de-feria-6
+headings#ad-laudes
+parallel headings#tempore-paschali
+chapters#capit-wis-5-1
+collects/s#stabunt-justi-in-magna-constantia
+parallel headings#extra-tempus-paschali
+chapters#capit-james-1-12
+collects/b#beatus-vir-qui-suffert-tentationem
+headings#hymnus
+dum-nocte-pulsa-lucifer
+nam-criminum-caliginem
+aquis-sacri-baptismatis
+nunc-angelorum-particeps
+sit-laus-patri-sit-filio
+print common#auct-unk-16-18th-c
+parallel headings#tempore-paschali
+responses#v-pretiosa-in-conspectu-domini-2
+antiphons#ad-bened-ant-filiae-jerusalem
+parallel headings#extra-tempus-paschali
+responses#v-justus-ut-palma-florebit
+antiphons#ad-bened-ant-qui-odit
+headings#oratio
+deus-qui-hunc-diem-beati
+
+ad-horas-minores-ant-et-2
+headings#ad-vesperas
+parallel headings#tempore-paschali
+chapters#capit-wis-5-1
+collects/s#stabunt-justi-in-magna-constantia
+parallel headings#extra-tempus-paschali
+chapters#capit-james-1-12
+collects/b#beatus-vir-qui-suffert-tentationem
+headings#hymnus
+martyr-dei-venantius
+annis-puer-post-vincula
+sed-ejus-innocentiae
+verso-deorsum-vertice
+sit-laus-patri-sit-filio-2
+print common#auct-unk-16-18th-c
+parallel headings#tempore-paschali
+responses#v-pretiosa-in-conspectu-domini-2
+antiphons#ad-magnif-ant-sancti-et
+parallel headings#extra-tempus-paschali
+responses#v-justus-ut-palma-florebit
+antiphons#ad-magnif-ant-qui-vult
+
+digital st-peter-celestine
+digital s-petri-caelestini
+print s-petri-caelestini-2
+print st-peter-celestine-2
+pope-conf-iii-class-may-2
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit-2
+antiphons#ad-bened-ant-euge-serve-4
+headings#oratio
+[both]
+deus-qui-beatum-petrum-caelestinum
+et-fit-com-sanctae-prudentianae
+ant-date-ei-de-fructu
+responses#v-diffusa-est-gratia-in-2
+canticles#oremus
+exaudi-nos-deus-salutaris-noster-2
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-dum-esset-2
+common#oratio-deus-ut-supra
+@break
+st-bernardine-of-siena
+s-bernardini-senensis
+[both]
+[print]
+@break
+s-bernardini-senensis-2
+st-bernardine-of-siena-2
+[both]
+conf-iii-class-may-20
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit-2
+antiphons#ad-bened-ant-euge-serve-3
+headings#oratio
+[both]
+domine-jesu-qui-beato-bernardino
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir-2
+@break
+st-gregory-vii
+s-gregorii-vii
+[both]
+[print]
+@break
+s-gregorii-vii-2
+st-gregory-vii-2
+[both]
+pope-conf-iii-class-may-3
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit-2
+antiphons#ad-bened-ant-euge-serve-4
+headings#oratio
+[both]
+deus-in-te-sperantium-fortitudo
+et-fit-com-sancti-urbani
+antiphons#t-p-ant-filiae-jerusalem
+responses#v-pretiosa-in-conspectu-domini-2
+antiphons#extra-t-p-ant-qui
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+deus-qui-ecclesiam-tuam-in
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-dum-esset-2
+oratio-deus-in-ut-supra
+@break
+st-philip-neri
+s-philippi-nerii
+[both]
+[print]
+@break
+s-philippi-nerii-2
+st-philip-neri-2
+[both]
+conf-iii-class-may-26
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit-2
+antiphons#ad-bened-ant-euge-serve-3
+headings#oratio
+[both]
+deus-qui-beatum-philippum-confessorem
+et-fit-com-sancti-eleutherii
+antiphons#t-p-ant-filiae-jerusalem
+responses#v-pretiosa-in-conspectu-domini-2
+antiphons#extra-t-p-ant-qui
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+gregem-tuum-pastor-aeterne-placatus-8
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir-2
+common#oratio-deus-ut-supra
+@break
+venerable-bede
+s-bedae-venerabilis
+[both]
+[print]
+@break
+s-bedae-venerabilis-2
+venerable-bede-2
+[both]
+conf-eccl-doct-iii-class-6
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit-2
+antiphons#ad-bened-ant-euge-serve-3
+headings#oratio
+[both]
+deus-qui-ecclesiam-tuam-beati-3
+et-fit-com-sancti-joannis
+antiphons#t-p-ant-filiae-jerusalem
+responses#v-pretiosa-in-conspectu-domini-2
+antiphons#extra-t-p-ant-qui
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+gregem-tuum-pastor-aeterne-placatus-9
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-15
+common#oratio-deus-ut-supra
+
+digital st-augustine-of-canterbury
+digital headings#sancti-augustini
+print sancti-augustini
+print st-augustine-of-canterbury-2
+bp-conf-iii-class-may-3
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit-2
+antiphons#ad-bened-ant-euge-serve-4
+headings#oratio
+[both]
+deus-qui-anglorum-gentes-praedicatione
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-amavit-eum-3
+@break
+st-mary-magdalene-de-pazzi
+s-mariae-magdalenae-de-pazzis
+[both]
+[print]
+@break
+s-mariae-magdalenae-de-pazzis-2
+st-mary-magdalene-de-pazzi-2
+[both]
+virg-iii-class-may-29
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est-2
+antiphons#ad-bened-ant-date-ei-2
+headings#oratio
+[both]
+deus-virginitatis-amator-qui-beatam
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam-2
+@break
+saint-felix-i
+sancti-felicis-i
+[both]
+[print]
+@break
+sancti-felicis-i-2
+saint-felix-i-2
+[both]
+pope-mart-commem-may-30
+antiphons#t-p-ant-filiae-jerusalem
+responses#v-pretiosa-in-conspectu-domini-2
+antiphons#extra-t-p-ant-qui
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+gregem-tuum-pastor-aeterne-placatus-10
+
+digital bl-virgin-mary-queen
+digital b-mariae-virg-reginae
+[print]
+@image Saints/0908_nativity_of_bvm.png 100
+b-mariae-virg-reginae-2
+bl-virgin-mary-queen-2
+[both]
+ii-class-may-31
+common#omnia-de-commune-b-mariae
+headings#ad-laudes
+chapters#capit-ecclus-24-5-7
+collects/e#ego-ex-ore-altissimi-prodivi
+common#hymnus-o-gloriosa-virginum-p
+responses#v-maria-virgo-caelos-ascendit
+ad-bened-ant-regina-mundi
+headings#oratio
+collects/c#concede-nobis-quaesumus-domine-ut
+et-fit-com-s-petronillae
+ant-simile-est-regnum-caelorum
+responses#v-diffusa-est-gratia-in-2
+canticles#oremus
+exaudi-nos-deus-salutaris-noster-3
+
+common#ad-horas-minores-ant-et-2
+responses#ad-primam-in-resp-br
+headings#ad-tertiam
+chapters#capit-ecclus-24-5-7
+collects/e#ego-ex-ore-altissimi-prodivi
+parallel headings#extra-tempus-paschali
+r-br-salve-regina-misericordiae
+parallel headings#tempore-paschali
+r-br-salve-regina-misericordiae-2
+
+headings#ad-sextam
+capit-ecclus-24-9-11
+in-omni-terra-steti-et
+parallel headings#extra-tempus-paschali
+r-br-stabat-juxta-crucem
+parallel headings#tempore-paschali
+r-br-stabat-juxta-crucem-2
+
+headings#ad-nonam
+capit-ecclus-24-30-31
+qui-audit-me-non-confundetur
+parallel headings#extra-tempus-paschali
+r-br-beatam-me-dicent
+parallel headings#tempore-paschali
+r-br-beatam-me-dicent-2
+
+headings#ad-vesperas
+chapters#capit-ecclus-24-5-7
+collects/e#ego-ex-ore-altissimi-prodivi
+common#hymnus-ave-maris-stella-p
+responses#v-maria-virgo-caelos-ascendit
+ad-magnif-ant-beata-mater
+@rule
+common#ad-i-vesperas-sicubi-dicendae
+v-salve-regina-misericordiae-t
+@rule
+headings#oratio
+collects/c#concede-nobis-quaesumus-domine-ut
+common#complet-de-dominica-p-link
+
+@route 5PropS/06_June
+digital @break
+print @break
+print @image separator4.png 33
+
+festa-junii
+
+digital st-angela-merici
+digital s-angelae-mericiae
+print s-angelae-mericiae-2
+print st-angela-merici-2
+virg-iii-class-june-1
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est-2
+antiphons#ad-bened-ant-date-ei-2
+headings#oratio
+[both]
+deus-qui-novum-per-beatam
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam-2
+@break
+ss-marcellinus-peter-and-erasmus
+ss-marcellini-petri-atque-erasmi
+[both]
+[print]
+@break
+ss-marcellini-petri-atque-erasmi-2
+ss-marcellinus-peter-and-erasmus-2
+[both]
+mart-commem-june-2
+antiphons#t-p-ant-filiae-jerusalem
+responses#v-pretiosa-in-conspectu-domini-2
+antiphons#extra-t-p-ant-vestri
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+deus-qui-nos-annua-sanctorum-2
+
+digital st-francis-caracciolo
+digital s-francisci-caracciolo
+print s-francisci-caracciolo-2
+print st-francis-caracciolo-2
+conf-iii-class-june-4
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit-2
+antiphons#ad-bened-ant-euge-serve-3
+headings#oratio
+[both]
+deus-qui-nos-beatum-franciscum
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir-2
+@break
+headings#saint-boniface
+headings#sancti-bonifatii
+[both]
+[print]
+@break
+headings#sancti-bonifatii-2
+headings#saint-boniface-2
+[both]
+bp-mart-iii-class-june
+antiphons#ant-et-psalmi-de-feria-4
+[digital]
+headings#tempore-paschali
+responses#ad-laudes-v-pretiosa-in
+antiphons#ad-bened-ant-filiae-jerusalem
+headings#extra-tempus-paschali
+responses#ad-laudes-v-justus-ut
+antiphons#ad-bened-ant-qui-odit
+headings#oratio
+[both]
+deus-qui-multitudinem-populorum-beati
+[digital]
+headings#tempore-paschali
+responses#ad-vesperas-v-pretiosa-in
+antiphons#ad-magnif-ant-sancti-et
+headings#extra-tempus-paschali
+ad-vesperas-v-justus-ut
+antiphons#ad-magnif-ant-qui-vult
+@break
+saint-norbert
+sancti-norberti
+[both]
+[print]
+@break
+sancti-norberti-2
+saint-norbert-2
+[both]
+bp-conf-iii-class-june
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit-2
+antiphons#ad-bened-ant-euge-serve-4
+headings#oratio
+[both]
+deus-qui-beatum-norbertum-confessorem
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-amavit-eum-3
+@break
+ss-primus-and-felician
+ss-primi-et-feliciani
+[both]
+[print]
+@break
+ss-primi-et-feliciani-2
+ss-primus-and-felician-2
+[both]
+mart-commem-june-9
+antiphons#t-p-ant-filiae-jerusalem
+responses#v-pretiosa-in-conspectu-domini-2
+antiphons#extra-t-p-ant-vestri
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+fac-nos-quaesumus-domine-sanctorum
+
+digital st-margaret-queen-of-scotland
+digital s-margaritae-reginae-scotiae
+print s-margaritae-reginae-scotiae-2
+print st-margaret-queen-of-scotland-2
+widow-iii-class-june-10
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est-2
+antiphons#ad-bened-ant-date-ei-2
+headings#oratio
+[both]
+deus-qui-beatam-margaritam-reginam
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam-2
+@break
+saint-barnabas
+sancti-barnabae
+[both]
+[print]
+@break
+sancti-barnabae-2
+saint-barnabas-2
+[both]
+ap-iii-class-june-11
+ant-et-psalmi-de-feria
+[digital]
+headings#tempore-paschali
+responses#ad-laudes-v-pretiosa-in
+antiphons#ad-bened-ant-filiae-jerusalem
+headings#extra-tempus-paschali
+responses#ad-laudes-v-annuntiaverunt-opera
+antiphons#ad-bened-ant-vos-qui-2
+headings#oratio
+[both]
+deus-qui-nos-beati-barnabae
+[digital]
+headings#tempore-paschali
+responses#ad-vesperas-v-pretiosa-in
+antiphons#ad-magnif-ant-sancti-et
+headings#extra-tempus-paschali
+ad-vesperas-v-annuntiaverunt-opera
+antiphons#ad-magnif-ant-estote-fortes
+@break
+st-john-a-san-facundo
+s-joannis-a-s-facundo
+[both]
+[print]
+@break
+s-joannis-a-s-facundo-2
+st-john-a-san-facundo-2
+[both]
+conf-iii-class-june-12
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-auctor-pacis-et-amator
+et-fit-com-ss-basilidis
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+sanctorum-martyrum-tuorum-basilidis-cyrini
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+common#oratio-deus-ut-supra
+@break
+st-anthony-of-padua
+s-antonii-de-padua
+[both]
+[print]
+@break
+s-antonii-de-padua-2
+st-anthony-of-padua-2
+[both]
+conf-eccl-doct-iii-class-7
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+ecclesiam-tuam-deus-beati-antonii
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-16
+
+digital st-basil-the-great
+digital s-basilii-magni
+print s-basilii-magni-2
+print st-basil-the-great-2
+bp-conf-eccl-doct-iii-12
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+exaudi-quaesumus-domine-preces-nostras-2
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-17
+
+digital ss-vitus-modestius-and-crescentia
+digital ss-viti-modesti-atque-crescentiae
+print ss-viti-modesti-atque-crescentiae-2
+print ss-vitus-modestius-and-crescentia-2
+mart-commem-june-15
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+da-ecclesiae-tuae-quaesumus-domine
+
+digital st-gregory-barbarigo
+digital s-gregorii-barbadici
+print s-gregorii-barbadici-2
+print st-gregory-barbarigo-2
+bp-conf-iii-class-june-2
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+deus-qui-beatum-gregorium-confessorem
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-amavit-eum
+@break
+st-ephrem-the-syrian
+s-ephraem-syri
+[both]
+[print]
+@break
+s-ephraem-syri-2
+st-ephrem-the-syrian-2
+[both]
+deacon-conf-eccl-doct-iii
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-ecclesiam-tuam-beati-4
+et-fit-com-ss-marci
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+praesta-quaesumus-omnipotens-deus-ut-6
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-18
+common#oratio-deus-ut-supra
+
+digital st-juliana-falconieri
+digital s-julianae-de-falconeriis
+print s-julianae-de-falconeriis-2
+print st-juliana-falconieri-2
+virg-iii-class-june-19
+ant-et-psalmi-de-feria-2
+headings#ad-laudes
+responses#v-diffusa-est-gratia-in
+antiphons#ad-bened-ant-simile-est-2
+headings#oratio
+collects/d#deus-qui-beatam-julianam-virginem
+et-fit-com-ss-gervasii
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+deus-qui-nos-annua-sanctorum-3
+
+headings#ad-vesperas
+chapters#capit-ii-cor-10-17
+collects/f#fratres-qui-gloriatur-in-domino
+headings#hymnus
+caelestis-agni-nuptias
+sponsumque-suffixum-cruci
+quin-septiformi-vulnere
+hinc-morte-fessam-proxima
+aeterne-rerum-conditor
+print auct-lorenzini-1719
+responses#v-diffusa-est-gratia-in
+antiphons#ad-magnif-ant-veni-sponsa
+headings#oratio
+collects/d#deus-qui-beatam-julianam-virginem
+
+digital saint-silverius
+digital sancti-silverii
+print sancti-silverii-2
+print saint-silverius-2
+pope-mart-commem-june-20
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+gregem-tuum-pastor-aeterne-placatus-11
+
+digital st-aloysius-gonzaga
+digital s-aloisii-gonzagae
+print s-aloisii-gonzagae-2
+print st-aloysius-gonzaga-2
+conf-iii-class-june-21
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+caelestium-donorum-distributor-deus-qui
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+saint-paulinus
+sancti-paulini
+[both]
+[print]
+@break
+sancti-paulini-2
+saint-paulinus-2
+[both]
+bp-conf-iii-class-june-3
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+deus-qui-omnia-pro-te
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-amavit-eum
+@break
+the-vigil-of-st-john
+in-vigilia-s-joannis-baptistae
+[both]
+[print]
+@break
+in-vigilia-s-joannis-baptistae-2
+the-vigil-of-st-john-2
+[both]
+ii-class-june-23
+common#officium-de-feria-ut-in
+common#ad-laudes-alterum-psalmorum-schema
+praesta-quaesumus-omnipotens-deus-ut-7
+common#vesperae-de-sequenti-2
+
+print @image Saints/0624_john_the_baptist.png 100
+digital the-nativity-of-st-john
+digital in-nativitate-s-joannis-baptistae
+print in-nativitate-s-joannis-baptistae-2
+print the-nativity-of-st-john-2
+i-class-june-24
+headings#ad-i-vesperas
+ant-1-ipse-praeibit-ante
+common#psalmi-de-dominica-p-link-2
+ant-2-joannes-est-nomen
+chapters#capit-is-49-1
+collects/a#audite-insulae-et-attendite-populi
+headings#hymnus
+@anchor ut_queant_laxis_resonare_fibris
+ut-queant-laxis-resonare-fibris
+nuntius-celso-veniens-olympo
+ille-promissi-dubius-superni
+ventris-obstruso-recubans-cubili
+sit-decus-patri-genitaeque-proli-3
+print common#auct-paul-the-deacon
+v-fuit-homo-missus-a
+headings#oratio
+collects/d#deus-qui-praesentem-diem-honorabilem
+common#complet-de-dominica-p-link
+
+headings#ad-laudes
+ant-1-elisabeth-zachariae-magnum
+common#psalmi-cum-cantico-de-dominica
+ant-2-innuebant-patri-ejus
+chapters#capit-is-49-1
+collects/a#audite-insulae-et-attendite-populi
+headings#hymnus
+o-nimis-felix-meritique-celsi
+serta-ter-denis-alios-coronant
+nunc-potens-nostri-meritis-opimis
+ut-pius-mundi-sator-et
+laudibus-cives-celebrent-superni
+print common#auct-paul-the-deacon
+responses#v-iste-puer-magnus-coram
+ad-bened-ant-apertum-est
+headings#oratio
+collects/d#deus-qui-praesentem-diem-honorabilem
+
+common#ad-horas-minores-psalmi-de-2
+headings#ad-tertiam
+chapters#capit-is-49-1
+collects/a#audite-insulae-et-attendite-populi
+r-br-fuit-homo-missus
+
+headings#ad-sextam
+capit-is-49-5-6
+et-nunc-haec-dicit-dominus
+
+headings#ad-nonam
+capit-is-49-7
+reges-videbunt-et-consurgent-principes
+responses#v-iste-puer-magnus-coram
+
+headings#ad-ii-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-2
+chapters#capit-is-49-1
+collects/a#audite-insulae-et-attendite-populi
+hymnus-ut-queant-laxis-resonare
+responses#v-iste-puer-magnus-coram
+ad-magnif-ant-puer-qui
+headings#oratio
+collects/d#deus-qui-praesentem-diem-honorabilem
+common#complet-de-dominica-p-link
+
+digital saint-william
+digital sancti-gulielmi
+print sancti-gulielmi-2
+print saint-william-2
+abbot-iii-class-june-25
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-infirmitati-nostrae-ad
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+ss-john-and-paul
+ss-joannis-et-pauli
+[both]
+[print]
+@break
+ss-joannis-et-pauli-2
+ss-john-and-paul-2
+[both]
+mart-iii-class-june-26
+headings#ad-laudes
+ant-1-paulus-et-joannes
+common#psalmi-cum-cantico-de-dominica
+ant-2-paulus-et-joannes
+capit-justorum-animae-wis-3
+responses#v-exsultabunt-sancti-in-gloria
+ad-bened-ant-isti-sunt
+headings#oratio
+quaesumus-omnipotens-deus-ut-nos
+
+ad-horas-minores-ant-et-3
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-3
+common#capit-justorum-animae-wis-3
+responses#v-exsultabunt-sancti-in-gloria
+ad-magnif-ant-isti-sunt
+
+digital the-vigil-of-ss-peter
+digital in-vigilia-ss-petri-et
+print in-vigilia-ss-petri-et-2
+print the-vigil-of-ss-peter-2
+ap-ii-class-june-28
+common#officium-de-feria-ut-in
+common#ad-laudes-alterum-psalmorum-schema
+praesta-quaesumus-omnipotens-deus-ut-8
+common#vesperae-de-sequenti-2
+
+digital saints-peter-and-paul
+digital sanctorum-petri-et-pauli
+[print]
+@image Saints/0629_ss_peter_and_paul.png 100
+sanctorum-petri-et-pauli-2
+saints-peter-and-paul-2
+[both]
+ap-i-class-june-29
+headings#ad-i-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-2
+chapters#capit-acts-12-1-3
+collects/m#misit-herodes-rex-manus-ut
+hymnus-decora-lux-aeternitatis-auream
+responses#v-in-omnem-terram-exivit
+ad-magnif-ant-tu-es
+
+headings#ad-laudes
+ant-1-petrus-et-joannes
+common#psalmi-cum-cantico-de-dominica
+ant-2-argentum-et-aurum
+chapters#capit-acts-12-1-3
+collects/m#misit-herodes-rex-manus-ut
+headings#hymnus
+hymns/b#beate-pastor-petre-clemens-accipe
+egregie-doctor-paule-mores-instrue-2
+hymns/s#sit-trinitati-sempiterna-gloria
+print common#auct-elpis-wife-of-boethius
+responses#v-annuntiaverunt-opera-dei-r
+ad-bened-ant-quodcumque-ligaveris-2
+headings#oratio
+collects/d#deus-qui-hodiernam-diem-apostolorum
+
+common#ad-horas-minores-psalmi-de-2
+headings#ad-tertiam
+chapters#capit-acts-12-1-3
+collects/m#misit-herodes-rex-manus-ut
+responses#r-br-in-omnem-terram
+
+headings#ad-sextam
+capit-acts-12-5
+petrus-quidem-servabatur-in-carcere
+responses#r-br-constitues-eos-principes
+
+headings#ad-nonam
+capit-acts-12-11
+et-petrus-ad-se-reversus
+responses#r-br-nimis-honorati-sunt
+responses#v-annuntiaverunt-opera-dei-r
+
+headings#ad-ii-vesperas
+antiphonae-et-psalmi-ut-ad
+chapters#capit-acts-12-1-3
+collects/m#misit-herodes-rex-manus-ut
+headings#hymnus
+@anchor decora_lux_aeternitatis_auream
+decora-lux-aeternitatis-auream
+mundi-magister-atque-caeli-janitor
+o-roma-felix-quae-duorum
+sit-trinitati-sempiterna-gloria-2
+print auct-elpis-wife-of-boethius-2
+responses#v-annuntiaverunt-opera-dei-r
+ad-magnif-ant-hodie-simon
+headings#oratio
+collects/d#deus-qui-hodiernam-diem-apostolorum
+common#complet-de-dominica-p-link
+
+digital commem-of-st-paul
+digital in-commem-s-pauli
+print in-commem-s-pauli-2
+print commem-of-st-paul-2
+ap-iii-class-june-30
+headings#ad-laudes
+common#ant-1-ego-plantavi-apollo
+common#psalmi-cum-cantico-de-dominica
+common#ant-2-libenter-gloriabor-in
+chapters#capit-ii-tim-4-7
+collects/b#bonum-certamen-certavi-cursum-consummavi
+common#hymnus-exsultet-orbis-gaudiis-p
+responses#v-tu-es-vas-electionis
+antiphons#ad-bened-ant-vos-qui
+headings#oratio
+deus-qui-multitudinem-gentium-beati-2
+common#et-fit-com-s-petri
+collects/d#deus-qui-beato-petro-apostolo
+
+common#ad-horas-minores-ant-et-2
+headings#ad-tertiam
+chapters#capit-ii-tim-4-7
+collects/b#bonum-certamen-certavi-cursum-consummavi
+responses#r-br-in-omnem-terram
+
+headings#ad-sextam
+capit-ii-cor-12-7
+ne-magnitudo-revelationum-extollat-me
+responses#r-br-constitues-eos-principes
+
+headings#ad-nonam
+capit-i-cor-15-9
+ego-enim-sum-minimus-apostolorum
+responses#r-br-nimis-honorati-sunt
+responses#v-annuntiaverunt-opera-dei-r
+common#vesperae-de-sequenti-2
+
+@route 5PropS/07_July
+digital @break
+print @break
+print @image separator4.png 33
+
+festa-julii
+
+digital the-most-precious-blood-of
+digital pretiosissimi-sanguinis-d-n-j
+[print]
+@image Tempore/t10_sacred_heart.png 100
+pretiosissimi-sanguinis-d-n-j-2
+the-most-precious-blood-of-2
+[both]
+i-class-jul-1
+headings#ad-i-vesperas
+common#ant-1-quis-est-iste
+common#psalmi-de-dominica-p-link-2
+common#ant-2-ego-qui-loquor
+capit-fratres-christus-hebr-9
+v-redemisti-nos-domine-in
+
+headings#ad-laudes
+ant-1-hi-qui-amicti
+common#psalmi-cum-cantico-de-dominica
+ant-2-hi-sunt-qui
+chapters#capit-hebr-9-11-12
+collects/f#fratres-christus-assistens-pontifex-futurorum
+headings#hymnus
+salvete-christi-vulnera
+nitore-stellas-vincitis
+per-vos-patet-gratissimum
+quot-jesus-in-praetorio
+frontem-venustam-proh-dolor
+postquam-sed-ille-tradidit
+ut-plena-sit-redemptio
+venite-quotquot-criminum
+summi-ad-parentis-dexteram
+print common#auct-unk-16-18th-c
+responses#v-justificati-in-sanguine-christi
+ad-bened-ant-erit-sanguis
+headings#oratio
+omnipotens-sempiterne-deus-qui-unigenitum
+
+common#ad-horas-minores-psalmi-de-2
+ad-primam-in-resp-br
+
+headings#ad-tertiam
+chapters#capit-hebr-9-11-12
+collects/f#fratres-christus-assistens-pontifex-futurorum
+r-br-redemisti-nos-domine
+
+headings#ad-sextam
+chapters#capit-hebr-9-13-14
+si-sanguis-hircorum-et-taurorum
+
+headings#ad-nonam
+capit-hebr-9-19-20
+accipiens-moyses-sanguinem-vitulorum-et
+responses#v-justificati-in-sanguine-christi
+
+headings#ad-ii-vesperas
+common#ant-1-quis-est-iste
+common#psalmi-de-dominica-p-link-4
+common#ant-2-ego-qui-loquor
+@anchor ps0701Vlc
+chapters#capit-hebr-9-11-12
+collects/f#fratres-christus-assistens-pontifex-futurorum
+headings#hymnus
+@anchor festivis_resonent_compita_vocibus
+festivis-resonent-compita-vocibus
+quem-dura-moriens-christus-in
+humano-generi-pernicies-gravis
+clamorem-validum-summus-ab-aethere
+hoc-quicumque-stolam-sanguine-proluit
+a-recto-instabilis-tramite-postmodum
+nobis-propitius-sis-genitor-potens
+print common#auct-unk-16-18th-c
+v-te-ergo-quaesumus-tuis
+common#complet-de-dominica-p-link
+
+digital the-visitation-of-the-bl
+digital in-visitatione-b-mariae-virg
+print in-visitatione-b-mariae-virg-2
+print the-visitation-of-the-bl-2
+ii-class-jul-2
+common#omnia-de-commune-b-mariae
+headings#ad-laudes
+ant-1-exsurgens-maria-abiit
+common#psalmi-cum-cantico-de-dominica
+ant-2-intravit-maria-in
+common#capit-ab-initio-et-ante
+responses#v-benedicta-tu-in-mulieribus
+ad-bened-ant-cum-audisset
+headings#oratio
+famulis-tuis-quaesumus-domine-caelestis
+et-fit-com-ss-processi
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+deus-qui-nos-sanctorum-martyrum
+
+common#ad-horas-minores-ant-et-6
+responses#ad-primam-in-resp-br
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-b
+common#capit-ab-initio-et-ante-2
+responses#v-benedicta-tu-in-mulieribus
+ad-magnif-ant-beatam-me-2
+@rule
+common#ad-i-vespras-dicuntur-quoties
+ad-magnif-ant-beata-es
+@rule
+common#complet-de-dominica-p-link
+
+digital saint-irenaeus
+digital sancti-irenaei
+print sancti-irenaei-2
+print saint-irenaeus-2
+bp-mart-iii-class-jul
+antiphons#ant-et-psalmi-de-feria-4
+[digital]
+responses#ad-laudes-v-justus-ut
+antiphons#ad-bened-ant-qui-odit
+headings#oratio
+[both]
+deus-qui-beato-irenaeo-martyri
+[digital]
+responses#ad-vesperas-v-justus-ut
+antiphons#ad-magnif-ant-qui-vult
+@break
+st-anthony-mary-zaccaria
+s-antonii-mariae-zaccaria
+[both]
+[print]
+@break
+s-antonii-mariae-zaccaria-2
+st-anthony-mary-zaccaria-2
+[both]
+conf-iii-class-jul-5
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+fac-nos-domine-deus-supereminentem
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+ss-cyril-and-methodius
+ss-cyrilli-et-methodii
+[both]
+[print]
+@break
+ss-cyrilli-et-methodii-2
+ss-cyril-and-methodius-2
+[both]
+bp-conf-iii-class-jul
+antiphons#ant-et-psalmi-de-feria-6
+headings#ad-laudes
+@anchor 0707lc
+chapters#capit-ecclus-44-16-17
+collects/e#ecce-sacerdos-magnus-qui-in
+headings#hymnus
+lux-o-decora-patriae
+quos-roma-plaudens-excipit
+terras-ad-usque-barbaras
+noxis-soluta-pectora
+et-nunc-serena-caelitum
+errore-mersos-unicum
+tu-nos-beata-trinitas-2
+print common#auct-pope-leo-xiii
+v-sapientiam-sanctorum-narrent-populi
+headings#oratio
+omnipotens-sempiterne-deus-qui-slavoniae
+
+ad-horas-minores-ut-in
+
+headings#ad-vesperas
+chapters#capit-ecclus-44-16-17
+collects/e#ecce-sacerdos-magnus-qui-in
+headings#hymnus
+sedibus-caeli-nitidis-receptos
+hos-amor-fratres-sociavit-unus
+luce-quae-templis-superis-renidet
+debitam-cincti-meritis-coronam
+quaeque-vos-clamat-generosa-tellus
+gentis-humanae-sator-et-redemptor
+print common#auct-pope-leo-xiii
+responses#v-sacerdotes-tui-induantur-justitiam
+ad-magnif-ant-isti-sunt-2
+
+digital headings#saint-elizabeth
+digital headings#sanctae-elisabeth
+print headings#sanctae-elisabeth-2
+print headings#saint-elizabeth-2
+queen-widow-iii-class-jul
+antiphons#ant-et-psalmi-de-feria-6
+headings#ad-laudes
+@anchor 0708L
+chapters#capit-prov-31-10-11
+collects/m#mulierem-fortem-quis-inveniet-procul
+headings#hymnus
+opes-decusque-regium-reliqueras
+praei-viamque-dux-salutis-indica
+beata-caritas-in-arce-siderum
+print common#auct-pope-urban-viii
+v-meritis-et-precibus-beatae
+headings#oratio
+clementissime-deus-qui-beatam-elisabeth
+
+common#ad-horas-minores-ut-in-2
+headings#ad-vesperas
+chapters#capit-prov-31-10-11
+collects/m#mulierem-fortem-quis-inveniet-procul
+headings#hymnus
+domare-cordis-impetus-elisabeth
+en-fulgidis-recepta-caeli-sedibus
+nunc-regnat-inter-caelites-beatior
+patri-potestas-filioque-gloria
+print common#auct-pope-urban-viii
+v-ora-pro-nobis-beata
+
+digital seven-brothers-mart-with-ss
+digital ss-septem-fratrum-mart-ac
+print ss-septem-fratrum-mart-ac-2
+print seven-brothers-mart-with-ss-2
+iii-class-jul-10
+antiphons#ant-et-psalmi-de-feria-5
+[digital]
+responses#ad-laudes-v-exsultabunt-sancti
+antiphons#ad-bened-ant-vestri-capilli
+headings#oratio
+[both]
+praesta-quaesumus-omnipotens-deus-ut-9
+[digital]
+responses#ad-vesperas-v-exsultabunt-ut
+antiphons#ad-magnif-ant-gaudent-in
+@break
+saint-pius-i
+sancti-pii-i
+[both]
+[print]
+@break
+sancti-pii-i-2
+saint-pius-i-2
+[both]
+pope-mart-commem-jul-11
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+gregem-tuum-pastor-aeterne-placatus-12
+
+digital st-john-gualbert
+digital s-joannis-gualberti
+print s-joannis-gualberti-2
+print st-john-gualbert-2
+abbot-iii-class-jul-12
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+intercessio-nos-quaesumus-domine-beati-6
+et-fit-com-ss-naboris
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+praesta-quaesumus-domine-ut-sicut
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+oratio-intercessio-ut-supra
+@break
+saint-bonaventure
+sancti-bonaventurae
+[both]
+[print]
+@break
+sancti-bonaventurae-2
+saint-bonaventure-2
+[both]
+bp-conf-eccl-doct-iii-13
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+deus-qui-populo-tuo-aeternae-6
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-19
+
+digital saint-henry
+digital sancti-henrici
+print sancti-henrici-2
+print saint-henry-2
+emperor-conf-iii-class-jul
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-hodierna-die-beatum
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+our-lady-of-mount-carmel
+b-mariae-virg-de-monte
+[both]
+[print]
+@break
+b-mariae-virg-de-monte-2
+our-lady-of-mount-carmel-2
+[both]
+commem-jul-16
+ant-caput-tuum-ut-carmelus
+responses#v-diffusa-est-gratia-in
+canticles#oremus
+deus-qui-beatissimae-semper-virginis
+si-commemoratio-b-mariae-virg
+
+digital saint-alexius
+digital sancti-alexii
+print sancti-alexii-2
+print saint-alexius-2
+conf-commem-jul-17
+antiphons#ant-euge-serve-bone-et-2
+responses#v-justum-deduxit-dominus-per
+canticles#oremus
+deus-qui-nos-beati-alexii
+
+digital st-camillus-of-lellis
+digital s-camilli-de-lellis
+print s-camilli-de-lellis-2
+print st-camillus-of-lellis-2
+conf-iii-class-jul-18
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-sanctum-camillum-ad
+et-fit-com-ss-symphorosae
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+deus-qui-nos-concedis-sanctorum
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+oratio-deus-qui-sanctum-ut
+@break
+st-vincent-de-paul
+s-vincentii-a-paulo
+[both]
+[print]
+@break
+s-vincentii-a-paulo-2
+st-vincent-de-paul-2
+[both]
+conf-iii-class-jul-19
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-ad-evangelizandum-pauperibus
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+st-jerome-aemilian
+s-hieronymi-aemiliani
+[both]
+[print]
+@break
+s-hieronymi-aemiliani-2
+st-jerome-aemilian-2
+[both]
+conf-iii-class-jul-20
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-misericordiarum-pater-per-merita
+et-fit-com-s-margaritae
+antiphons#ant-date-ei-de-fructu
+responses#v-diffusa-est-gratia-in
+canticles#oremus
+indulgentiam-nobis-quaesumus-domine-beata-3
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+common#oratio-deus-ut-supra
+@break
+st-laurence-of-brindisi
+s-laurentii-de-brundusio
+[both]
+[print]
+@break
+s-laurentii-de-brundusio-2
+st-laurence-of-brindisi-2
+[both]
+conf-eccl-doct-iii-class-8
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-ad-ardua-quaeque
+et-fit-com-sanctae-praxedis
+antiphons#ant-date-ei-de-fructu
+responses#v-diffusa-est-gratia-in
+canticles#oremus
+exaudi-nos-deus-salutaris-noster-4
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-20
+common#oratio-deus-ut-supra
+
+digital st-mary-magdalene
+digital s-mariae-magdalenae
+print s-mariae-magdalenae-2
+print st-mary-magdalene-2
+penitent-iii-class-jul-22
+antiphons#ant-et-psalmi-de-feria-6
+headings#ad-laudes
+chapters#capit-prov-31-10-11
+collects/m#mulierem-fortem-quis-inveniet-procul
+headings#hymnus
+summi-parentis-unice
+amissa-drachma-regio
+jesu-medela-vulnerum
+dei-parens-piissima
+uni-deo-sit-gloria
+print auct-st-odo-of-cluny
+responses#v-elegit-eam-deus-et
+ad-bened-ant-maria-unxit
+headings#oratio
+beatae-mariae-magdalenae-quaesumus-domine
+common#ad-horas-minores-ut-in-2
+
+headings#ad-vesperas
+chapters#capit-prov-31-10-11
+collects/m#mulierem-fortem-quis-inveniet-procul
+headings#hymnus
+pater-superni-luminis
+amore-currit-saucia
+astare-non-timet-cruci
+o-vera-christe-caritas
+patri-simulque-filio
+print common#auct-card-r-bellarmine
+responses#v-elegit-eam-deus-et
+ad-magnif-ant-mulier-quae
+
+digital saint-apollinaris
+digital sancti-apollinaris
+print sancti-apollinaris-2
+print saint-apollinaris-2
+bp-mart-iii-class-jul-2
+antiphons#ant-et-psalmi-de-feria-4
+[digital]
+responses#ad-laudes-v-justus-ut
+antiphons#ad-bened-ant-qui-odit
+headings#oratio
+[both]
+deus-fidelium-remunerator-animarum-qui
+et-fit-com-sancti-liborii
+antiphons#ant-euge-serve-bone-et
+responses#v-justum-deduxit-dominus-per
+canticles#oremus
+da-quaesumus-omnipotens-deus-ut-5
+[digital]
+responses#ad-vesperas-v-justus-ut
+antiphons#ad-magnif-ant-qui-vult
+common#oratio-deus-ut-supra
+@break
+saint-christina
+sanctae-christinae
+[both]
+[print]
+@break
+sanctae-christinae-2
+saint-christina-2
+[both]
+virg-mart-commem-jul-24
+antiphons#ant-date-ei-de-fructu
+responses#v-diffusa-est-gratia-in
+canticles#oremus
+indulgentiam-nobis-quaesumus-domine-beata-4
+
+digital saint-james
+digital sancti-jacobi
+print sancti-jacobi-2
+print saint-james-2
+ap-ii-class-jul-25
+common#omnia-de-commune-apostolorum-p
+[digital]
+responses#ad-laudes-v-annuntiaverunt-opera
+antiphons#ad-bened-ant-vos-qui-2
+headings#oratio
+[both]
+esto-domine-plebi-tuae-sanctificator
+et-fit-com-sancti-christophori
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+praesta-quaesumus-omnipotens-deus-ut-10
+[digital]
+responses#ad-vesperas-v-annuntiaverunt-ut
+antiphons#ad-magnif-ant-estote-fortes
+oratio-esto-ut-supra
+common#complet-de-dominica-p-link
+@break
+saint-anne-mother-of-the
+sanctae-annae-matris-b-mariae
+[both]
+[print]
+common#complet-de-dominica-p-link
+@break
+sanctae-annae-matris-b-mariae-2
+saint-anne-mother-of-the-2
+[both]
+ii-class-jul-26
+omnia-de-commune-non-virginum
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-date-ei
+headings#oratio
+[both]
+deus-qui-beatae-annae-gratiam
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam
+common#complet-de-dominica-p-link
+@break
+saint-pantaleon
+sancti-pantaleonis
+[both]
+[print]
+common#complet-de-dominica-p-link
+@break
+sancti-pantaleonis-2
+saint-pantaleon-2
+[both]
+mart-commem-jul-27
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+praesta-quaesumus-omnipotens-deus-ut-11
+
+digital ss-nazarius-and-chelsus-mart
+digital ss-nazarii-et-celsi-mart
+print ss-nazarii-et-celsi-mart-2
+print ss-nazarius-and-chelsus-mart-2
+iii-class-jul-28
+antiphons#ant-et-psalmi-de-feria-5
+[digital]
+responses#ad-laudes-v-exsultabunt-sancti
+antiphons#ad-bened-ant-vestri-capilli
+headings#oratio
+[both]
+sanctorum-tuorum-nos-domine-nazarii
+[digital]
+responses#ad-vesperas-v-exsultabunt-ut
+antiphons#ad-magnif-ant-gaudent-in
+@break
+saint-martha
+sanctae-marthae
+[both]
+[print]
+@break
+sanctae-marthae-2
+saint-martha-2
+[both]
+virg-iii-class-jul-29
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-date-ei
+headings#oratio
+[both]
+exaudi-nos-deus-salutaris-noster-5
+et-fit-com-ss-felicis
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+praesta-quaesumus-domine-ut-sicut-2
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam
+oratio-exaudi-ut-supra
+@break
+ss-abdon-and-sennen
+ss-abdon-et-sennen
+[both]
+[print]
+@break
+ss-abdon-et-sennen-2
+ss-abdon-and-sennen-2
+[both]
+mart-commem-jul-30
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+deus-qui-sanctis-tuis-abdon
+
+digital saint-ignatius-loyola
+digital headings#sancti-ignatii
+print sancti-ignatii-2
+print saint-ignatius-loyola-2
+conf-iii-class-jul-31
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-ad-majorem-tui
+digital responses#ad-vesperas-v-justum-ut
+digital antiphons#ad-magnif-ant-hic-vir
+
+@route 5PropS/08_August
+digital @break
+print @break
+print @image separator4.png 33
+
+festa-augusti
+
+digital holy-machabees
+digital ss-machabaeorum
+print ss-machabaeorum-2
+print holy-machabees-2
+mart-commem-aug-1
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+fraterna-nos-domine-martyrum-tuorum
+
+digital st-alphonsus-mary-de-liguori
+digital s-alfonsi-mariae-de-ligorio
+print s-alfonsi-mariae-de-ligorio-2
+print st-alphonsus-mary-de-liguori-2
+bp-conf-eccl-doct-iii-14
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+deus-qui-per-beatum-alfonsum
+et-fit-com-sancti-stephani
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+gregem-tuum-pastor-aeterne-placatus-13
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-21
+common#oratio-deus-ut-supra
+
+digital saint-dominic
+digital sancti-dominici
+print sancti-dominici-2
+print saint-dominic-2
+conf-iii-class-aug-4
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-ecclesiam-tuam-beati-5
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+the-dedication-of-st-mary
+in-dedicatione-s-mariae-ad
+[both]
+[print]
+@break
+in-dedicatione-s-mariae-ad-2
+the-dedication-of-st-mary-2
+[both]
+iii-class-aug-5
+antiphons#ant-et-psalmi-de-feria-8
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-beata-es
+headings#oratio
+[both]
+collects/c#concede-nos-famulos-tuos-quaesumus
+[digital]
+responses#ad-vesperas-v-dignare-me
+antiphons#ad-magnif-ant-beatam-me
+@break
+the-transfiguration-of-our-lord
+in-transfiguratione-d-n-j
+[both]
+[print]
+@break
+@image Saints/0806_transfiguration.png 100
+in-transfiguratione-d-n-j-2
+the-transfiguration-of-our-lord-2
+[both]
+ii-class-aug-6
+headings#ad-i-vesperas
+common#quando-festum-occurrit-in-dominica
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-2
+capit-salvatorem-exspectamus-phil-3
+responses#v-gloriosus-apparuisti-in-conspectu
+ad-magnif-ant-christus-jesus
+
+headings#ad-laudes
+ant-1-assumpsit-jesus-petrum
+common#psalmi-cum-cantico-de-dominica
+ant-2-resplenduit-facies-ejus
+chapters#capit-phil-3-20-21
+collects/s#salvatorem-exspectamus-dominum-nostrum-jesum
+headings#hymnus
+lux-alma-jesu-mentium
+quam-laetus-est-quem-visitas
+splendor-paternae-gloriae
+hymns/j#jesu-tibi-sit-gloria
+print common#auct-st-bernard
+v-corona-aurea-super-caput
+headings#oratio
+deus-qui-fidei-sacramenta-in
+et-fit-com-ss-xysti
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+deus-qui-nos-concedis-sanctorum-2
+
+common#ad-horas-minores-ant-et-2
+ad-primam-in-resp-br-2
+headings#ad-tertiam
+chapters#capit-phil-3-20-21
+collects/s#salvatorem-exspectamus-dominum-nostrum-jesum
+r-br-gloriosus-apparuisti-in
+
+headings#ad-sextam
+capit-ii-cor-3-18
+nos-omnes-revelata-facie-gloriam
+
+headings#ad-nonam
+capit-apoc-21-10-11
+sustulit-me-in-spiritu-in
+
+headings#ad-ii-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-2
+@anchor ps0806Vlc
+chapters#capit-phil-3-20-21
+collects/s#salvatorem-exspectamus-dominum-nostrum-jesum
+headings#hymnus
+quicumque-christum-quaeritis
+illustre-quiddam-cernimus
+hic-ille-rex-est-gentium
+hunc-et-prophetis-testibus
+hymns/j#jesu-tibi-sit-gloria
+print common#auct-prudentius
+responses#v-gloriosus-apparuisti-in-conspectu
+ad-magnif-ant-et-audientes
+common#complet-de-dominica-p-link
+
+digital saint-cajetan
+digital sancti-cajetani
+print sancti-cajetani-2
+print saint-cajetan-2
+conf-iii-class-aug-7
+antiphons#ant-et-psalmi-de-feria-2
+responses#ad-laudes-v-justum-deduxit
+ad-bened-ant-nolite-solliciti
+headings#oratio
+deus-qui-beato-cajetano-confessori
+et-fit-com-sancti-donati
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+deus-tuorum-gloria-sacerdotum-praesta
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-quaerite-primum
+oratio-deus-qui-ut-supra
+
+digital st-john-mary-vianney
+digital s-joannis-mariae-vianney
+print s-joannis-mariae-vianney-2
+print st-john-mary-vianney-2
+conf-iii-class-aug-8
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+omnipotens-et-misericors-deus-qui
+et-fit-com-ss-cyriaci
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+deus-qui-nos-annua-sanctorum-4
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+common#oratio-omnipotens-ut-supra
+@break
+the-vigil-of-st-laurence
+in-vigilia-s-laurentii
+[both]
+[print]
+@break
+in-vigilia-s-laurentii-2
+the-vigil-of-st-laurence-2
+[both]
+mart-iii-class-aug-9
+common#officium-de-feria-ut-in
+common#ad-laudes-alterum-psalmorum-schema
+adesto-domine-supplicationibus-nostris-et
+et-fit-com-sancti-romani
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+praesta-quaesumus-omnipotens-deus-ut-12
+
+digital saint-laurence
+digital sancti-laurentii
+print sancti-laurentii-2
+print saint-laurence-2
+mart-ii-class-aug-10
+headings#ad-laudes
+ant-1-laurentius-ingressus-est
+common#psalmi-cum-cantico-de-dominica
+ant-2-laurentius-bonum-opus
+chapters#capit-ii-cor-9-6
+collects/f#fratres-qui-parce-seminat-parce
+common#hymnus-invicte-martyr-unicum-p
+v-dispersit-dedit-pauperibus-r
+headings#oratio
+da-nobis-quaesumus-omnipotens-deus-2
+
+common#ad-horas-minores-ant-et-2
+headings#ad-tertiam
+chapters#capit-ii-cor-9-6
+collects/f#fratres-qui-parce-seminat-parce
+responses#r-br-gloria-et-honore
+
+headings#ad-sextam
+capit-ii-cor-9-7
+unusquisque-prout-destinavit-in-corde
+responses#r-br-posuisti-domine-super
+
+headings#ad-nonam
+capit-ii-cor-9-8
+potens-est-autem-deus-omnem
+responses#r-br-magna-est-gloria
+responses#v-justus-ut-palma-florebit
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-3
+chapters#capit-ii-cor-9-6
+collects/f#fratres-qui-parce-seminat-parce
+common#hymnus-deus-tuorum-militum-p
+v-levita-laurentius-bonum-opus
+@rule
+common#ad-i-vesperas-sicubi-dicendae
+responses#v-gloria-et-honore-coronasti
+ad-magnif-ant-levita-laurentius
+@rule
+common#complet-de-dominica-p-link
+
+digital ss-tiburtius-and-susanna-virg
+digital ss-tiburtii-et-susannae-virg
+print ss-tiburtii-et-susannae-virg-2
+print ss-tiburtius-and-susanna-virg-2
+mart-commem-aug-11
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+sanctorum-martyrum-tuorum-tiburtii-et
+
+digital saint-clare
+digital sanctae-clarae
+print sanctae-clarae-2
+print saint-clare-2
+virg-iii-class-aug-12
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-date-ei
+headings#oratio
+[both]
+exaudi-nos-deus-salutaris-noster-6
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam
+@break
+ss-hyppolite-and-cassian
+ss-hyppolyti-et-cassiani
+[both]
+[print]
+@break
+ss-hyppolyti-et-cassiani-2
+ss-hyppolite-and-cassian-2
+[both]
+mart-commem-aug-13
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+da-quaesumus-omnipotens-deus-ut-6
+
+digital the-vigil-of-the-assumption
+digital in-vigilia-assumptionis-b-mariae
+print in-vigilia-assumptionis-b-mariae-2
+print the-vigil-of-the-assumption-2
+ii-class-aug-14
+officium-de-feria-ut-in
+common#ad-laudes-alterum-psalmorum-schema
+deus-qui-virginalem-aulam-beatae
+et-fit-com-sancti-eusebii
+antiphons#ant-euge-serve-bone-et-2
+responses#v-justum-deduxit-dominus-per
+canticles#oremus
+deus-qui-nos-beati-eusebii-2
+common#vesperae-de-sequenti-2
+
+digital the-assumption-of-the-bl
+digital in-assumptione-b-mariae-virg
+[print]
+@image Saints/0815_assumption_bvm.png 100
+in-assumptione-b-mariae-virg-2
+the-assumption-of-the-bl-2
+[both]
+i-class-aug-15
+headings#ad-i-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-b
+chapters#capit-judith-13-22-23
+collects/b#benedixit-te-dominus-in-virtute
+headings#hymnus
+o-prima-virgo-prodita
+tu-perpes-hostis-femina
+tu-ventre-vitam-concipis
+merces-piaclo-debita
+tanta-coruscans-gloria
+ad-nos-triumphans-exsules
+jesu-tibi-sit-gloria-2
+print common#auct-v-genovesi-sj-1950
+responses#v-exaltata-est-sancta-dei
+ad-magnif-ant-virgo-prudentissima
+common#complet-de-dominica-p-link
+
+headings#ad-laudes
+common#ant-1-assumpta-est-maria
+common#psalmi-cum-cantico-de-dominica
+common#ant-2-maria-virgo-assumpta
+common#ant-3-in-odorem-unguentorum
+common#ant-4-benedicta-filia-tu
+common#ant-5-pulchra-es-et
+chapters#capit-judith-13-22-23
+collects/b#benedixit-te-dominus-in-virtute
+headings#hymnus
+solis-o-virgo-radiis-amicta
+mortis-inferni-domitrixque-noxae
+damna-sed-perstat-soboli-minari
+asseclas-diae-fidei-tuere
+sontibus-mitis-veniam-precare
+laus-sit-excelsae-triadi-perennis
+print common#auct-v-genovesi-sj-1950
+responses#v-exaltata-est-sancta-dei
+ad-bened-ant-quae-est
+headings#oratio
+collects/o#omnipotens-sempiterne-deus-qui-immaculatam
+
+common#ad-horas-minores-psalmi-de-2
+responses#ad-primam-in-resp-br
+
+headings#ad-tertiam
+chapters#capit-judith-13-22-23
+collects/b#benedixit-te-dominus-in-virtute
+r-br-exaltata-est-sancta
+
+headings#ad-sextam
+capit-judith-13-24-25
+benedictus-dominus-quia-hodie-nomen
+
+headings#ad-nonam
+capit-judith-15-10
+tu-gloria-jerusalem-tu-laetitia
+responses#v-dignare-me-laudare-te
+
+headings#ad-ii-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-b
+chapters#capit-judith-13-22-23
+collects/b#benedixit-te-dominus-in-virtute
+common#hymnus-ave-maris-stella-p
+responses#v-exaltata-est-sancta-dei
+ad-magnif-ant-hodie-maria
+headings#oratio
+collects/o#omnipotens-sempiterne-deus-qui-immaculatam
+common#complet-de-dominica-p-link
+
+digital st-joachim-father-of-the
+digital s-joachim-patris-b-mariae
+print s-joachim-patris-b-mariae-2
+print st-joachim-father-of-the-2
+conf-ii-class-aug-16
+omnia-de-commune-confessoris-non
+ad-laudes-v-potens-in
+headings#oratio
+deus-qui-prae-omnibus-sanctis
+common#complet-de-dominica-p-link
+
+digital saint-hyacinth
+digital sancti-hyacinthi
+print sancti-hyacinthi-2
+print saint-hyacinth-2
+conf-iii-class-aug-17
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-nos-beati-hyacinthi
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+saint-agapitus
+sancti-agapiti
+[both]
+[print]
+@break
+sancti-agapiti-2
+saint-agapitus-2
+[both]
+mart-commem-aug-18
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+laetetur-ecclesia-tua-deus-beati
+
+digital st-john-eudes
+digital s-joannis-eudes
+print s-joannis-eudes-2
+print st-john-eudes-2
+conf-iii-class-aug-19
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-beatum-joannem-confessorem
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+saint-bernard
+sancti-bernardi
+[both]
+[print]
+@break
+sancti-bernardi-2
+saint-bernard-2
+[both]
+abbot-eccl-doct-iii-class
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-populo-tuo-aeternae-7
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-22
+
+digital st-jane-frances-fremiot-de
+digital s-joannae-franciscae-fremiot-de
+print s-joannae-franciscae-fremiot-de-2
+print st-jane-frances-fremiot-de-2
+widow-iii-class-aug-21
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-date-ei
+headings#oratio
+[both]
+omnipotens-et-misericors-deus-qui-2
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam
+@break
+immaculate-heart-of-the-bl
+immaculati-cordis-b-mariae-virg
+[both]
+[print]
+@break
+immaculati-cordis-b-mariae-virg-2
+immaculate-heart-of-the-bl-2
+[both]
+ii-class-aug-22
+common#omnia-de-commune-b-mariae
+responses#ad-laudes-v-diffusa-est
+ad-bened-ant-o-beata
+headings#oratio
+omnipotens-sempiterne-deus-qui-in
+et-fit-com-ss-timothei
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+auxilium-tuum-nobis-domine-quaesumus-2
+responses#ad-vesperas-v-dignare-me
+ad-magnif-ant-exsultavit-cor
+common#oratio-omnipotens-ut-supra
+common#complet-de-dominica-p-link
+
+digital st-philip-benizi
+digital s-philippi-benitii
+print s-philippi-benitii-2
+print st-philip-benizi-2
+conf-iii-class-aug-23
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-per-beatum-philippum
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+saint-bartholomew
+sancti-bartholomaei
+[both]
+[print]
+@break
+sancti-bartholomaei-2
+saint-bartholomew-2
+[both]
+ap-ii-class-aug-24
+common#omnia-de-commune-apostolorum-p
+[digital]
+responses#ad-laudes-v-annuntiaverunt-opera
+antiphons#ad-bened-ant-vos-qui-2
+headings#oratio
+[both]
+omnipotens-sempiterne-deus-qui-hujus
+[digital]
+responses#ad-vesperas-v-annuntiaverunt-ut
+antiphons#ad-magnif-ant-estote-fortes
+common#complet-de-dominica-p-link
+@break
+saint-louis
+sancti-ludovici
+[both]
+[print]
+common#complet-de-dominica-p-link
+@break
+sancti-ludovici-2
+saint-louis-2
+[both]
+king-conf-iii-class-aug
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-beatum-ludovicum-confessorem
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+saint-zephrynus
+sancti-zephyrini
+[both]
+[print]
+@break
+sancti-zephyrini-2
+saint-zephrynus-2
+[both]
+pope-mart-commem-aug-26
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+gregem-tuum-pastor-aeterne-placatus-14
+
+digital st-joseph-calasanza
+digital s-josephi-calasanctii
+print s-josephi-calasanctii-2
+print st-joseph-calasanza-2
+conf-iii-class-aug-27
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-per-sanctum-josephum
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+saint-augustine
+headings#sancti-augustini
+[both]
+[print]
+@break
+sancti-augustini-2
+saint-augustine-2
+[both]
+bp-conf-eccl-doct-iii-15
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+adesto-supplicationibus-nostris-omnipotens-deus
+et-fit-com-s-hermetis
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+deus-qui-beatum-hermetem-martyrem
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-23
+oratio-adesto-ut-supra
+
+digital the-beheading-of-st-john
+digital in-decollatione-s-joannis-baptistae
+print in-decollatione-s-joannis-baptistae-2
+print the-beheading-of-st-john-2
+iii-class-aug-29
+headings#ad-laudes
+ant-1-herodes-enim-tenuit
+common#psalmi-cum-cantico-de-dominica
+ant-2-domine-mi-rex
+common#capit-beatus-vir-qui-james
+responses#v-justus-ut-palma-florebit
+ad-bened-ant-misso-herodes
+headings#oratio
+sancti-joannis-baptistae-praecursoris-et
+et-fit-com-s-sabinae
+antiphons#ant-date-ei-de-fructu
+responses#v-diffusa-est-gratia-in
+canticles#oremus
+deus-qui-inter-cetera-potentiae-5
+
+common#ad-horas-minores-ant-et-7
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-3
+common#capit-beatus-vir-qui-james-2
+responses#v-justus-ut-palma-florebit
+ad-magnif-ant-misit-rex
+common#complet-de-feria
+
+digital st-rose-of-lima
+digital s-rosae-limanae
+print s-rosae-limanae-2
+print st-rose-of-lima-2
+virg-iii-class-aug-30
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-date-ei
+headings#oratio
+[both]
+bonorum-omnium-largitor-omnipotens-deus
+et-fit-com-ss-felicis-2
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+majestatem-tuam-domine-supplices-exoramus
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam
+oratio-bonorum-ut-supra
+@break
+st-raymond-nonnatus
+s-raymundi-nonnati
+[both]
+[print]
+@break
+s-raymundi-nonnati-2
+st-raymond-nonnatus-2
+[both]
+conf-iii-class-aug-31
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-in-liberandis-fidelibus
+digital responses#ad-vesperas-v-justum-ut
+digital antiphons#ad-magnif-ant-hic-vir
+
+@route 5PropS/09_September
+digital @break
+print @break
+print @image separator4.png 33
+
+festa-septembris
+
+digital saint-giles
+digital sancti-aegidii
+print sancti-aegidii-2
+print saint-giles-2
+abbot-commem-sept-1
+antiphons#ant-euge-serve-bone-et-2
+responses#v-justum-deduxit-dominus-per
+canticles#oremus
+intercessio-nos-quaesumus-domine-beati-7
+et-fit-com-ss-duodecim
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+fraterna-nos-domine-martyrum-tuorum-2
+
+digital saint-stephen
+digital sancti-stephani
+print sancti-stephani-2
+print saint-stephen-2
+king-conf-iii-class-sept
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+concede-quaesumus-ecclesiae-tuae-omnipotens
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+saint-pius-x
+sancti-pii-x
+[both]
+[print]
+@break
+sancti-pii-x-2
+saint-pius-x-2
+[both]
+pope-conf-iii-class-sept
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+deus-qui-ad-tuendam-catholicam-2
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-dum-esset
+@break
+st-lawrence-jusinian
+s-laurentii-justiniani
+[both]
+[print]
+@break
+s-laurentii-justiniani-2
+st-lawrence-jusinian-2
+[both]
+bp-conf-iii-class-sept
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+da-quaesumus-omnipotens-deus-ut-7
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-amavit-eum
+@break
+nativity-of-the-b-v
+in-nativitate-b-mariae-virg
+[both]
+[print]
+@break
+@image Saints/0908_nativity_of_bvm.png 100
+in-nativitate-b-mariae-virg-2
+nativity-of-the-b-v-2
+[both]
+ii-class-sept-8
+headings#ad-laudes
+ant-1-nativitas-gloriosae-virginis
+common#psalmi-cum-cantico-de-dominica
+ant-2-nativitas-est-hodie
+common#capit-ab-initio-et-ante
+responses#v-nativitas-est-hodie-sanctae
+ad-bened-ant-nativitatem-hodiernam
+headings#oratio
+famulis-tuis-quaesumus-domine-caelestis-2
+et-fit-com-s-hadriani
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+praesta-quaesumus-omnipotens-deus-ut-13
+
+common#ad-horas-minores-ant-et-6
+responses#ad-primam-in-resp-br
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-b
+common#capit-ab-initio-et-ante-2
+responses#v-nativitas-est-hodie-sanctae
+ad-magnif-ant-nativitas-tua
+@rule
+common#ad-i-vesperas-sicubi-dicendae
+ad-magnif-ant-gloriosae-virginis
+@rule
+common#complet-de-dominica-p-link
+
+digital saint-gorgonius
+digital sancti-gorgonii
+print sancti-gorgonii-2
+print saint-gorgonius-2
+mart-commem-sept-9
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+sanctus-tuus-domine-gorgonius-sua
+
+digital st-nicholas-of-tolentine
+digital s-nicolai-de-tolentino
+print s-nicolai-de-tolentino-2
+print st-nicholas-of-tolentine-2
+conf-iii-class-sept-10
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+adesto-domine-supplicationibus-nostris-quas
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+ss-protus-and-hyacinth
+ss-proti-et-hyacinthi
+[both]
+[print]
+@break
+ss-proti-et-hyacinthi-2
+ss-protus-and-hyacinth-2
+[both]
+mart-commem-sept-11
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+beatorum-martyrum-tuorum-proti-et
+
+digital the-most-holy-name-of
+digital sanctissimi-nominis-mariae
+print sanctissimi-nominis-mariae-2
+print the-most-holy-name-of-2
+iii-class-sept-12
+antiphons#ant-et-psalmi-de-feria-8
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-beata-es
+headings#oratio
+[both]
+concede-quaesumus-omnipotens-deus-ut-2
+[digital]
+responses#ad-vesperas-v-dignare-me
+antiphons#ad-magnif-ant-beatam-me
+@break
+exaltation-of-the-holy-cross
+in-exaltatione-sanctae-crucis
+[both]
+[print]
+@break
+in-exaltatione-sanctae-crucis-2
+exaltation-of-the-holy-cross-2
+[both]
+ii-class-sept-14
+headings#ad-i-vesperas
+common#quando-festum-occurrit-in-dominica
+common#omnia-ut-in-ii-vesperis
+ad-magnif-ant-o-crux
+
+headings#ad-laudes
+ant-1-o-magnum-pietatis
+common#psalmi-cum-cantico-de-dominica
+ant-2-salva-nos-christe
+chapters#capit-phil-2-5-7
+collects/f#fratres-hoc-enim-sentite-in
+common#hymnus-lustra-sex-qui-jam
+responses#v-adoramus-te-christe-et
+ad-bened-ant-super-omnia
+headings#oratio
+collects/d#deus-qui-nos-hodierna-die
+
+common#ad-horas-minores-ant-et-2
+headings#ad-tertiam
+chapters#capit-phil-2-5-7
+collects/f#fratres-hoc-enim-sentite-in
+r-br-hoc-signum-crucis
+responses#v-adoramus-te-christe-et
+
+headings#ad-sextam
+capit-gal-6-14
+mihi-autem-absit-gloriari-nisi
+
+headings#ad-nonam
+chapters#capit-phil-2-8-9
+collects/h#humiliavit-semetipsum-factus-obediens-usque
+r-br-omnis-terra-adoret
+responses#v-hoc-signum-crucis-erit
+
+headings#ad-ii-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-2
+chapters#capit-phil-2-5-7
+collects/f#fratres-hoc-enim-sentite-in
+common#hymnus-vexilla-regis-prodeunt-p
+responses#v-hoc-signum-crucis-erit
+ad-magnif-ant-o-crux-2
+headings#oratio
+collects/d#deus-qui-nos-hodierna-die
+common#complet-de-dominica-p-link
+
+digital the-seven-sorrows-of-the
+digital headings#septem-dolorum-b-mariae-virg
+[print]
+@image Saints/0908_nativity_of_bvm.png 100
+septem-dolorum-b-mariae-virg-2
+the-seven-sorrows-of-the-2
+[both]
+ii-class-sept-15
+headings#ad-laudes
+ant-1-quo-abiit-dilectus
+common#psalmi-cum-cantico-de-dominica
+ant-2-recedite-a-me
+chapters#capit-lam-2-13
+collects/c#cui-comparabo-te-vel-cui
+headings#hymnus
+summae-deus-clementiae
+nobis-salutem-conferant
+sit-quinque-jesu-vulnerum
+jesu-tibi-sit-gloria-3
+print common#auct-unk-16-18th-c
+v-maria-virgo-per-virtutem
+headings#oratio
+collects/d#deus-in-cujus-passione-secundum-2
+et-fit-com-s-nicomedis
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+adesto-domine-populo-tuo-ut
+
+common#ad-horas-minores-ant-et-2
+ad-primam-in-resp-br-3
+
+headings#ad-tertiam
+chapters#capit-lam-2-13
+collects/c#cui-comparabo-te-vel-cui
+r-br-o-vos-omnes
+
+headings#ad-sextam
+capit-lam-1-2
+plorans-ploravit-in-nocte-et
+
+headings#ad-nonam
+capit-lam-2-18
+deduc-quasi-torrentem-lacrimas-per
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-b
+chapters#capit-lam-2-13
+collects/c#cui-comparabo-te-vel-cui
+headings#hymnus
+jam-toto-subitus-vesper-eat
+spectatrix-aderas-supplicio-parens
+pendens-ante-oculos-natos-atrocibus
+eheu-sputa-alapae-verbera-vulnera
+cunctis-interea-stas-generosior
+sit-summae-triadi-gloria-laus
+print common#auct-unk-16-18th-c
+v-regina-martyrum-ora-pro
+@rule
+common#ad-i-vesperas-sicubi-dicendae
+ad-magnif-ant-nolite-me
+@rule
+headings#oratio
+collects/d#deus-in-cujus-passione-secundum-2
+common#complet-de-dominica-p-link
+
+digital ss-cornelius-pope-and-cyprian
+digital ss-cornelii-papae-et-cypriani
+print ss-cornelii-papae-et-cypriani-2
+print ss-cornelius-pope-and-cyprian-2
+mart-iii-class-sept-16
+antiphons#ant-et-psalmi-de-feria-5
+[digital]
+responses#ad-laudes-v-exsultabunt-sancti
+antiphons#ad-bened-ant-vestri-capilli
+headings#oratio
+[both]
+beatorum-martyrum-pariterque-pontificum-cornelii
+et-fit-com-ss-euphemiae
+antiphons#ant-istorum-est-enim-regnum
+responses#v-laetamini-in-domino-et
+canticles#oremus
+praesta-domine-precibus-nostris-cum
+[digital]
+responses#ad-vesperas-v-exsultabunt-ut
+antiphons#ad-magnif-ant-gaudent-in
+oratio-beatorum-ut-supra
+@break
+the-imprinting-of-the-stigmata
+impressionis-sacror-stigmatum-s-francisci
+[both]
+[print]
+@break
+impressionis-sacror-stigmatum-s-francisci-2
+the-imprinting-of-the-stigmata-2
+[both]
+commem-sept-17
+antiphons#ant-euge-serve-bone-et-2
+responses#v-justum-deduxit-dominus-per
+canticles#oremus
+domine-jesu-christe-qui-frigescente
+
+digital st-joseph-of-cupertino
+digital s-josephi-de-cupertino
+print s-josephi-de-cupertino-2
+print st-joseph-of-cupertino-2
+conf-iii-class-sept-18
+antiphons#ant-et-psalmi-de-feria-2
+responses#ad-laudes-v-justum-deduxit
+ad-bened-ant-ostendit-mihi
+headings#oratio
+deus-qui-ad-unigenitum-filium
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-existimo-omnia
+
+digital st-januarius-bp-and-his
+digital ss-januarii-ep-et-sociorum
+print ss-januarii-ep-et-sociorum-2
+print st-januarius-bp-and-his-2
+mart-iii-class-sept-19
+antiphons#ant-et-psalmi-de-feria-5
+[digital]
+responses#ad-laudes-v-exsultabunt-sancti
+antiphons#ad-bened-ant-vestri-capilli
+headings#oratio
+[both]
+deus-qui-nos-annua-sanctorum-5
+[digital]
+responses#ad-vesperas-v-exsultabunt-ut
+antiphons#ad-magnif-ant-gaudent-in
+@break
+st-eustace-and-his-companions
+ss-eustachii-et-sociorum
+[both]
+[print]
+@break
+ss-eustachii-et-sociorum-2
+st-eustace-and-his-companions-2
+[both]
+mart-commem-sept-20
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+deus-qui-nos-concedis-sanctorum-3
+
+digital saint-matthew
+digital sancti-matthaei
+print sancti-matthaei-2
+print saint-matthew-2
+ap-evang-ii-class-sept
+common#omnia-de-commune-apostolorum-p
+[digital]
+responses#ad-laudes-v-annuntiaverunt-opera
+antiphons#ad-bened-ant-vos-qui-2
+headings#oratio
+[both]
+beati-apostoli-et-evangelistae-matthaei
+et-in-quatuor-temporibus-fit
+[digital]
+responses#ad-vesperas-v-annuntiaverunt-ut
+antiphons#ad-magnif-ant-estote-fortes
+common#complet-de-dominica-p-link
+@break
+st-thomas-of-villanova
+s-thomae-de-villanova
+[both]
+[print]
+common#complet-de-dominica-p-link
+@break
+s-thomae-de-villanova-2
+st-thomas-of-villanova-2
+[both]
+bp-conf-iii-class-sept-2
+antiphons#ant-et-psalmi-de-feria-3
+responses#ad-laudes-v-justum-deduxit
+ad-bened-ant-eleemosynas-illius
+headings#oratio
+deus-qui-beatum-thomam-pontificem
+common#deinde-extra-quatuor-tempora
+et-fit-com-ss-mauritii
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+annue-quaesumus-omnipotens-deus-ut
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-dispersit-dedit
+common#oratio-deus-ut-supra
+
+digital saint-linus
+digital sancti-lini
+print sancti-lini-2
+print saint-linus-2
+pope-mart-iii-class-sept
+antiphons#ant-et-psalmi-de-feria-4
+[digital]
+responses#ad-laudes-v-justus-ut
+antiphons#ad-bened-ant-qui-odit
+headings#oratio
+[both]
+gregem-tuum-pastor-aeterne-placatus-15
+common#deinde-extra-quatuor-tempora
+et-fit-com-s-theclae
+antiphons#ant-date-ei-de-fructu
+responses#v-diffusa-est-gratia-in
+canticles#oremus
+da-quaesumus-omnipotens-deus-ut-8
+[digital]
+responses#ad-vesperas-v-justus-ut
+antiphons#ad-magnif-ant-qui-vult
+common#oratio-gregem-ut-supra
+@break
+our-lady-of-ransom
+beatae-mariae-virg-a-mercede
+[both]
+[print]
+@break
+beatae-mariae-virg-a-mercede-2
+our-lady-of-ransom-2
+[both]
+commem-sept-24
+ant-beata-es-maria-quae
+responses#v-diffusa-est-gratia-in
+canticles#oremus
+deus-qui-per-gloriosissimam-filii
+
+digital ss-cyprian-and-justina-virg
+digital ss-cypriani-et-justinae-virg
+print ss-cypriani-et-justinae-virg-2
+print ss-cyprian-and-justina-virg-2
+mart-commem-sept-26
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+beatorum-martyrum-cypriani-et-justinae
+
+digital ss-cosmas-and-damian
+digital ss-cosmae-et-damiani
+print ss-cosmae-et-damiani-2
+print ss-cosmas-and-damian-2
+mart-iii-class-sept-27
+antiphons#ant-et-psalmi-de-feria-5
+[digital]
+responses#ad-laudes-v-exsultabunt-sancti
+antiphons#ad-bened-ant-vestri-capilli
+headings#oratio
+[both]
+praesta-quaesumus-omnipotens-deus-ut-14
+[digital]
+responses#ad-vesperas-v-exsultabunt-ut
+antiphons#ad-magnif-ant-gaudent-in
+@break
+saint-wenceslaus
+sancti-wenceslai
+[both]
+[print]
+@break
+sancti-wenceslai-2
+saint-wenceslaus-2
+[both]
+duke-mart-iii-class-sept
+antiphons#ant-et-psalmi-de-feria-4
+[digital]
+responses#ad-laudes-v-justus-ut
+antiphons#ad-bened-ant-qui-odit
+headings#oratio
+[both]
+deus-qui-beatum-wenceslaum-per
+common#vesperae-de-sequenti
+
+digital the-dedication-of-st-michael
+digital in-dedicatione-s-michaelis-archangeli
+[print]
+@image Saints/0929_dedication_st_michael.png 100
+in-dedicatione-s-michaelis-archangeli-2
+the-dedication-of-st-michael-2
+[both]
+i-class-sept-29
+headings#ad-i-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-2
+capit-significavit-deus-apoc-1
+responses#v-stetit-angelus-juxta-aram
+ad-magnif-ant-dum-sacrum
+common#complet-de-dominica-p-link
+
+headings#ad-laudes
+ant-1-stetit-angelus-juxta
+common#psalmi-cum-cantico-de-dominica
+ant-2-dum-praeliaretur-michael
+chapters#capit-apoc-1-1-2
+collects/s#significavit-deus-quae-oportet-fieri
+headings#hymnus
+hymns/c#christe-sanctorum-decus-angelorum
+angelus-pacis-michael-in-aedes
+angelus-fortis-gabriel-ut-hostes
+hymns/a#angelus-nostrae-medicus-salutis
+hymns/v#virgo-dux-pacis-genitrixque-lucis
+hymns/p#praestet-hoc-nobis-deitas-beata
+print common#auct-rabanus-maurus
+responses#v-stetit-angelus-juxta-aram
+ad-bened-ant-factum-est
+headings#oratio
+collects/d#deus-qui-miro-ordine-angelorum
+
+common#ad-horas-minores-psalmi-de-2
+headings#ad-tertiam
+chapters#capit-apoc-1-1-2
+collects/s#significavit-deus-quae-oportet-fieri
+responses#r-br-stetit-angelus-juxta
+
+headings#ad-sextam
+capit-apoc-5-11
+audivi-vocem-angelorum-multorum-in
+responses#r-br-ascendit-fumus-aromatum
+responses#v-in-conspectu-angelorum-psallam
+
+headings#ad-nonam
+capit-apoc-12-7
+factum-est-praelium-magnum-in
+responses#r-br-in-conspectu-angelorum
+
+headings#ad-ii-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-5
+@anchor ps0929Vlc
+chapters#capit-apoc-1-1-2
+collects/s#significavit-deus-quae-oportet-fieri
+headings#hymnus
+te-splendor-et-virtus-patris
+tibi-mille-densa-millium
+draconis-hic-dirum-caput
+contra-ducem-superbiae
+deo-patri-sit-gloria
+print common#auct-rabanus-maurus
+responses#v-in-conspectu-angelorum-psallam
+ad-magnif-ant-princeps-gloriosissime
+headings#oratio
+collects/d#deus-qui-miro-ordine-angelorum
+common#complet-de-dominica-p-link
+
+digital saint-jerome
+digital sancti-hieronymi
+print sancti-hieronymi-2
+print saint-jerome-2
+priest-conf-eccl-doct-iii
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-ecclesiae-tuae-in
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-24
+
+@route 5PropS/10_October
+digital @break
+print @break
+print @image separator4.png 33
+
+festa-octobris
+
+digital saint-remigius
+digital sancti-remigii
+print sancti-remigii-2
+print saint-remigius-2
+bp-conf-commem-oct-1
+antiphons#ant-euge-serve-bone-et
+responses#v-justum-deduxit-dominus-per
+canticles#oremus
+da-quaesumus-omnipotens-deus-ut-9
+
+digital the-holy-guardian-angels
+digital ss-angelorum-custodum
+print ss-angelorum-custodum-2
+print the-holy-guardian-angels-2
+iii-class-oct-2
+headings#ad-laudes
+ant-1-angelis-suis-deus
+common#psalmi-cum-cantico-de-dominica
+ant-2-laudemus-dominum-quem
+chapters#capit-exod-23-20-21
+collects/e#ecce-ego-mittam-angelum-meum
+headings#hymnus
+aeterne-rector-siderum
+adesto-supplicantium
+tuusque-nobis-angelus
+nobis-draconis-aemuli
+metum-repellat-hostium
+deo-patri-sit-gloria-2
+print common#auct-card-r-bellarmine
+responses#v-in-conspectu-angelorum-psallam
+ad-bened-ant-reversus-est
+headings#oratio
+collects/d#deus-qui-ineffabili-providentia-sanctos
+
+common#ad-horas-minores-ant-et-2
+headings#ad-tertiam
+chapters#capit-exod-23-20-21
+collects/e#ecce-ego-mittam-angelum-meum
+responses#r-br-stetit-angelus-juxta
+
+headings#ad-sextam
+capit-exod-23-21
+nec-contemnendum-putes-quia-non
+responses#r-br-ascendit-fumus-aromatum
+responses#v-in-conspectu-angelorum-psallam
+
+headings#ad-nonam
+capit-exod-23-22-23
+quod-si-audieris-vocem-ejus
+responses#r-br-in-conspectu-angelorum
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-5
+chapters#capit-exod-23-20-21
+collects/e#ecce-ego-mittam-angelum-meum
+headings#hymnus
+custodes-hominum-psallimus-angelos
+nam-quod-corruerit-proditor-angelus
+huc-custos-igitur-pervigil-advola
+sanctae-sit-triadi-laus-pia
+print common#auct-card-r-bellarmine
+responses#v-in-conspectu-angelorum-psallam
+ad-magnif-ant-sancti-angeli
+headings#oratio
+collects/d#deus-qui-ineffabili-providentia-sanctos
+common#complet-de-feria
+
+digital st-theresa-of-the-child
+digital s-teresiae-a-jesu-infante
+print s-teresiae-a-jesu-infante-2
+print st-theresa-of-the-child-2
+virg-iii-class-oct-3
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-date-ei
+headings#oratio
+[both]
+domine-qui-dixisti-nisi-efficiamini
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam
+@break
+st-francis-of-assisi
+sancti-francisci
+[both]
+[print]
+@break
+sancti-francisci-2
+st-francis-of-assisi-2
+[both]
+conf-iii-class-oct-4
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-ecclesiam-tuam-beati-6
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+st-placid-and-his-companions
+ss-placidi-et-sociorum
+[both]
+[print]
+@break
+ss-placidi-et-sociorum-2
+st-placid-and-his-companions-2
+[both]
+mart-commem-oct-5
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+deus-qui-nos-annua-sanctorum-6
+
+digital saint-bruno
+digital sancti-brunonis
+print sancti-brunonis-2
+print saint-bruno-2
+conf-iii-class-oct-6
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+sancti-brunonis-confessoris-tui-quaesumus
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+the-most-holy-rosary-of
+beatae-mariae-virg-a-rosario
+[both]
+[print]
+@break
+@image Saints/1007_holy_rosary_bvm.png 100
+beatae-mariae-virg-a-rosario-2
+the-most-holy-rosary-of-2
+[both]
+ii-class-oct-7
+headings#ad-i-vesperas
+sicubi-festum-celebratur-gradu-i
+common#antiphona-ut-ad-ii-vesperas
+common#psalmi-ut-ad-vesperas-b
+chapters#capit-ecclus-24-25-39
+collects/i#in-me-gratia-omnis-viae
+headings#hymnus
+caelestis-aulae-nuntius
+virgo-propinquam-sanguine
+verbum-quod-ante-saecula
+templo-puellus-sistitur
+quem-jam-dolebat-perditum
+hymns/j#jesu-tibi-sit-gloria-2
+print common#auct-thomas-ricchini
+responses#v-regina-sacratissimi-rosarii-ora
+ad-magnif-ant-beata-es-2
+common#complet-de-dominica-p-link
+
+headings#ad-laudes
+ant-1-laetare-virgo-mater
+common#psalmi-cum-cantico-de-dominica
+ant-2-ascendit-deus-in
+chapters#capit-ecclus-24-25-39
+collects/i#in-me-gratia-omnis-viae
+headings#hymnus
+jam-morte-victor-obruta
+visus-satis-mortalibus
+quem-jam-suis-promiserat
+soluta-carnis-pondere
+bis-sena-cingunt-sidera
+hymns/j#jesu-tibi-sit-gloria-2
+print common#auct-thomas-ricchini
+responses#v-elegit-eam-deus-et-2
+ad-bened-ant-solemnitatem-hodiernam
+headings#oratio
+collects/d#deus-cujus-unigenitus-per-vitam
+et-fit-com-s-marci
+antiphons#ant-euge-serve-bone-et
+responses#v-justum-deduxit-dominus-per
+canticles#oremus
+gregem-tuum-pastor-aeterne-placatus-16
+
+common#ad-horas-minores-ant-et-2
+responses#ad-primam-in-resp-br
+headings#ad-tertiam
+chapters#capit-ecclus-24-25-39
+collects/i#in-me-gratia-omnis-viae
+r-br-sancta-dei-genitrix
+responses#v-post-partum-virgo-inviolata-2
+
+headings#ad-sextam
+capit-ecclus-39-19
+florete-flores-quasi-lilium-et
+
+headings#ad-nonam
+capit-ecclus-24-17-18
+quasi-cedrus-exaltata-sum-in
+responses#v-elegit-eam-deus-et-2
+
+headings#ad-ii-vesperas
+ant-1-quae-est-ista
+common#psalmi-ut-ad-vesperas-b
+ant-2-virgo-potens-sicut
+chapters#capit-ecclus-24-25-39
+collects/i#in-me-gratia-omnis-viae
+headings#hymnus
+te-gestientem-gaudiis
+ave-redundans-gaudio
+ave-dolens-et-intimo
+ave-in-triumphis-filii
+venite-gentes-carpite
+jesu-tibi-sit-gloria-4
+print auct-eustace-sirena
+responses#v-regina-sacratissimi-rosarii-ora
+ad-magnif-ant-beata-mater-2
+headings#oratio
+collects/d#deus-cujus-unigenitus-per-vitam
+common#complet-de-dominica-p-link
+
+digital saint-bridget
+digital sanctae-birgittae
+print sanctae-birgittae-2
+print saint-bridget-2
+widow-iii-class-oct-8
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-date-ei
+headings#oratio
+[both]
+domine-deus-noster-qui-beatae
+et-fit-com-ss-sergii
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+sanctorum-martyrum-tuorum-nos-domine
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam
+oratio-domine-ut-supra
+@break
+st-john-leonard
+s-joannis-leonardi
+[both]
+[print]
+@break
+s-joannis-leonardi-2
+st-john-leonard-2
+[both]
+conf-iii-class-oct-9
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-beatum-joannem-confessorem-2
+et-fit-com-ss-dionysii
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+deus-qui-hodierna-die-beatum-2
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+oratio-deus-qui-beatum-ut
+@break
+st-francis-borgia
+s-francisci-borgiae
+[both]
+[print]
+@break
+s-francisci-borgiae-2
+st-francis-borgia-2
+[both]
+conf-iii-class-oct-10
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+domine-jesu-christe-verae-humilitatis
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+motherhood-of-the-b-v
+maternitatis-b-mariae-virg
+[both]
+[print]
+@break
+@image Saints/0908_nativity_of_bvm.png 100
+maternitatis-b-mariae-virg-2
+motherhood-of-the-b-v-2
+[both]
+ii-class-oct-11
+headings#ad-laudes
+ant-1-beata-es-virgo
+common#psalmi-cum-cantico-de-dominica
+ant-2-genuisti-qui-te
+chapters#capit-ecclus-24-12-13
+collects/q#qui-creavit-me-requievit-in
+headings#hymnus
+te-mater-alma-numinis
+ob-perditum-nostrum-genus
+clementer-ergo-prospice
+jesu-tibi-sit-gloria-5
+print auct-unk-3
+v-germinavit-radix-jesse-orta
+headings#oratio
+collects/d#deus-qui-de-beatae-mariae
+
+common#ad-horas-minores-ant-et-2
+responses#ad-primam-in-resp-br
+
+headings#ad-tertiam
+chapters#capit-ecclus-24-12-13
+collects/q#qui-creavit-me-requievit-in
+responses#r-br-specie-tua-et
+
+ad-sextam-amp-nonam-ut-2
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-b
+chapters#capit-ecclus-24-12-13
+collects/q#qui-creavit-me-requievit-in
+common#hymnus-ave-maris-stella-p
+responses#v-benedicta-tu-in-mulieribus
+ad-magnif-ant-maternitas-tua
+@rule
+common#ad-i-vesperas-sicubi-dicendae
+ad-magnif-ant-cum-jucunditate
+@rule
+common#complet-de-dominica-p-link
+
+digital saint-edward
+digital sancti-eduardi
+print sancti-eduardi-2
+print saint-edward-2
+king-conf-iii-class-oct
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-beatum-regem-eduardum
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+saint-callistus-i
+sancti-callisti-i
+[both]
+[print]
+@break
+sancti-callisti-i-2
+saint-callistus-i-2
+[both]
+pope-mart-iii-class-oct
+antiphons#ant-et-psalmi-de-feria-4
+[digital]
+responses#ad-laudes-v-justus-ut
+antiphons#ad-bened-ant-qui-odit
+headings#oratio
+[both]
+deus-qui-nos-conspicis-ex
+[digital]
+responses#ad-vesperas-v-justus-ut
+antiphons#ad-magnif-ant-qui-vult
+@break
+saint-teresa
+sanctae-teresiae
+[both]
+[print]
+@break
+sanctae-teresiae-2
+saint-teresa-2
+[both]
+virg-iii-class-oct-15
+antiphons#ant-et-psalmi-de-feria-6
+headings#ad-laudes
+chapters#capit-ii-cor-10-17
+collects/f#fratres-qui-gloriatur-in-domino
+headings#hymnus
+haec-est-dies-qua-candidae
+sponsique-voces-audiit
+te-sponse-jesu-virginum
+print common#auct-pope-urban-viii
+responses#v-diffusa-est-gratia-in
+antiphons#ad-bened-ant-simile-est-2
+headings#oratio
+exaudi-nos-deus-salutaris-noster-7
+
+common#ad-horas-minores-ut-in
+
+headings#ad-vesperas
+chapters#capit-ii-cor-10-17
+collects/f#fratres-qui-gloriatur-in-domino
+headings#hymnus
+regis-superni-nuntia
+sed-te-manet-suavior
+o-caritatis-victima
+sit-laus-patri-cum-filio
+print common#auct-pope-urban-viii
+responses#v-diffusa-est-gratia-in
+antiphons#ad-magnif-ant-veni-sponsa
+common#complet-de-feria
+
+digital saint-hedwige
+digital sanctae-hedwigis
+print sanctae-hedwigis-2
+print saint-hedwige-2
+widow-iii-class-oct-16
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-date-ei
+headings#oratio
+[both]
+deus-qui-beatam-hedwigem-a
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam
+@break
+st-margaret-mary-alacoque
+s-margaritae-mariae-alaqoque
+[both]
+[print]
+@break
+s-margaritae-mariae-alaqoque-2
+st-margaret-mary-alacoque-2
+[both]
+virg-iii-class-oct-17
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-date-ei
+headings#oratio
+[both]
+domine-jesu-christe-qui-investigabiles
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam
+@break
+saint-luke
+sancti-lucae
+[both]
+[print]
+@break
+sancti-lucae-2
+saint-luke-2
+[both]
+evang-ii-class-oct-18
+common#omnia-de-commune-apostolorum-p
+[digital]
+responses#ad-laudes-v-annuntiaverunt-opera
+antiphons#ad-bened-ant-vos-qui-2
+headings#oratio
+[both]
+interveniat-pro-nobis-quaesumus-domine
+[digital]
+responses#ad-vesperas-v-annuntiaverunt-ut
+antiphons#ad-magnif-ant-estote-fortes
+common#complet-de-dominica-p-link
+@break
+st-peter-of-alcantara
+s-petri-de-alcantara
+[both]
+[print]
+common#complet-de-dominica-p-link
+@break
+s-petri-de-alcantara-2
+st-peter-of-alcantara-2
+[both]
+conf-iii-class-oct-19
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-beatum-petrum-confessorem
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+st-john-cantius
+s-joannis-cantii
+[both]
+[print]
+@break
+s-joannis-cantii-2
+st-john-cantius-2
+[both]
+conf-iii-class-oct-20
+antiphons#ant-et-psalmi-de-feria-6
+headings#ad-laudes
+chapters#capit-ecclus-31-8
+collects/b#beatus-vir-qui-inventus-est
+headings#hymnus
+te-deprecante-corporum
+phthisi-febrique-et-ulcere
+te-deprecante-tumido
+cum-tanta-possis-sedibus
+o-una-semper-trinitas
+print common#auct-unk-18th-c
+responses#v-justum-deduxit-dominus-per
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+da-quaesumus-omnipotens-deus-ut-10
+
+ad-horas-minores-ut-in-2
+
+headings#ad-vesperas
+chapters#capit-ecclus-31-8
+collects/b#beatus-vir-qui-inventus-est
+headings#hymnus
+gentis-polonae-gloria
+legem-superni-numinis
+apostolorum-limina
+urbem-petis-jerusalem
+acerba-christi-vulnera
+te-prona-mundi-machina
+print common#auct-unk-18th-c
+responses#v-justum-deduxit-dominus-per
+antiphons#ad-magnif-ant-hic-vir
+common#complet-de-feria
+
+digital saint-hilarion
+digital sancti-hilarionis
+print sancti-hilarionis-2
+print saint-hilarion-2
+abbot-commem-oct-21
+antiphons#ant-euge-serve-bone-et-2
+responses#v-justum-deduxit-dominus-per
+canticles#oremus
+intercessio-nos-quaesumus-domine-beati-8
+et-fit-com-ss-ursulae
+antiphons#ant-istorum-est-enim-regnum
+responses#v-gloria-et-honore-coronasti
+canticles#oremus
+da-nobis-quaesumus-domine-deus-2
+
+digital st-anthony-mary-claret
+digital s-antonii-mariae-claret
+print s-antonii-mariae-claret-2
+print st-anthony-mary-claret-2
+bp-conf-iii-class-oct
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+deus-qui-beatum-antonium-mariam
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-amavit-eum
+@break
+st-raphael-the-archangel
+s-raphaelis-archangeli
+[both]
+[print]
+@break
+s-raphaelis-archangeli-2
+st-raphael-the-archangel-2
+[both]
+iii-class-oct-24
+headings#ad-laudes
+ant-1-missus-est-angelus
+common#psalmi-cum-cantico-de-dominica
+ant-2-ingressus-angelus-ad
+chapters#capit-tob-12-12
+collects/q#quando-orabas-cum-lacrimis-et
+headings#hymnus
+hymns/p#placare-christe-servulis
+nobis-adesto-archangele
+et-vos-beata-per-novem
+auferte-gentem-perfidam
+deo-patri-sit-gloria-3
+print auct-unk-late-middle-ages
+responses#v-in-conspectu-angelorum-psallam
+ad-bened-ant-ego-sum-2
+headings#oratio
+collects/d#deus-qui-beatum-raphaelem-archangelum
+
+common#ad-horas-minores-ant-et-2
+headings#ad-tertiam
+chapters#capit-tob-12-12
+collects/q#quando-orabas-cum-lacrimis-et
+responses#r-br-stetit-angelus-juxta
+
+headings#ad-sextam
+capit-tob-12-14-15
+et-nunc-misit-me-dominus
+responses#r-br-ascendit-fumus-aromatum
+responses#v-in-conspectu-angelorum-psallam
+
+headings#ad-nonam
+capit-tob-12-20
+tempus-est-ut-revertar-ad
+responses#r-br-in-conspectu-angelorum
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-5
+chapters#capit-tob-12-12
+collects/q#quando-orabas-cum-lacrimis-et
+headings#hymnus
+hymns/c#christe-sanctorum-decus-angelorum
+hymns/a#angelus-nostrae-medicus-salutis
+hymns/v#virgo-dux-pacis-genitrixque-lucis
+hymns/p#praestet-hoc-nobis-deitas-beata
+print common#auct-rabanus-maurus
+responses#v-stetit-angelus-juxta-aram
+ad-magnif-ant-princeps-gloriosissime-2
+headings#oratio
+collects/d#deus-qui-beatum-raphaelem-archangelum
+common#complet-de-feria
+
+@anchor 10CTK
+digital christ-the-king
+digital d-n-jesu-christi-regis
+[print]
+@image 01_sunday_vespers.png 100
+d-n-jesu-christi-regis-2
+christ-the-king-2
+[both]
+i-class-last-sunday-in
+headings#ad-i-vesperas
+common#omnia-ut-in-ii-vesperis
+v-data-est-mihi-omnis
+common#et-non-fit-com-dominicae-3
+common#complet-de-dominica-p-link
+
+headings#ad-laudes
+ant-1-suscitabit-deus-caeli
+common#psalmi-cum-cantico-de-dominica
+ant-2-dedit-ei-dominus
+chapters#capit-col-1-12-13
+collects/f#fratres-gratias-agimus-deo-patri
+headings#hymnus
+vexilla-christus-inclyta
+non-ille-regna-cladibus
+o-ter-beata-civitas
+non-arma-flagrant-impia
+servat-fides-connubia
+optata-nobis-splendeat
+jesu-tibi-sit-gloria-6
+print common#auct-v-genovesi-sj-1925
+responses#v-multiplicabitur-ejus-imperium-r
+ad-bened-ant-fecit-nos
+headings#oratio
+collects/o#omnipotens-sempiterne-deus-qui-in
+common#et-non-fit-com-dominicae-3
+
+common#ad-horas-minores-psalmi-de-2
+ad-primam-in-resp-br-4
+
+headings#ad-tertiam
+chapters#capit-col-1-12-13
+collects/f#fratres-gratias-agimus-deo-patri
+r-br-data-est-mihi
+
+headings#ad-sextam
+capit-col-1-16-18
+omnia-per-ipsum-et-in
+
+headings#ad-nonam
+capit-col-1-19-20
+in-ipso-complacuit-omnem-plenitudinem
+responses#v-multiplicabitur-ejus-imperium-r
+
+headings#ad-ii-vesperas
+ant-1-pacificus-vocabitur-et
+common#psalmi-de-dominica-p-link-2
+ant-2-regnum-ejus-regnum
+chapters#capit-col-1-12-13
+collects/f#fratres-gratias-agimus-deo-patri
+headings#hymnus
+te-saeculorum-principem
+scelesta-turba-clamitat
+o-christe-princeps-pacifer
+ad-hoc-cruenta-ab-arbore
+ad-hoc-in-aris-abderis
+te-nationum-praesides
+submissa-regum-fulgeant
+jesu-tibi-sit-gloria-7
+print common#auct-v-genovesi-sj-1925
+responses#v-multiplicabitur-ejus-imperium-r
+ad-magnif-ant-habet-in
+headings#oratio
+collects/o#omnipotens-sempiterne-deus-qui-in
+common#et-non-fit-com-dominicae-3
+common#complet-de-dominica-p-link
+
+digital ss-chrysanthus-and-daria
+digital ss-chrysanthi-et-dariae
+print ss-chrysanthi-et-dariae-2
+print ss-chrysanthus-and-daria-2
+mart-commem-oct-25
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+beatorum-martyrum-tuorum-domine-chrysanthi
+
+digital saint-evaristus
+digital sancti-evaristi
+print sancti-evaristi-2
+print saint-evaristus-2
+pope-mart-commem-oct-26
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+gregem-tuum-pastor-aeterne-placatus-17
+
+digital ss-simon-and-jude
+digital ss-simonis-et-judae
+print ss-simonis-et-judae-2
+print ss-simon-and-jude-2
+ap-ii-class-oct-28
+common#omnia-de-commune-apostolorum-p
+[digital]
+responses#ad-laudes-v-annuntiaverunt-opera
+antiphons#ad-bened-ant-vos-qui-2
+headings#oratio
+[both]
+deus-qui-nos-per-beatos
+[digital]
+responses#ad-vesperas-v-annuntiaverunt-ut
+antiphons#ad-magnif-ant-estote-fortes
+common#complet-de-dominica-p-link
+[both]
+
+@route 5PropS/11_November_all
+digital @break
+[print]
+common#complet-de-dominica-p-link
+@break
+@image separator4.png 33
+[both]
+
+headings#festa-novembris
+
+digital feast-of-all-saints
+digital in-festo-omnium-sanctorum
+[print]
+@image Saints/1101_all_saints.png 100
+in-festo-omnium-sanctorum-2
+feast-of-all-saints-2
+[both]
+i-class-nov-1
+headings#ad-i-vesperas
+[print]
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-2
+capit-ecce-ego-joannes-apoc
+antiphons#v-laetamini-in-domino-et
+common#complet-de-dominica-p-link
+@break
+headings#ad-laudes
+[both]
+common#ant-1-vidi-turbam-magnam
+[digital]
+headings#psalmus-109
+psalms/109#opening
+psalms/109#verses
+antiphons#ant-vidi-turbam-magnam-quam
+[both]
+print common#psalmi-cum-cantico-de-dominica
+common#ant-2-et-omnes-angeli
+[digital]
+headings#psalmus-110
+psalms/110#verses
+antiphons#ant-et-omnes-angeli-stabant
+[both]
+common#ant-3-redemisti-nos-domine
+[digital]
+headings#psalmus-111
+psalms/111#verses
+antiphons#ant-redemisti-nos-domine-deus
+[both]
+common#ant-4-benedicite-dominum-omnes
+[digital]
+headings#psalmus-112
+psalms/112#verses
+antiphons#ant-benedicite-dominum-omnes-electi
+[both]
+common#ant-5-hymnus-omnibus-sanctis
+[digital]
+headings#psalmus-116
+psalms/116#opening
+psalms/116#verses
+antiphons#ant-hymnus-omnibus-sanctis-ejus
+[both]
+chapters#capit-apoc-7-2-3
+collects/e#ecce-ego-joannes-vidi-alterum
+headings#hymnus
+[digital]
+hymns/p#placare-christe-servulis
+hymns/e#et-vos-beata-per-novem
+hymns/a#apostoli-cum-vatibus
+hymns/v#vos-purpurati-martyres
+hymns/c#chorea-casta-virginum
+hymns/a#auferte-gentem-perfidam
+hymns/d#deo-patri-sit-gloria-4
+antiphons#v-laetamini-in-domino-et
+headings#oratio
+collects/o#omnipotens-sempiterne-deus-qui-nos
+common#complet-de-dominica-p-link
+@break
+headings#ad-laudes
+common#ant-1-vidi-turbam-magnam
+headings#psalmus-92
+psalms/092#verses
+antiphons#ant-vidi-turbam-magnam-quam
+common#ant-2-et-omnes-angeli
+headings#psalmus-99
+psalms/099#verses
+antiphons#ant-et-omnes-angeli-stabant
+common#ant-3-redemisti-nos-domine
+headings#psalmus-62
+psalms/062#verses
+antiphons#ant-redemisti-nos-domine-deus
+common#ant-4-benedicite-dominum-omnes
+headings#cant-trium-puerorum-dan-3
+canticles#benedicite-omnia-opera-domini-domino
+antiphons#ant-benedicite-dominum-omnes-electi
+common#ant-5-hymnus-omnibus-sanctis
+headings#psalmus-148
+psalms/148#verses
+antiphons#ant-hymnus-omnibus-sanctis-ejus
+chapters#capit-apoc-7-2-3
+collects/e#ecce-ego-joannes-vidi-alterum
+headings#hymnus
+[both]
+salutis-aeternae-dator
+vos-angelorum-millia
+baptista-christi-praevius
+cohors-triumphans-martyrum
+quicumque-in-alta-siderum
+virtus-honor-laus-gloria
+print common#auct-unk-late-middle-ages
+responses#v-exsultabunt-sancti-in-gloria
+ad-bened-ant-te-gloriosus
+headings#oratio
+collects/o#omnipotens-sempiterne-deus-qui-nos
+
+digital headings#ad-primam
+digital ant-vidi-turbam-magnam-quam
+print common#ad-horas-minores-psalmi-de-2
+headings#ad-tertiam
+digital ant-et-omnes-angeli-stabant
+chapters#capit-apoc-7-2-3
+collects/e#ecce-ego-joannes-vidi-alterum
+r-br-laetamini-in-domino
+digital headings#oratio
+digital collects/o#omnipotens-sempiterne-deus-qui-nos
+
+headings#ad-sextam
+digital ant-redemisti-nos-domine-deus
+capit-apoc-7-9
+post-haec-vidi-turbam-magnam
+digital headings#oratio
+digital collects/o#omnipotens-sempiterne-deus-qui-nos
+
+headings#ad-nonam
+digital ant-hymnus-omnibus-sanctis-ejus
+chapters#capit-apoc-7-12
+collects/b#benedictio-et-claritas-et-sapientia
+r-br-justi-autem-in
+responses#v-exsultabunt-sancti-in-gloria
+digital headings#oratio
+digital collects/o#omnipotens-sempiterne-deus-qui-nos
+
+headings#ad-ii-vesperas
+[digital]
+common#ant-1-vidi-turbam-magnam
+headings#psalmus-109
+psalms/109#opening
+psalms/109#verses
+antiphons#ant-vidi-turbam-magnam-quam
+common#ant-2-et-omnes-angeli
+headings#psalmus-110
+psalms/110#verses
+antiphons#ant-et-omnes-angeli-stabant
+common#ant-3-redemisti-nos-domine
+headings#psalmus-111
+psalms/111#verses
+antiphons#ant-redemisti-nos-domine-deus
+common#ant-4-benedicite-dominum-omnes
+headings#psalmus-112
+psalms/112#verses
+antiphons#ant-benedicite-dominum-omnes-electi
+common#ant-5-hymnus-omnibus-sanctis
+headings#psalmus-115
+psalms/115#verses
+antiphons#ant-hymnus-omnibus-sanctis-ejus
+[both]
+print common#antiphona-ut-ad-laudes
+print common#psalmi-de-dominica-p-link-3
+@anchor ps1101Vlc
+chapters#capit-apoc-7-2-3
+collects/e#ecce-ego-joannes-vidi-alterum
+headings#hymnus
+hymns/p#placare-christe-servulis
+hymns/e#et-vos-beata-per-novem
+hymns/a#apostoli-cum-vatibus
+hymns/v#vos-purpurati-martyres
+hymns/c#chorea-casta-virginum
+hymns/a#auferte-gentem-perfidam
+hymns/d#deo-patri-sit-gloria-4
+print common#auct-unk-late-middle-ages
+responses#v-exsultabunt-sancti-in-gloria
+ad-magnif-ant-o-quam
+headings#oratio
+collects/o#omnipotens-sempiterne-deus-qui-nos
+common#complet-de-dominica-p-link
+
+digital the-commem-of-all-the
+digital in-commem-omnium-fidelium-defunctorum
+print in-commem-omnium-fidelium-defunctorum-2
+print the-commem-of-all-the-2
+i-class-nov-2
+commemoratio-omnium-fidelium-defunctorum-excludit
+headings#ad-laudes
+absolute-incipitur-ab-ant-exultabunt
+common#pater-noster-secreto-usque-ad
+responses#v-et-ne-nos-inducas
+responses#v-a-porta-inferi-r
+responses#v-requiescant-in-pace-r
+responses#v-domine-exaudi-orationem-meam
+responses#v-dominus-vobiscum-r-et-4
+canticles#oremus
+collects/f#fidelium-deus-omnium-conditor-et
+responses#v-requiem-aeternam-dona-eis
+responses#v-requiescant-in-pace-r
+et-ita-absolvuntur-laudes-neque
+
+headings#ad-primam
+common#absolute-incipitur-a-psalmis-sequentibus
+headings#psalmus-87
+psalms/087#verses
+psalms/087#verses-2
+headings#psalmus-27
+psalms/027#verses
+psalms/087#verses-2
+headings#psalmus-31
+psalms/031#verses
+psalms/087#verses-2
+
+common#expletis-psalmis-dicitur-flexis-genibus
+common#pater-noster-secreto-usque-ad
+responses#v-et-ne-nos-inducas
+responses#v-a-porta-inferi-r
+responses#v-requiescant-in-pace-r
+responses#v-domine-exaudi-orationem-meam
+responses#v-dominus-vobiscum-r-et-4
+canticles#oremus
+supplices-domine-pro-animabus-omnium
+deinde-in-choro-legitur-martyrologium
+v-in-memoria-aeterna-erunt
+canticles#oremus
+deus-veniae-largitor-et-humanae
+responses#v-requiem-aeternam-dona-eis
+responses#v-requiescant-in-pace-r
+et-ita-absolvuntur-prima-neque
+
+headings#ad-tertiam
+common#absolute-incipitur-a-psalmis-sequentibus
+headings#psalmus-37-i
+psalms/037#verses
+psalms/087#verses-2
+headings#psalmus-37-ii
+psalms/037#opening
+psalms/037#verses-2
+psalms/087#verses-2
+headings#psalmus-55
+psalms/055#verses
+psalms/087#verses-2
+
+common#expletis-psalmis-dicitur-flexis-genibus
+common#pater-noster-secreto-usque-ad
+responses#v-et-ne-nos-inducas
+responses#v-a-porta-inferi-r
+responses#v-requiescant-in-pace-r
+responses#v-domine-exaudi-orationem-meam
+responses#v-dominus-vobiscum-r-et-4
+canticles#oremus
+collects/f#fidelium-deus-omnium-conditor-et
+responses#v-requiem-aeternam-dona-eis
+responses#v-requiescant-in-pace-r
+et-ita-absolvuntur-tertia-neque
+
+headings#ad-sextam
+common#absolute-incipitur-a-psalmis-sequentibus
+headings#psalmus-69
+psalms/069#verses
+psalms/087#verses-2
+headings#psalmus-84
+psalms/084#verses
+psalms/087#verses-2
+headings#psalmus-85
+psalms/085#verses
+psalms/087#verses-2
+
+common#expletis-psalmis-dicitur-flexis-genibus
+common#pater-noster-secreto-usque-ad
+responses#v-et-ne-nos-inducas
+responses#v-a-porta-inferi-r
+responses#v-requiescant-in-pace-r
+responses#v-domine-exaudi-orationem-meam
+responses#v-dominus-vobiscum-r-et-4
+canticles#oremus
+collects/f#fidelium-deus-omnium-conditor-et
+responses#v-requiem-aeternam-dona-eis
+responses#v-requiescant-in-pace-r
+et-ita-absolvuntur-sexta-neque
+
+headings#ad-nonam
+common#absolute-incipitur-a-psalmis-sequentibus
+headings#psalmus-101-i
+psalms/101#verses
+psalms/087#verses-2
+headings#psalmus-101-ii
+psalms/101#opening
+psalms/101#verses-2
+psalms/087#verses-2
+headings#psalmus-101-iii
+psalms/101#opening-2
+psalms/101#verses-3
+psalms/087#verses-2
+
+common#expletis-psalmis-dicitur-flexis-genibus
+common#pater-noster-secreto-usque-ad
+responses#v-et-ne-nos-inducas
+responses#v-a-porta-inferi-r
+responses#v-requiescant-in-pace-r
+responses#v-domine-exaudi-orationem-meam
+responses#v-dominus-vobiscum-r-et-4
+canticles#oremus
+collects/f#fidelium-deus-omnium-conditor-et
+responses#v-requiem-aeternam-dona-eis
+responses#v-requiescant-in-pace-r
+et-ita-absolvuntur-nona-neque
+
+headings#ad-vesperas
+si-concurrat-cum-dominica-vel
+
+headings#ad-completorium
+non-dicitur-jube-domne-nec
+
+headings#psalmus-122
+psalms/122#verses
+psalms/087#verses-2
+headings#psalmus-141
+psalms/141#verses
+psalms/087#verses-2
+headings#psalmus-142
+psalms/142#verses
+psalms/087#verses-2
+
+expletis-psalmis-statim-subjungitur
+headings#cant-simeonis-luc-2-29
+canticles#nunc-dimittis-servum-tuum-domine
+psalms/087#verses-2
+
+deinde-dicitur-flexis-genibus
+common#pater-noster-secreto-usque-ad
+responses#v-et-ne-nos-inducas
+responses#v-a-porta-inferi-r
+responses#v-requiescant-in-pace-r
+responses#v-domine-exaudi-orationem-meam
+responses#v-dominus-vobiscum-r-et-4
+canticles#oremus
+propitiare-quaesumus-domine-animabus-omnium
+responses#v-requiem-aeternam-dona-eis
+responses#v-requiescant-in-pace-r
+et-ita-absolvitur-completorium-nequi
+
+digital st-charles-borromeo
+digital sancti-caroli
+print sancti-caroli-2
+print st-charles-borromeo-2
+bp-conf-iii-class-nov
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+ecclesiam-tuam-domine-sancti-caroli
+et-fit-com-ss-vitalis
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+praesta-quaesumus-omnipotens-deus-ut-15
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-amavit-eum
+oratio-ecclesiam-ut-supra
+@break
+four-crowned-martyrs
+ss-quatuor-coronatorum-martyrum
+[both]
+[print]
+@break
+ss-quatuor-coronatorum-martyrum-2
+four-crowned-martyrs-2
+[both]
+commem-nov-8
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+praesta-quaesumus-omnipotens-deus-ut-16
+
+digital dedication-of-the-arch-basilica
+digital in-dedicatione-archibasilicae-ssmi-salvatoris
+print in-dedicatione-archibasilicae-ssmi-salvatoris-2
+print dedication-of-the-arch-basilica-2
+ii-class-nov-9
+omnia-de-commune-dedicationis-ecclesiae
+[digital]
+responses#ad-laudes-v-haec-est
+antiphons#ad-bened-ant-zachaee-festinans
+headings#oratio
+[both]
+collects/d#deus-qui-nobis-per-singulos
+et-fit-com-s-theodori
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+deus-qui-nos-beati-theodori
+[digital]
+antiphons#ad-vesperas-v-domum-tuam
+oratio-deus-qui-nobis-ut
+common#complet-de-dominica-p-link
+@break
+st-francis-avellino
+s-andreae-avellini
+[both]
+[print]
+common#complet-de-dominica-p-link
+@break
+s-andreae-avellini-2
+st-francis-avellino-2
+[both]
+conf-iii-class-nov-10
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-in-corde-beati
+et-fit-com-ss-tryphonis
+antiphons#ant-vestri-capilli-capitis-omnes
+responses#v-exsultabunt-sancti-in-gloria
+canticles#oremus
+fac-nos-quaesumus-domine-sanctorum-2
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+common#oratio-deus-ut-supra
+@break
+saint-martin
+sancti-martini
+[both]
+[print]
+@break
+sancti-martini-2
+saint-martin-2
+[both]
+bp-conf-iii-class-nov-2
+headings#ad-laudes
+ant-1-dixerunt-discipuli-ad
+common#psalmi-cum-cantico-de-dominica
+ant-2-domine-si-adhuc
+capit-ecce-sacerdos-magnus-ecclus
+responses#v-justum-deduxit-dominus-per
+ad-bened-ant-o-beatum
+headings#oratio
+deus-qui-conspicis-quia-ex
+et-fit-com-s-mennae
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+praesta-quaesumus-omnipotens-deus-ut-17
+
+common#ad-horas-minores-ant-et-4
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-6
+common#capit-ecce-sacerdos-magnus-ecclus
+responses#v-justum-deduxit-dominus-per
+ad-magnif-ant-o-beatum
+common#oratio-deus-ut-supra
+common#complet-de-feria
+
+digital saint-martin-i
+digital sancti-martini-i
+print sancti-martini-i-2
+print saint-martin-i-2
+pope-mart-iii-class-nov
+antiphons#ant-et-psalmi-de-feria-4
+[digital]
+responses#ad-laudes-v-justus-ut
+antiphons#ad-bened-ant-qui-odit
+headings#oratio
+[both]
+gregem-tuum-pastor-aeterne-placatus-18
+[digital]
+responses#ad-vesperas-v-justus-ut
+antiphons#ad-magnif-ant-qui-vult
+@break
+saint-didacus
+sancti-didaci
+[both]
+[print]
+@break
+sancti-didaci-2
+saint-didacus-2
+[both]
+conf-iii-class-nov-13
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+omnipotens-sempiterne-deus-qui-dispositione
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+saint-josaphat
+sancti-josaphat
+[both]
+[print]
+@break
+sancti-josaphat-2
+saint-josaphat-2
+[both]
+bp-mart-iii-class-nov
+antiphons#ant-et-psalmi-de-feria-4
+[digital]
+responses#ad-laudes-v-justus-ut
+antiphons#ad-bened-ant-qui-odit
+headings#oratio
+[both]
+excita-quaesumus-domine-in-ecclesia
+[digital]
+responses#ad-vesperas-v-justus-ut
+antiphons#ad-magnif-ant-qui-vult
+@break
+st-albert-the-great
+s-alberti-magni
+[both]
+[print]
+@break
+s-alberti-magni-2
+st-albert-the-great-2
+[both]
+bp-conf-eccl-doct-iii-16
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+deus-qui-beatum-albertum-pontificem
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-25
+
+digital saint-gertrude
+digital sanctae-gertrudis
+print sanctae-gertrudis-2
+print saint-gertrude-2
+virg-iii-class-nov-16
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-date-ei
+headings#oratio
+[both]
+deus-qui-in-corde-beatae
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam
+@break
+st-gregory-thaumaturgus
+s-gregorii-thaumaturgi
+[both]
+[print]
+@break
+s-gregorii-thaumaturgi-2
+st-gregory-thaumaturgus-2
+[both]
+bp-conf-iii-class-nov-3
+antiphons#ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve-2
+headings#oratio
+[both]
+da-quaesumus-omnipotens-deus-ut-11
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-amavit-eum
+@break
+dedication-of-the-basilicas-of
+in-dedicatione-basilicarum-ss-petri
+[both]
+[print]
+@break
+in-dedicatione-basilicarum-ss-petri-2
+dedication-of-the-basilicas-of-2
+[both]
+iii-class-nov-18
+ant-et-psalmi-de-feria-3
+[digital]
+responses#ad-laudes-v-haec-est
+antiphons#ad-bened-ant-zachaee-festinans
+headings#oratio
+[both]
+collects/d#deus-qui-nobis-per-singulos
+[digital]
+antiphons#ad-vesperas-v-domum-tuam
+@break
+headings#saint-elizabeth
+headings#sanctae-elisabeth
+[both]
+[print]
+@break
+headings#sanctae-elisabeth-2
+headings#saint-elizabeth-2
+[both]
+widow-iii-class-nov-19
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-date-ei
+headings#oratio
+[both]
+tuorum-corda-fidelium-deus-miserator
+et-fit-com-s-pontiani
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+gregem-tuum-pastor-aeterne-placatus-19
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam
+oratio-tuorum-ut-supra
+@break
+st-felix-of-valois
+s-felicis-de-valois
+[both]
+[print]
+@break
+s-felicis-de-valois-2
+st-felix-of-valois-2
+[both]
+conf-iii-class-nov-20
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-beatum-felicem-confessorem
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+@break
+the-presentation-of-the-blessed
+in-praesentatione-b-mariae-virg
+[both]
+[print]
+@break
+in-praesentatione-b-mariae-virg-2
+the-presentation-of-the-blessed-2
+[both]
+iii-class-nov-21
+antiphons#ant-et-psalmi-de-feria-8
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-beata-es
+headings#oratio
+[both]
+deus-qui-beatam-mariam-semper
+responses#ad-vesperas-v-dignare-me
+ad-magnif-ant-beata-dei
+
+digital saint-cecilia
+digital sanctae-caeciliae
+print sanctae-caeciliae-2
+print saint-cecilia-2
+virg-mart-iii-class-nov
+headings#ad-laudes
+ant-1-cantantibus-oganis-caecilia
+common#psalmi-cum-cantico-de-dominica
+ant-2-valerianus-in-cubiculo
+capit-ab-initio-et-ante
+responses#v-diffusa-est-gratia-in
+ad-bened-ant-dum-aurora
+headings#oratio
+deus-qui-nos-annua-beatae-2
+
+common#ad-horas-minores-ant-et-3
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-b
+capit-ab-initio-et-ante-2
+responses#v-diffusa-est-gratia-in
+ad-magnif-ant-virgo-gloriosa
+common#complet-de-feria
+
+digital saint-clement-i
+digital sancti-clementis-i
+print sancti-clementis-i-2
+print saint-clement-i-2
+pope-mart-iii-class-nov-2
+headings#ad-laudes
+ant-1-orante-sancto-clemente
+common#psalmi-cum-cantico-de-dominica
+ant-2-non-meis-meritis
+common#capit-beatus-vir-qui-james
+responses#v-justus-ut-palma-florebit
+ad-bened-ant-cum-iter
+headings#oratio
+gregem-tuum-pastor-aeterne-placatus-20
+et-fit-com-s-felicitatis
+antiphons#ant-date-ei-de-fructu
+responses#v-diffusa-est-gratia-in
+canticles#oremus
+praesta-quaesumus-omnipotens-deus-ut-18
+
+common#ad-horas-minores-ant-et-7
+
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-de-dominica-p-link-3
+common#capit-beatus-vir-qui-james-2
+responses#v-justus-ut-palma-florebit
+ad-magnif-ant-dedisti-domine
+common#oratio-gregem-ut-supra
+common#complet-de-feria
+
+digital st-john-of-the-cross
+digital s-joannis-a-cruce
+print s-joannis-a-cruce-2
+print st-john-of-the-cross-2
+conf-eccl-doct-iii-class-9
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+deus-qui-sanctum-joannem-confessorem-2
+et-fit-com-s-chrysogoni
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+adesto-domine-supplicationibus-nostris-ut-2
+responses#ad-vesperas-v-justum-ut
+ad-magnif-ant-o-doctor-26
+common#oratio-deus-ut-supra
+
+digital saint-catharine
+digital sanctae-catharinae
+print sanctae-catharinae-2
+print saint-catharine-2
+virg-mart-iii-class-nov-2
+antiphons#ant-et-psalmi-de-feria
+[digital]
+responses#ad-laudes-v-diffusa-est
+antiphons#ad-bened-ant-date-ei
+headings#oratio
+[both]
+deus-qui-dedisti-legem-moysi
+[digital]
+responses#ad-vesperas-v-diffusa-ut
+antiphons#ad-magnif-ant-manum-suam
+@break
+saint-sylvester
+sancti-silvestri
+[both]
+[print]
+@break
+sancti-silvestri-2
+saint-sylvester-2
+[both]
+abbot-iii-class-nov-26
+antiphons#ant-et-psalmi-de-feria-2
+[digital]
+responses#ad-laudes-v-justum-deduxit
+antiphons#ad-bened-ant-euge-serve
+headings#oratio
+[both]
+clementissime-deus-qui-sanctum-silvestrum
+et-fit-com-s-petri-2
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+infirmitatem-nostram-respice-omnipotens-deus-5
+[digital]
+responses#ad-vesperas-v-justum-ut
+antiphons#ad-magnif-ant-hic-vir
+oratio-clementissime-ut-supra
+@break
+@break
+headings#festa-novembris
+@break
+saint-saturninus-2
+sancti-saturnini-2
+headings#mart-commem-nov-29
+antiphons#ant-qui-odit-animam-suam
+responses#v-justus-ut-palma-florebit
+canticles#oremus
+collects/d#deus-qui-nos-beati-saturnini
+@break
+saint-andrew-2
+sancti-andreae-2
+headings#ap-ii-class-nov-30
+headings#ad-laudes
+common#ant-1-salve-crux-pretiosa
+common#psalmi-cum-cantico-de-dominica
+common#ant-2-beatus-andreas-orabat
+chapters#capit-rom-10-10-11
+collects/f#fratres-corde-enim-creditur-ad
+common#hymnus-exsultet-orbis-gaudiis-p
+responses#v-annuntiaverunt-opera-dei-r
+antiphons#ad-bened-ant-concede-nobis
+headings#oratio
+collects/m#majestatem-tuam-domine-suppliciter-exoramus
+common#et-fit-com-feriae
+@break
+common#ad-horas-minores-ant-et-2
+headings#ad-tertiam
+chapters#capit-rom-10-10-11
+collects/f#fratres-corde-enim-creditur-ad
+responses#r-br-in-omnem-terram
+@break
+headings#ad-sextam
+chapters#capit-rom-10-12-13
+collects/n#non-enim-est-distinctio-judaei
+responses#r-br-constitues-eos-principes
+@break
+headings#ad-nonam
+chapters#capit-rom-10-16-18
+collects/i#isaias-enim-dicit-domine-quis
+responses#r-br-nimis-honorati-sunt
+responses#v-annuntiaverunt-opera-dei-r
+@break
+headings#ad-vesperas
+common#antiphona-ut-ad-laudes
+common#psalmi-ut-ad-vesperas-apostolorum
+chapters#capit-rom-10-10-11
+collects/f#fratres-corde-enim-creditur-ad
+common#hymnus-exsultet-orbis-gaudiis-p
+responses#v-annuntiaverunt-opera-dei-r
+antiphons#ad-magnif-ant-cum-pervenisset
+@rule
+common#ad-i-vesperas-sicubi-dicendae
+responses#v-in-omnem-terram-exivit
+antiphons#ad-magnif-ant-unus-ex
+@rule
+headings#oratio
+collects/m#majestatem-tuam-domine-suppliciter-exoramus
+common#et-fit-com-feriae
+common#complet-de-dominica-p-link
+[both]
+print @image benedicamus_domino.png 33

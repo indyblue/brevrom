@@ -1,0 +1,30 @@
+[verses]
+p(drop). It is good to give praise to the Lord: \* and to sing to thy name, O most High.
+
+p(verse). To shew forth thy mercy in the morning, \* and thy truth in the night:
+
+p(verse). Upon an instrument of ten strings, upon the psaltery: \* with a canticle upon the harp.
+
+p(verse). For thou hast given me, O Lord, a delight in thy doings: \* and in the works of thy hands I shall rejoice.
+
+p(verse). O Lord, how great are thy works! \* thy thoughts are exceeding deep.
+
+p(verse). The senseless man shall not know: \* nor will the fool understand these things.
+
+p(verse). When the wicked shall spring up as grass: \* and all the workers of iniquity shall appear:
+
+p(verse). That they may perish for ever and ever: \* but thou, O Lord, art most high for evermore.
+
+p(verse). For behold thy enemies, O Lord, for behold thy enemies shall perish: \* and all the workers of iniquity shall be scattered.
+
+p(verse). But my horn shall be exalted like that of the unicorn: \* and my old age in plentiful mercy.
+
+p(verse). My eye also hath looked down upon my enemies: \* and my ear shall hear of the downfall of the malignant that rise up against me.
+
+p(verse). The just shall flourish like the palm tree: \* he shall grow up like the cedar of Libanus.
+
+p(verse). They that are planted in the house of the Lord \* shall flourish in the courts of the house of our God.
+
+p(verse). They shall still increase in a fruitful old age: \* and shall be well treated, that they may shew,
+
+p(verse). That the Lord our God is righteous, \* and there is no iniquity in him.

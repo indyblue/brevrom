@@ -1,43 +1,33 @@
-# Breviarium Romanum
+# Brevrom
 
-Latin and English texts of the Roman day hours, with printable PDFs and reflowable EPUBs for the Roman Breviary and Little Office.
+Brevrom assembles the Latin and English offices in Node and passes the resulting TD directly to Texdown. Everything generated stays in this checkout under [output](output/).
 
-[Download a release](https://github.com/indyblue/brevrom/releases) · [Choose an edition](docs/GITHUB_RELEASE_RUNBOOK.md#release-lineup)
+## Build
 
-## Texdown rewrite
+Use Node 22 or newer. Build the sibling [root](../root) checkout with `pnpm install` and `pnpm build:pdf`. Set `TD_ROOT` to use a different checkout. Texdown needs its built Hypher dictionaries, fonts, chant assets and browser bundles. Print uses the four FreeSerif OTFs in `/usr/share/fonts/gnu-free` or `TD_FONT_DIR`. EPUB packaging uses Calibre's `ebook-convert`. Verification uses Poppler, `unzip` and `xmllint`.
 
-Run `python3 td/build.py` and `python3 td/check.py` for the static reader, two EPUBs and four PDF interiors. See the [Texdown build and editing guide](td/README.md) for dependencies, individual targets and proofing. Output goes to `b/output/td/`.
+```sh
+node build.js -j 4
+node tests/check.js
+```
 
-## Existing build and publish workflow
+Run `node build.js` for a serial build. Choose one target by appending `web`, `epub`, `br`, `parvum`, `print`, `standard`, `latin`, `compact` or `enlarged`. Set `SOURCE_DATE_EPOCH` for both commands to reproduce a particular publication date in UTC.
 
-Run commands from the repository root.
+| Directory | Contents |
+| --- | --- |
+| [output/web](output/web/) | Static reader. Serve this directory over HTTP and open `index.html`. The existing site can also serve it under `/brevrom/`. |
+| [output/epub](output/epub/) | Roman Breviary and Little Office, each with its own menu and linked chapters. |
+| [output/pdf](output/pdf/) | Standard bilingual and Latin day hours at 5½ × 8½ in, compact at 7 × 10 in and enlarged at 8½ × 11 in. |
+| [output/td](output/td/) | Exact Texdown inputs for inspection. One file per print profile and one tree per digital edition. Each build replaces these copies. |
 
-- [Print editions](docs/PRINT_RUNBOOK.md) — generate PDFs, choose POD settings and edit ODTs.
-- [EPUB editions](docs/EPUB_RUNBOOK.md) — generate and validate e-reader books.
-- [GitHub releases](docs/GITHUB_RELEASE_RUNBOOK.md) — choose editions, generate release notes and package downloads.
-- [Container setup](docs/DOCKER.md) — run the local PHP environment.
-- [PHP upgrades](docs/UPGRADE.md) — validate a new runtime and retain a rollback.
+## Edit the texts
 
-## Editing an ODT
+Start with [offices](offices/). Each file lists sections in reading order. For example, `psalms/109#verses` reads the `[verses]` section of [Latin](texts/la/psalms/109.td) and [English](texts/en/psalms/109.td). A bare key uses the office's own file. Reuse a key wherever the same passage recurs.
 
-Open the editable ODT in LibreOffice Writer. Before editing:
+Blank lines inside a text section separate aligned blocks. A hymn stanza can have a different number of lines in each language. A one-language section spans the page. Print normally uses a single heading or instruction and parallel body text. Prefix a reference with `single` or `parallel` to override the default.
 
-- Install the TTF files from [b/font](b/font): FreeSerif (including bold and italic variants), Old London and FancyVR.
-- Add the [Latin hyphenation dictionary](b/hyph/dict_la-va-github.oxt) through **Tools → Extensions**.
-- For older release ODTs, keep the accompanying `Images` directory beside the document. Newly generated ODTs embed their illustrations.
+In the office lists, blank lines add space. `@route` starts a digital page, `@anchor` names a destination, and `@page` starts a print page. Use `print` or `digital` before a single line, or `[print]`, `[digital]` and `[both]` to switch a whole passage.
 
-After edits, update all indexes and page references before exporting to PDF. Include **automatically inserted blank pages** in the export so facing pages and gutters remain correct.
+[Calendar calculations](src/calendar.js) generate the title date and one full page of movable feasts starting three years before publication. Other calendars and precedence tables are edited as texts. The books give the arranged offices, without selecting a daily office for the reader.
 
-See the [print runbook](docs/PRINT_RUNBOOK.md#editing-an-odt-manually) for details.
-
-## Editing and proofreading
-
-- [Accent fixer](tools/scaffolds/accent.htm) — choose Latin accents interactively and copy the corrected text.
-- [Latin diff](tools/scaffolds/diff.htm) — compare text while ignoring accents, ligature differences and punctuation.
-- [Psalm index](tools/scaffolds/psalms/psalms.htm) and [Psalter index](tools/scaffolds/psalms/psalter.htm) — browse texts and commentary for proofreading.
-- [Hyphenation test](tools/scaffolds/hyphenation/testP.htm) — inspect word breaks in sample text.
-- [Pattern compressor](tools/scaffolds/hyphenation/compressor.html) — prepare hyphenation patterns.
-
-Historical notes, obsolete automation and the relocation inventory are archived under [tools/legacy](tools/legacy).
-
-[License](LICENSE.md)
+[Checks](tests/check.js) compare text and navigation with the migration baseline, verify links, validate EPUB markup and check printed margins, fonts and destinations. Review intentional text changes before updating the corresponding [snapshot](tests/parity.json). See the [release runbook](docs/GITHUB_RELEASE_RUNBOOK.md) for print specifications and packaging.

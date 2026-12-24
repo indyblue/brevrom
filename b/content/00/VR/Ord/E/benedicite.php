@@ -1,2 +1,0 @@
-Bless ye.
-God.

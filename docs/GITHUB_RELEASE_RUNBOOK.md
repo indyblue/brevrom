@@ -1,6 +1,6 @@
 # GH release runbook
 
-Use this checklist whenever preparing a new GitHub release of the breviary. Generate all editions from the same reviewed source revision. The release has four PDF interiors and two reflowable EPUBs; generate the reader-facing release body from the [release-notes template below](#release-notes-template). The template is versioned source; the rendered notes belong with generated artifacts under `b/output/`, which Git ignores.
+Use this checklist whenever preparing a new GitHub release of the breviary. Generate all editions from the same reviewed source revision. The release has four PDF interiors and two reflowable EPUBs; generate the reader-facing release body from the [release-notes template below](#release-notes-template). The template is versioned source; the rendered notes belong with generated artifacts under `output/`, which Git ignores.
 
 ## Release lineup
 
@@ -35,125 +35,48 @@ The EPUBs are distinct collections, not digital copies of each PDF layout. Do no
 
 Within enlarged PDFs, Psalms, prayers, hymns, responses and rubrics scale proportionally. Smaller type is retained where the layout requires it, notably the full-width movable-feasts table, running headers and publication-date artwork. The calendar remains an actual table. The 16 pt size is a conventional large-print choice, not a universal accessibility guarantee.
 
-## 1. Choose the source and check prerequisites
+## Build and verify
 
-Record the source commit and intended tag/date. Build from the reviewed release state, without unrelated pending content edits. The build scripts use the working tree, including uncommitted changes; a release should identify the commit containing those changes.
-
-```sh
-git status --short
-git rev-parse HEAD
-```
-
-Use [PRINT_RUNBOOK.md](PRINT_RUNBOOK.md) for fonts, LibreOffice/UNO, the Latin hyphenation dictionary, Podman and printer specifications. Use [EPUB_RUNBOOK.md](EPUB_RUNBOOK.md) for Calibre, the `docker` alias/runtime and EPUB checks. Recheck the printer's current paper/trim/page limits before each release; the print notes record the date last researched.
-
-## 2. Generate the release files
-
-From the repository root:
+Follow the [setup instructions](../readme.md). Use a clean source revision and run the full build.
 
 ```sh
-python3 container/build_print.py --edition standard --name breviary-standard
-python3 container/build_print.py --edition latin --name breviary-latin
-python3 container/build_print.py --edition large --width 7 --height 10 \
-  --font-size 13.6 --inside 1 --name breviary-compact
-python3 container/build_print.py --edition large --width 8.5 --height 11 \
-  --font-size 16 --inside 1 --name breviary-enlarged
-python3 container/build_epubs.py
+node build.js -j 4
+node tests/check.js
 ```
 
-PDFs and portable ODTs are generated under `b/output/print/`; EPUBs under `b/output/epub/`. The ODTs embed their illustrations. The standard PDF uses the same black-ink print preparation as the Latin edition while retaining both language columns and a larger binding margin than the old default export; its contents page uses a single column for reliable Writer pagination. These commands do not overwrite the historical `b/output/b.pdf` or `b/output/b.odt`.
+Inspect representative prayer pages, calendar tables and cross-references. Check both EPUBs in the intended reader. Review the page count and current printer requirements before ordering.
 
-Generate fresh files for every content release. Do not assume an older generated file contains the latest corrections. Keep the named format settings stable across releases unless deliberately revising that edition.
+## 1. Prepare attachments and release text
 
-## 3. Verify the generated files
-
-For each PDF:
-
-- Check the actual page count and trim with `pdfinfo`; check embedded fonts with `pdffonts`.
-- Check the body font and proportional smaller styles. Confirm the large edition is 16 pt, not the earlier 16.2 pt experiment.
-- Check the TOC, several links/page references, facing-page gutter direction, automatically inserted blank pages, and opening/closing content.
-- Inspect representative Psalms, prayers, hymns and rubrics, the actual movable-feasts grid, calendar dates, and the occurrence/concurrence tables. Do not replace tables with prose to save space.
-- Check missing-reference messages, text clipping/overlap and text near the trim edge. Print a few sample pages at 100% for a size check.
-
-The standard and Latin files must remain within KDP's limit for the chosen trim/paper (currently 828 pages on white paper). The two enlarged files must remain within IngramSpark's **1,200-page** ceiling for the specified white stock. Include any blank-page rounding in the budget. The existing inside margins are 0.875 in for the two KDP editions and 1 in for the two IngramSpark editions. Do not reduce prayer text or gutters silently if new content crosses a limit: report the count and revise the edition deliberately.
-
-For EPUBs:
+Generate the release notes from the actual PDF page counts. Review the text and edit the template below if any wording needs to change for future releases.
 
 ```sh
-python3 container/build_epubs.py --check b/output/epub/breviary_br.epub
-python3 container/build_epubs.py --check b/output/epub/breviary_parvum.epub
+node - <<'JS'
+const fs = require('node:fs');
+const { execFileSync } = require('node:child_process');
+const doc = fs.readFileSync('docs/GITHUB_RELEASE_RUNBOOK.md', 'utf8');
+const template = doc.split('\n### Release notes template\n\n```markdown\n')[1].split('\n```')[0];
+const notes = template.replace(/{{pages:([\w-]+\.pdf)}}/g, (_, file) => {
+  const info = execFileSync('pdfinfo', ['output/pdf/' + file], {encoding:'utf8'});
+  return Number(info.match(/^Pages:\s+(\d+)/m)[1]).toLocaleString('en-US');
+});
+if (notes.includes('{{')) throw Error('Unresolved release note placeholder');
+fs.writeFileSync('output/RELEASE_NOTES.md', notes + '\n');
+JS
 ```
 
-Inspect `b/output/epub/validation.json` and conversion logs. Open both EPUBs in the intended reader and spot-check navigation, cross-file references, accented Latin/ligatures, drop caps and Advent Little Office spacing. The script's structural checks are not the full EPUBCheck standards suite. EPUB font sizes depend on reader settings, not the PDF point sizes.
-
-## 4. Prepare attachments and release text
-
-Before staging, generate `b/output/RELEASE_NOTES.md` from the versioned template and the actual PDF page counts. This reads existing PDFs using Poppler's `pdfinfo`; it does not rebuild any books. Only the template belongs in version control.
+Stage the six books, reviewed notes and checksums in a new directory. Keep generated files out of Git.
 
 ```sh
-python3 - <<'PYCOUNTS'
-from pathlib import Path
-import re
-import subprocess
-
-runbook = Path('docs/GITHUB_RELEASE_RUNBOOK.md').read_text()
-match = re.search(
-    r'^### Release notes template\n\n```markdown\n(.*?)^```[ \t]*$',
-    runbook, re.MULTILINE | re.DOTALL)
-if not match:
-    raise RuntimeError('Release-notes template block not found in runbook')
-text = match.group(1)
-for name in ('breviary-standard.pdf', 'breviary-latin.pdf',
-             'breviary-compact.pdf', 'breviary-enlarged.pdf'):
-    info = subprocess.check_output(
-        ['pdfinfo', str(Path('b/output/print') / name)], text=True)
-    match = re.search(r'^Pages:\s+(\d+)', info, re.MULTILINE)
-    if not match:
-        raise RuntimeError(f'No page count found for {name}')
-    token = '{{pages:' + name + '}}'
-    if text.count(token) != 1:
-        raise RuntimeError(f'Expected exactly one page-count placeholder for {name}')
-    count = int(match.group(1))
-    text = text.replace(token, f'{count:,}')
-    print(f'{name}: {count:,} pages')
-if '{{' in text:
-    raise RuntimeError('Unresolved release-note placeholder')
-notes = Path('b/output/RELEASE_NOTES.md')
-notes.parent.mkdir(parents=True, exist_ok=True)
-notes.write_text(text)
-print(f'Generated {notes}')
-PYCOUNTS
+(
+  set -e
+  cd output
+  mkdir gh-release
+  cp pdf/breviary-{standard,latin,compact,enlarged}.pdf epub/breviary_{br,parvum}.epub RELEASE_NOTES.md gh-release/
+  cd gh-release
+  sha256sum *.pdf *.epub RELEASE_NOTES.md > SHA256SUMS
+)
 ```
-
-Stage only verified deliverables. The following command refuses to overwrite an existing staging directory; use a fresh directory for a new candidate.
-
-```sh
-python3 - <<'PY'
-from pathlib import Path
-import hashlib
-import shutil
-
-stage = Path('b/output/gh-release')
-stage.mkdir(exist_ok=False)
-assets = [
-    *(Path('b/output/print') / name for name in (
-        'breviary-standard.pdf', 'breviary-compact.pdf',
-        'breviary-enlarged.pdf', 'breviary-latin.pdf')),
-    *(Path('b/output/epub') / name for name in (
-        'breviary_br.epub', 'breviary_parvum.epub')),
-]
-for source in assets:
-    shutil.copy2(source, stage / source.name)
-shutil.copy2('b/output/RELEASE_NOTES.md', stage / 'RELEASE_NOTES.md')
-checksums = []
-for file in sorted(stage.iterdir()):
-    checksums.append(hashlib.sha256(file.read_bytes()).hexdigest() + '  ' + file.name)
-(stage / 'SHA256SUMS').write_text('\n'.join(checksums) + '\n')
-PY
-```
-
-The six reading files, `RELEASE_NOTES.md` and `SHA256SUMS` are the normal attachments. Portable ODTs may be offered as optional editable sources, clearly labelled by edition; they are not required for reading or POD upload. Keep build logs, `.bak` files, experiments and machine-specific verification reports out of the reader download list.
-
-Review `b/output/RELEASE_NOTES.md` for the release's actual content changes and any material limitations before staging. If a wording or edition-description change should persist across releases, edit the template block below and regenerate. Use downloadable PDF page counts, rather than estimates or printer-added blank pages. Keep the generated notes out of commits; attach the staged copy to the GitHub release and use it as the release description.
 
 ### Release notes template
 
@@ -198,8 +121,8 @@ Use an EPUB for adjustable text size on an e-reader or in a reading app. These a
 Use an EPUB-compatible reader such as KOReader; presentation can vary between readers.
 ```
 
-## 5. Prepare the GitHub release when requested
+## 2. Prepare the GitHub release when requested
 
-Create a draft for the intended tag/commit, paste the generated `b/output/gh-release/RELEASE_NOTES.md` as its description and attach the staged files. Check that attachment names agree with the description, all six reading files are present and the tag points to the source used for the build. Review the concrete draft before publishing when publication has not already been authorized. This runbook does not itself publish anything.
+Create a draft for the intended tag/commit, paste the generated `output/gh-release/RELEASE_NOTES.md` as its description and attach the staged files. Check that attachment names agree with the description, all six reading files are present and the tag points to the source used for the build. Review the concrete draft before publishing when publication has not already been authorized. This runbook does not itself publish anything.
 
 PDFs are interior files. A POD order/publication also needs a cover made for that printer, paper and final page count, plus printer preflight and a bound proof. The IngramSpark interiors are not interchangeable with KDP or Lulu files merely because a trim name matches. Lulu is an alternative for a separately prepared layout; none of these attachments is labelled as a Lulu-ready interior.

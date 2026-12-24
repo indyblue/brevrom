@@ -1,1 +1,0 @@
-Exáudi, quǽsumus, Dómine, preces nostras, quas in beáti Athanásii Confessóris solemnitáte deférimus: et, qui tibi digne méruit famulári, ejus intercedéntibus méritis, ab ómnibus nos absólve peccátis. Per Dóminum.

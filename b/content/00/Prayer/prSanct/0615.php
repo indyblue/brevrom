@@ -1,1 +1,0 @@
-Da Ecclésiæ tuæ, quǽsumus, Dómine, sanctis Martýribus tuis Vito, Modésto atque Crescéntia intercedéntibus: supérbe non sápere, sed tibi plácita humilitáte profícere; ut, prava despíciens, quæcúmque recta sunt, líbera exérceat caritáte. Per Dóminum.

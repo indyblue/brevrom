@@ -1,1 +1,0 @@
-Bonórum, ómnium largítor, omnípotens Deus, qui beátam Rosam, cæléstis grátiæ rore prævéntam, virginitátis et patiéntiæ decóre Indis floréscere voluísti: da nobis fámulis tuis; ut in odórem suavitátis ejus curréntes, Christi bonus odor éffici mereámur. Qui tecum vivit.

@@ -1,0 +1,18 @@
+[verses]
+p(drop). I will praise thee, O Lord, with my whole heart: \* for thou hast heard the words of my mouth.
+
+p(verse). I will sing praise to thee in the sight of the Angels: \* I will worship towards thy holy temple, and I will give glory to thy name.
+
+p(verse). For thy mercy, and for thy truth: \* for thou hast magnified thy holy name above all.
+
+p(verse). In what day soever I shall call upon thee, hear me: \* thou shalt multiply strength in my soul.
+
+p(verse). May all the kings of the earth give glory to thee: \* for they have heard all the words of thy mouth.
+
+p(verse). And let them sing in the ways of the Lord: \* for great is the glory of the Lord.
+
+p(verse). For the Lord is high, and looketh on the low: \* and the high he knoweth afar off.
+
+p(verse). If I shall walk in the midst of tribulation, thou wilt quicken me: \* and thou hast stretched forth thy hand against the wrath of my enemies: and thy right hand hath saved me.
+
+p(verse). The Lord will repay for me: \* thy mercy, O Lord, endureth for ever: O despise not the works of thy hands.

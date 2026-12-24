@@ -1,1 +1,0 @@
-Súpplices, Dómine, pro animábus ómnium famulórum famulárumque tuárum preces effúndimus: ut, quidquid conversatióne contraxérint humána, clemens indúlgeas, et pœnis eórum finem benígnus impónas. Per Dóminum.

@@ -1,0 +1,6 @@
+@route 6ComS/FSSR/prayers
+@anchor Prayers
+orationes
+most-holy-immaculate-virgin-and
+
+then-say-three-hail-marys

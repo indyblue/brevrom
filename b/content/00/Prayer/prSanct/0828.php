@@ -1,1 +1,0 @@
-Adésto supplicatiónibus nostris, omnípotens Deus: et, quibus fidúciam sperándæ pietátis indúlges, intercedénte beáto Augustíno Confessóre tuo atque Pontífice consuétæ misericórdiæ tríbue benígnus efféctum. Per Dóminum.

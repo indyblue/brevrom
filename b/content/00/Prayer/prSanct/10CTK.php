@@ -1,1 +1,0 @@
-Omnípotens sempitérne Deus, qui in dilécto Fílio tuo, universórum Rege, ómnia instauráre voluísti: concéde propítius; ut cunctæ famíliæ Géntium, peccáti vúlnere disgregátæ, ejus suavíssimo subdántur império: Qui tecum vivit.
