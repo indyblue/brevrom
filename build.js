@@ -5,7 +5,7 @@ const { spawn } = require('node:child_process');
 const { parseArgs } = require('node:util');
 const { root, td } = require('./src/texdown');
 const { profiles, printText } = require('./src/print');
-const { names } = require('./src/office');
+const { printImages } = require('./src/images');
 const output = path.join(__dirname, 'output');
 
 // Keep the exact TD inputs available for proofreading alongside the outputs.
@@ -19,10 +19,10 @@ function savePages(name, book) {
   }
 }
 
-async function build(name) {
+async function build(name, images) {
   const start = performance.now();
   if (name === 'web') {
-    const book = require('./src/digital').reader(root);
+    const book = require('./src/digital').reader(root, images);
     const dir = fs.mkdtempSync(path.join(output, '.web-'));
     try {
       td.web(book, { output: dir });
@@ -41,13 +41,11 @@ async function build(name) {
     }
     savePages(name, book);
   } else if (name === 'br' || name === 'parvum') {
-    const book = require('./src/digital').ebook(name);
+    const book = require('./src/digital').ebook(name, images);
     await td.epub(book, { output: path.join(output, 'epub', book.name + '.epub') });
     savePages(name, book);
   } else {
-    const assets = new Map(
-      names('assets/images').map((f) => [f, path.join(__dirname, 'assets/images', f)]),
-    );
+    const assets = printImages();
     assets.set('oldlondon.ttf', path.join(__dirname, 'assets/fonts/oldlondon.ttf'));
     const book = {
       name,
@@ -66,7 +64,7 @@ async function build(name) {
 }
 async function main() {
   const { values, positionals } = parseArgs({
-    options: { jobs: { short: 'j', type: 'string', default: '1' } },
+    options: { jobs: { short: 'j', type: 'string', default: '1' }, images: { type: 'string' } },
     allowPositionals: true,
   });
   const jobs = Number(values.jobs),
@@ -77,19 +75,27 @@ async function main() {
   if (
     !Number.isInteger(jobs) ||
     jobs < 1 ||
+    (values.images !== undefined && !['svg', 'png'].includes(values.images)) ||
     positionals.length > 1 ||
     !['all', 'print', 'epub', ...all].includes(target)
   )
-    throw Error('Usage: node build.js [-j N] [all|web|epub|br|parvum|print|' + print.join('|') + ']');
+    throw Error(
+      'Usage: node build.js [-j N] [--images png|svg] [all|web|epub|br|parvum|print|' +
+        print.join('|') +
+        ']',
+    );
   fs.mkdirSync(path.join(output, 'td'), { recursive: true });
   fs.mkdirSync(path.join(output, 'pdf'), { recursive: true });
-  if (all.includes(target)) return build(target);
+  if (all.includes(target)) return build(target, values.images);
+  const flags = values.images ? ['--images', values.images] : [];
   const queue = { print, epub, all }[target];
   async function worker() {
     while (queue.length) {
       const edition = queue.shift();
       await new Promise((resolve, reject) => {
-        const child = spawn(process.execPath, [__filename, edition], { stdio: 'inherit' });
+        const child = spawn(process.execPath, [__filename, ...flags, edition], {
+          stdio: 'inherit',
+        });
         child
           .on('error', reject)
           .on('exit', (code) => (code === 0 ? resolve() : reject(Error(edition + ' failed'))));

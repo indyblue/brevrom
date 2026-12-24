@@ -1,6 +1,7 @@
 const path = require('node:path');
 const { read, names, digital, parallel } = require('./office');
 const { publicationDate } = require('./calendar');
+const { digitalImages } = require('./images');
 const initial = (c) => c.normalize('NFD')[0];
 const short = new Map(
   Object.entries({
@@ -41,7 +42,7 @@ for (const file of [...links(menus.parvum), ...links(menus.br), ...files.keys()]
   if (file.startsWith('en/')) continue;
   for (const id of anchors.get(file)) if (!targets.has(id)) targets.set(id, file);
 }
-function page(file, lang, queue) {
+function page(file, image, lang, queue) {
   const web = !lang,
     rows = files.get(file);
   const nav = [],
@@ -106,7 +107,7 @@ function page(file, lang, queue) {
         break;
       case 'image': {
         const base = web ? 'w/' : 'kindle/' + (lang === 'en' ? 'en/' : '');
-        const url = path.relative(path.dirname(base + file), 'images/' + value.split(' ')[0]);
+        const url = path.relative(path.dirname(base + file), image(value.split(' ')[0]));
         body.push('div(image){+src:' + url + '}.');
         break;
       }
@@ -162,10 +163,12 @@ function page(file, lang, queue) {
     .replace(/(?<!\p{L})[ÁÉÍÓÚÝǼ]/gu, initial);
 }
 
-function reader(root) {
+function reader(root, mode = 'svg') {
   const pages = new Map(),
-    assets = new Map();
-  for (const file of files.keys()) pages.set('b/w/' + file + '.html', page(file));
+    assets = new Map(),
+    siteFiles = new Map();
+  const image = digitalImages(root, mode, assets, siteFiles, 'b/');
+  for (const file of files.keys()) pages.set('b/w/' + file + '.html', page(file, image));
   const menu = read('src/web/menu.html');
   const shell =
     '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Breviarium Romanum</title>';
@@ -178,19 +181,17 @@ function reader(root) {
   const dir = path.resolve(__dirname, '..');
   for (const name of ['reader.css', 'reader.js'])
     assets.set('b/' + name, path.join(dir, 'src/web', name));
-  for (const name of [
-    'images/crucifix.png',
-    ...names('assets/fonts')
-      .filter((f) => f.endsWith('.woff'))
-      .map((f) => 'fonts/' + f),
-  ])
-    assets.set('b/' + name, path.join(dir, 'assets', name));
-  const manifest = ['b/htm_p.htm', ...pages.keys(), ...assets.keys()].map((f) => '/' + f);
-  const siteFiles = new Map([
-    ['index.html', index],
-    ['b/htm_p.htm', menu],
-    ['b/htm_sw_assets.js', 'const swBrevrom = ' + JSON.stringify({ hrefs: manifest }) + ';\n'],
-  ]);
+  for (const name of names('assets/fonts').filter((f) => f.endsWith('.woff')))
+    assets.set('b/fonts/' + name, path.join(dir, 'assets/fonts', name));
+  const manifest = ['b/htm_p.htm', ...pages.keys(), ...assets.keys(), ...siteFiles.keys()].map(
+    (f) => '/' + f,
+  );
+  siteFiles.set('index.html', index);
+  siteFiles.set('b/htm_p.htm', menu);
+  siteFiles.set(
+    'b/htm_sw_assets.js',
+    'const swBrevrom = ' + JSON.stringify({ hrefs: manifest }) + ';\n',
+  );
   const fonts = require('node:fs')
     .readdirSync(path.join(root, 'font'))
     .filter((f) => /\.(woff2|ttf)$/.test(f))
@@ -210,21 +211,26 @@ function reader(root) {
     assets.set(f, path.join(root, f));
   return { pages, assets, files: siteFiles, template: read('src/web/page.html') };
 }
-function ebook(name) {
+function ebook(name, mode = 'png') {
+  const entry = name + '.html';
+  const assets = new Map(
+    ['fonts/FancyVR.ttf', 'fonts/oldlondon.ttf'].map((f) => [
+      f,
+      path.resolve(__dirname, '../assets', f),
+    ]),
+  );
+  const bookFiles = new Map([
+    [entry, menus[name]],
+    ['book.css', read('src/epub/book.css')],
+  ]);
+  const image = digitalImages(require('./texdown').root, mode, assets, bookFiles);
   const pages = new Map(),
     queue = new Set(links(menus[name]));
   for (const f of queue)
     pages.set(
       'kindle/' + f + '.html',
-      page(f.replace(/^en\//, ''), f.startsWith('en/') ? 'en' : 'la', queue),
+      page(f.replace(/^en\//, ''), image, f.startsWith('en/') ? 'en' : 'la', queue),
     );
-  const assets = new Map(
-    ['fonts/FancyVR.ttf', 'fonts/oldlondon.ttf', 'images/crucifix.png'].map((f) => [
-      f,
-      path.resolve(__dirname, '../assets', f),
-    ]),
-  );
-  const entry = name + '.html';
   return {
     name: 'breviary_' + name,
     entry,
@@ -233,10 +239,7 @@ function ebook(name) {
     author: 'Catholic Church',
     pages,
     assets,
-    files: new Map([
-      [entry, menus[name]],
-      ['book.css', read('src/epub/book.css')],
-    ]),
+    files: bookFiles,
     toc: ["//*[@class='chapter']", "//*[@class='section']"],
     template: read('src/epub/page.html'),
   };

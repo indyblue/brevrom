@@ -20,6 +20,14 @@ Run `node build.js` for a serial build. Choose one target by appending `web`, `e
 | [output/pdf](output/pdf/) | Standard bilingual and Latin day hours at 5½ × 8½ in, compact at 7 × 10 in and enlarged at 8½ × 11 in. |
 | [output/td](output/td/) | Exact Texdown inputs for inspection. One file per print profile and one tree per digital edition. Each build replaces these copies. |
 
+## Line art
+
+Keep the original PNGs in [assets/images](assets/images/). To use a reviewed vector, add an SVG beside its PNG with the same base name and aspect ratio. Leave the office reference unchanged. Without a matching SVG, every edition keeps the original PNG. The frontispiece, Crucifix, St. Joseph Patron of the Church, Transfiguration, Dedication of St. Michael and Separator 4 currently use that fallback.
+
+Print uses native vector paths and requires a Texdown checkout with SVG support in the parallel PDF renderer. The web reader prefers SVG. EPUB builds render each referenced SVG once per book with the same grayscale PNG converter used for chants. Only images referenced in the digital offices are included. Currently the Crucifix is the sole digital illustration.
+
+Use `node build.js epub --images svg` to package SVGs directly, or `node build.js web --images png` for PNG output. The flag affects digital illustrations only. Generated PNGs stay in the output or the temporary EPUB build directory.
+
 ## Bilingual print columns
 
 The `bilingual` settings in [src/print.js](src/print.js) apply to standard, compact and enlarged PDFs. `parallelWidth: 0.47` gives Latin 47% of the text width after the column gap. `parallelPosition: 'inside'` keeps Latin next to the binding. Use `'outside'` for the outer edge, or `'left'` or `'right'` for a fixed side. Position changes preserve line and page breaks.
