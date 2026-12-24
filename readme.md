@@ -20,6 +20,10 @@ Run `node build.js` for a serial build. Choose one target by appending `web`, `e
 | [output/pdf](output/pdf/) | Standard bilingual and Latin day hours at 5½ × 8½ in, compact at 7 × 10 in and enlarged at 8½ × 11 in. |
 | [output/td](output/td/) | Exact Texdown inputs for inspection. One file per print profile and one tree per digital edition. Each build replaces these copies. |
 
+## Bilingual print columns
+
+The `bilingual` settings in [src/print.js](src/print.js) apply to standard, compact and enlarged PDFs. `parallelWidth: 0.47` gives Latin 47% of the text width after the column gap. `parallelPosition: 'inside'` keeps Latin next to the binding. Use `'outside'` for the outer edge, or `'left'` or `'right'` for a fixed side. Position changes preserve line and page breaks.
+
 ## Edit the texts
 
 Start with [offices](offices/). Each file lists sections in reading order. For example, `psalms/109#verses` reads the `[verses]` section of [Latin](texts/la/psalms/109.td) and [English](texts/en/psalms/109.td). A bare key uses the office's own file. Reuse a key wherever the same passage recurs.

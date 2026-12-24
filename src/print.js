@@ -1,5 +1,6 @@
 const { movable, titleDate } = require('./calendar');
 const { order, office, read, parallel } = require('./office');
+const bilingual = { parallelWidth: 0.47, parallelPosition: 'inside' };
 const digest = {
   titleFont: 'oldlondon.ttf',
   width: 5.5,
@@ -13,10 +14,10 @@ const digest = {
 };
 const large = { titleFont: 'oldlondon.ttf', inside: 1, outside: 0.5, margin: 0.56, limit: 1200 };
 const profiles = {
-  standard: { ...digest, scale: 0.95 },
+  standard: { ...digest, ...bilingual, scale: 0.95 },
   latin: digest,
-  compact: { ...large, width: 7, height: 10, size: 13.6 },
-  enlarged: { ...large, width: 8.5, height: 11, size: 16 },
+  compact: { ...large, ...bilingual, width: 7, height: 10, size: 13.6 },
+  enlarged: { ...large, ...bilingual, width: 8.5, height: 11, size: 16 },
 };
 function table(name, profile) {
   if (name === 'movable') return movable(profile);
