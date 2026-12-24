@@ -4,7 +4,11 @@ Latin and English texts of the Roman day hours, with printable PDFs and reflowab
 
 [Download a release](https://github.com/indyblue/brevrom/releases) · [Choose an edition](docs/GITHUB_RELEASE_RUNBOOK.md#release-lineup)
 
-## Build and publish
+## Texdown rewrite
+
+Run `python3 td/build.py` and `python3 td/check.py` for the static reader, two EPUBs and four PDF interiors. See the [Texdown build and editing guide](td/README.md) for dependencies, individual targets and proofing. Output goes to `b/output/td/`.
+
+## Existing build and publish workflow
 
 Run commands from the repository root.
 

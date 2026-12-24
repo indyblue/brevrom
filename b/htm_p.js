@@ -1,4 +1,5 @@
 /* global preact, Event, localStorage, addEvent, location, history */
+const siteRoot = new URL('../', document.currentScript.src);
 const ctlEl = document.querySelector('#controls');
 const h = preact.h;
 const FONT_DFT = 1.7;
@@ -115,8 +116,8 @@ window.addEventListener('load', e => {
 function hashLoad() {
   const hash = location.hash?.replace(/^#/, '');
   if (!hash) return;
-  const el = document.querySelector('#' + hash)
-    || document.querySelector(`[name="${hash}"]`);
+  const el = document.getElementById(hash)
+    || document.getElementsByName(hash)[0];
   if (!el) return;
   el.scrollIntoView();
   setTimeout(() => el.scrollIntoView(), 100);
@@ -135,7 +136,7 @@ function nameLoad() {
     document.body.classList[ar]('fs');
   });
   document.head.append(css);
-  const hdrs = [...document.querySelectorAll('div[class^=Head')];
+  const hdrs = [...document.querySelectorAll('div[class^=Head]')];
   const pre = Date.now().toString(36) + '-';
   hdrs.forEach((el, i) => {
     const a = document.createElement('a');
@@ -157,17 +158,17 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!blocks.length) return;
   const css = document.createElement('link');
   css.rel = 'stylesheet';
-  css.href = '/font/font.css';
+  css.href = new URL('font/font.css', siteRoot);
   document.head.append(css);
   const js = document.createElement('script');
-  js.src = '/dist/chant.js';
+  js.src = new URL('dist/chant.js', siteRoot);
   js.onload = () => drawChants(blocks);
   document.head.append(js);
 });
 
 async function fetchChant(name) {
   for (const p of [`/chant/data/gregobase/${name}.gabc`, `/chant/data/${name}.gabc`]) {
-    const r = await fetch(p).catch(() => null);
+    const r = await fetch(new URL(p.slice(1), siteRoot)).catch(() => null);
     if (r && r.ok) return r.text();
   }
   throw new Error(`chant ${name} not found`);

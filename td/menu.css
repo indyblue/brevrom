@@ -1,0 +1,46 @@
+body {
+  background: #f8f5ed;
+  color: #241d19;
+  font:
+    1.2rem/1.42 Georgia,
+    serif;
+  margin: 0 auto;
+  padding: 1.25rem;
+  max-width: 55rem;
+}
+body > #body {
+  background: transparent;
+  color: inherit;
+  columns: 19rem 2.5rem;
+  column-rule: 1px solid #d6caba;
+}
+body > #body a:any-link {
+  color: #462b24;
+  text-decoration-color: #ceb7a0;
+  text-underline-offset: 0.18em;
+}
+body > #body a:hover {
+  color: #8e2421;
+  text-decoration-color: currentColor;
+}
+#pr-links a,
+#bvm-sup a {
+  font-size: 1.12rem;
+  padding: 0.14em 0;
+  break-inside: avoid;
+}
+#pr-links h4,
+#bvm-sup h4 {
+  font-size: 1.3rem;
+  color: #84261d;
+  break-after: avoid;
+}
+body:before {
+  content: 'Breviarium Romanum';
+  display: block;
+  padding-bottom: 0.55em;
+  margin-bottom: 0.65em;
+  border-bottom: 1px solid #b49e84;
+  font-size: clamp(1.8rem, 6vw, 2.6rem);
+  letter-spacing: 0.02em;
+}
