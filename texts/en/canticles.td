@@ -48,7 +48,7 @@ p(verse). He hath received Israel his servant, \* being mindful of his mercy:
 p(verse). As he spoke to our fathers, \* to Abraham and to his seed for ever.
 
 [oremus]
-p(verse). Let us pray.
+p(verse){+keep:next}. Let us pray.
 
 [nunc-dimittis-servum-tuum-domine]
 p(drop). Now thou dost dismiss thy servant, O Lord, \* according to thy word in peace;

@@ -48,7 +48,7 @@ p(verse). Suscépit Israël púerum suum: \* recordátus misericórdiæ suæ.
 p(verse). Sicut locútus est ad patres nostros: \* Ábraham, et sémini ejus in sǽcula.
 
 [oremus]
-p(verse). Orémus.
+p(verse){+keep:next}. Orémus.
 
 [nunc-dimittis-servum-tuum-domine]
 p(drop). Nunc dimíttis servum tuum, Dómine, \* secúndum verbum tuum in pace:

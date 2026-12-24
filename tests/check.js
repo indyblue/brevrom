@@ -114,6 +114,39 @@ function web() {
   assert.doesNotMatch(all, /<a class="(?:a-toc|abbrev)[^>]*>[^<]*<span/);
   console.log('Web reader, both languages and all 67 linked pages verified');
 }
+// Check all unique chapters before Calibre splits them into spine entries.
+function chapters() {
+  const dir = fs.mkdtempSync(path.join(tmpdir(), 'brevrom-chapters-'));
+  try {
+    const pages = new Map();
+    for (const name of ['br', 'parvum']) {
+      const folder = path.join(out, 'td', name);
+      for (const file of fs.readdirSync(folder, { recursive: true }).filter((f) => f.endsWith('.td'))) {
+        const source = read(path.join(folder, file));
+        const page = file.replace(/\.td$/, '.html');
+        if (pages.has(page)) assert(pages.get(page) === source, 'Different shared chapter ' + page);
+        pages.set(page, source);
+      }
+    }
+    td.web({ pages }, { output: dir });
+    compare(
+      'epub',
+      [...pages.keys()]
+        .sort()
+        .map((file) => {
+          const html = read(path.join(dir, file));
+          return (
+            file +
+            '\0' +
+            content(body(html).replace(/<div class="PublicationDate"[^>]*>.*?<\/div>/g, ''))
+          );
+        })
+        .join('\0'),
+    );
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+}
 function epub(name) {
   const dir = fs.mkdtempSync(path.join(tmpdir(), 'brevrom-'));
   try {
@@ -177,5 +210,6 @@ compare('Movable', JSON.stringify(Array.from({ length: 40 }, (_, i) => feasts(20
 for (const name in profiles) print(name);
 console.log('Print text, calendar and all 440 reference cells verified');
 web();
+chapters();
 for (const name of ['parvum', 'br']) epub(name);
 for (const [name, p] of Object.entries(profiles)) proof(name, p);

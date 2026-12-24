@@ -363,8 +363,9 @@ body.en .chant-render {
   margin-top: 0.35em;
 }
 #body-center .tab {
-  display: inline-block;
-  width: 1em;
+  float: right;
+  margin-left: 0.5em;
+  white-space: nowrap;
 }
 #body-center .verse {
   text-indent: 0.8em;
